@@ -1,0 +1,50 @@
+{
+ "chain": "seicomart",
+ "product_id": "20261130_01",
+ "name": "キャラメルクリームパン",
+ "category": null,
+ "price_excl_tax": 138,
+ "price_incl_tax": 149.04,
+ "launch_date": "2026-11-28",
+ "launch_text": "11月28日(土)",
+ "regions": [
+  "北海道",
+  "茨城県",
+  "埼玉県"
+ ],
+ "region_text": "北海道、茨城県・埼玉県",
+ "description": "華やかな香り広がるほんのりビターなキャラメルクリーム",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": {
+  "北海道": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 138,
+   "price_incl_tax": 149.04,
+   "launch_date": "2026-11-28",
+   "launch_text": "11月28日(土)",
+   "url": "https://www.seicomart.co.jp/instore/new.html"
+  },
+  "茨城県・埼玉県": {
+   "region_text": "茨城県・埼玉県",
+   "regions": [
+    "茨城県",
+    "埼玉県"
+   ],
+   "price_excl_tax": 138,
+   "price_incl_tax": 149.04,
+   "launch_date": "2026-11-29",
+   "launch_text": "11月29日(日)",
+   "url": "https://www.seicomart.co.jp/instore/new.html"
+  }
+ },
+ "official_url": "https://www.seicomart.co.jp/instore/new.html",
+ "first_seen_at": "2026-11-30T07:01:04+09:00",
+ "fetched_at": "2026-11-30T07:01:04+09:00",
+ "source_list": "new",
+ "image": null
+}

@@ -241,6 +241,17 @@
    "price_excl_tax": 248,
    "price_incl_tax": 267.84,
    "url": "https://www.sej.co.jp/products/a/item/045034/okinawa/"
+  },
+  "tohoku": {
+   "region_text": "東北、関東、沖縄",
+   "regions": [
+    "東北",
+    "関東",
+    "沖縄"
+   ],
+   "price_excl_tax": 248,
+   "price_incl_tax": 267.84,
+   "url": "https://www.sej.co.jp/products/a/item/045034/tohoku/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/045034/hokkaido/",
@@ -254,10 +265,11 @@
   "https://www.sej.co.jp/products/a/item/045034/kyushu/",
   "https://www.sej.co.jp/products/a/item/045034/okinawa/",
   "https://www.sej.co.jp/products/a/item/045034/shikoku/",
+  "https://www.sej.co.jp/products/a/item/045034/tohoku/",
   "https://www.sej.co.jp/products/a/item/045034/tokai/"
  ],
  "first_seen_at": "2026-11-03T07:01:55+09:00",
- "fetched_at": "2026-11-17T07:00:41+09:00",
+ "fetched_at": "2026-11-30T07:00:38+09:00",
  "source_list": "nextweek",
  "image": null
 }

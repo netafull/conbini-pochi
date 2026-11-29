@@ -1,0 +1,52 @@
+{
+ "chain": "seven",
+ "product_id": "054171",
+ "name": "スクランブルエッグ＆ハムレタス",
+ "category": null,
+ "price_excl_tax": 198,
+ "price_incl_tax": 213.84,
+ "launch_date": "2026-11-25",
+ "launch_text": "2026年11月25日（水）以降順次発売",
+ "regions": [
+  "新潟県",
+  "北陸"
+ ],
+ "region_text": "新潟県、北陸",
+ "description": "ふわふわ食感のスクランブルエッグにハムとレタスを組み合わせたサンドイッチです。",
+ "nutrition": {
+  "kcal": 257.0,
+  "protein_g": 8.7,
+  "fat_g": 17.3,
+  "carbs_g": 17.0,
+  "sugar_g": 16.0,
+  "fiber_g": 1.0,
+  "salt_g": 1.4,
+  "raw": "熱量：257kcal、たんぱく質：8.7g、脂質：17.3g、炭水化物：17.0g（糖質：16.0g、食物繊維：1.0g）、食塩相当量：1.4g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokuriku": {
+   "region_text": "新潟県、北陸",
+   "regions": [
+    "新潟県",
+    "北陸"
+   ],
+   "price_excl_tax": 198,
+   "price_incl_tax": 213.84,
+   "url": "https://www.sej.co.jp/products/a/item/054171/hokuriku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/054171/hokuriku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/054171/hokuriku/"
+ ],
+ "first_seen_at": "2026-11-30T07:00:31+09:00",
+ "fetched_at": "2026-11-30T07:00:31+09:00",
+ "source_list": "thisweek",
+ "image": null
+}

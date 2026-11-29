@@ -1,0 +1,50 @@
+{
+ "chain": "seicomart",
+ "product_id": "20261130_11",
+ "name": "しょうが焼き弁当",
+ "category": null,
+ "price_excl_tax": 698,
+ "price_incl_tax": 753.84,
+ "launch_date": "2026-12-01",
+ "launch_text": "12月1日(火)",
+ "regions": [
+  "北海道",
+  "茨城県",
+  "埼玉県"
+ ],
+ "region_text": "北海道、茨城県・埼玉県",
+ "description": "しょうががやみつき！特製タレを絡めたジューシーなお肉！",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": {
+  "北海道": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 698,
+   "price_incl_tax": 753.84,
+   "launch_date": "2026-12-01",
+   "launch_text": "12月1日(火)",
+   "url": "https://www.seicomart.co.jp/instore/new.html"
+  },
+  "茨城県・埼玉県": {
+   "region_text": "茨城県・埼玉県",
+   "regions": [
+    "茨城県",
+    "埼玉県"
+   ],
+   "price_excl_tax": null,
+   "price_incl_tax": null,
+   "launch_date": null,
+   "launch_text": "-",
+   "url": "https://www.seicomart.co.jp/instore/new.html"
+  }
+ },
+ "official_url": "https://www.seicomart.co.jp/instore/new.html",
+ "first_seen_at": "2026-11-30T07:01:04+09:00",
+ "fetched_at": "2026-11-30T07:01:04+09:00",
+ "source_list": "new",
+ "image": null
+}

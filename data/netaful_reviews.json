@@ -2784,6 +2784,18 @@
   ],
   "lawson": [
    {
+    "date": "2026-11-26T10:30:00",
+    "id": 214837,
+    "link": "https://netaful.jp/lawson/0214837.html",
+    "product_name": "盛りすぎ！1日分の野菜ちゃんぽん",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/11/lawson-morisugi-champon-007-485x364.jpg",
+     "width": 485
+    },
+    "title": "【ローソン】「盛りすぎ！1日分の野菜ちゃんぽん」599円！野菜50%増量で8種の具材がもりもり"
+   },
+   {
     "date": "2026-11-22T14:30:00",
     "id": 213127,
     "link": "https://netaful.jp/lawson/0213127.html",
@@ -5639,6 +5651,54 @@
    }
   ],
   "seven": [
+   {
+    "date": "2026-11-29T14:00:00",
+    "id": 216438,
+    "link": "https://netaful.jp/seven-eleven/0216438.html",
+    "product_name": "ななチキ",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/11/711-nanachiki-half-price-004-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「ななチキ」は1個86g！肉汁じゅわっとジューシーで、2個を一気に食べた"
+   },
+   {
+    "date": "2026-11-29T13:30:00",
+    "id": 216430,
+    "link": "https://netaful.jp/seven-eleven/0216430.html",
+    "product_name": "アメリカンドッグ",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/11/711-american-dog-007-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「アメリカンドッグ」は冷めてももっちり！ソーセージがしっかり入った定番の味わい"
+   },
+   {
+    "date": "2026-11-29T10:00:00",
+    "id": 216379,
+    "link": "https://netaful.jp/seven-eleven/0216379.html",
+    "product_name": "若鶏のからあげ",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/11/711-wakadori-karaage-half-price-003-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】久しぶりに食べた「若鶏のからあげ」は1個約39g！リニューアルで大きくなっていた"
+   },
+   {
+    "date": "2026-11-29T09:30:00",
+    "id": 216394,
+    "link": "https://netaful.jp/seven-eleven/0216394.html",
+    "product_name": "五目春巻",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/11/711-harumaki-half-price-004-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「五目春巻」は1本55g！冷めてもサクサクで、そのまま食べて美味しかった"
+   },
    {
     "date": "2026-11-21T14:00:00",
     "id": 213085,
@@ -12165,13 +12225,8 @@
    }
   ]
  },
- "errors": [
-  "seven tag=911 page=1: JSON解析失敗 Expecting value [13861バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "familymart tag=910 page=1: JSON解析失敗 Expecting value [13976バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "lawson tag=921 page=1: JSON解析失敗 Expecting value [13977バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
-  "ministop tag=1064 page=1: JSON解析失敗 Expecting value [13962バイト, text/html, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)"
- ],
- "fetched_at": "2026-11-29T07:08:57+09:00",
+ "errors": [],
+ "fetched_at": "2026-11-30T07:01:14+09:00",
  "matches": {
   "familymart-0412018": [
    210488
@@ -12211,6 +12266,9 @@
   ],
   "lawson-1534280": [
    212929
+  ],
+  "lawson-1534482": [
+   214837
   ],
   "seven-040795": [
    210970

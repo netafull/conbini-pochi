@@ -1,0 +1,50 @@
+{
+ "chain": "seicomart",
+ "product_id": "20261130_02",
+ "name": "道産かぼちゃのあんこのせ",
+ "category": null,
+ "price_excl_tax": 148,
+ "price_incl_tax": 159.84,
+ "launch_date": "2026-12-03",
+ "launch_text": "12月3日(木)",
+ "regions": [
+  "北海道",
+  "茨城県",
+  "埼玉県"
+ ],
+ "region_text": "北海道、茨城県・埼玉県",
+ "description": "ほくほくしたかぼちゃを、十勝産小豆のやわらかな甘みの餡とおいしく！",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": {
+  "北海道": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 148,
+   "price_incl_tax": 159.84,
+   "launch_date": "2026-12-03",
+   "launch_text": "12月3日(木)",
+   "url": "https://www.seicomart.co.jp/instore/new.html"
+  },
+  "茨城県・埼玉県": {
+   "region_text": "茨城県・埼玉県",
+   "regions": [
+    "茨城県",
+    "埼玉県"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "launch_date": "2026-12-03",
+   "launch_text": "12月3日(木)",
+   "url": "https://www.seicomart.co.jp/instore/new.html"
+  }
+ },
+ "official_url": "https://www.seicomart.co.jp/instore/new.html",
+ "first_seen_at": "2026-11-30T07:01:04+09:00",
+ "fetched_at": "2026-11-30T07:01:04+09:00",
+ "source_list": "new",
+ "image": null
+}
