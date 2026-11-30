@@ -544,6 +544,43 @@ class TestSeoPages(unittest.TestCase):
         self.assertNotIn("Product", h)
 
 
+class TestChainPageHeadingAndLead(unittest.TestCase):
+    TODAY = __import__("datetime").date(2026, 12, 3)  # 週の開始は 2026-11-30(月)
+
+    @staticmethod
+    def _it(i, date):
+        return {"chain": "seven", "product_id": str(i), "name": f"商品{i}", "launch_date": date}
+
+    def test_heading(self):
+        self.assertEqual(gs.chain_page_heading("セブンイレブン"), "セブンイレブンの新商品一覧")
+
+    def test_lead_newest_and_this_week(self):
+        items = [self._it(1, "2026-12-02"), self._it(2, "2026-12-02"), self._it(3, "2026-12-02"),
+                 self._it(4, "2026-11-30"), self._it(5, "2026-11-20")]
+        lead = gs.chain_page_lead(items, today=self.TODAY)
+        self.assertIn("最新は12月2日発売の3件。", lead)
+        self.assertIn('<a href="/weeks/2026-11-30/">今週（11月30日〜）の新商品</a>は4件です。', lead)
+        self.assertTrue(lead.startswith('<p class="lead"'))
+
+    def test_lead_omits_week_sentence_when_zero(self):
+        lead = gs.chain_page_lead([self._it(1, "2026-11-20")], today=self.TODAY)
+        self.assertIn("最新は11月20日発売の1件。", lead)
+        self.assertNotIn("今週", lead)
+
+    def test_lead_empty_items(self):
+        self.assertEqual(gs.chain_page_lead([], today=self.TODAY), "")
+
+    def test_render_grid_page_lead_is_optional(self):
+        items = [self._it(1, "2026-12-02")]
+        base = gs.render_grid_page("T", "D", items, "https://x/", heading="H")
+        self.assertEqual(base, gs.render_grid_page("T", "D", items, "https://x/", heading="H", lead_html=""))
+        self.assertNotIn('class="lead"', base)
+        with_lead = gs.render_grid_page("T", "D", items, "https://x/", heading="H",
+                                        lead_html='<p class="lead">x</p>')
+        self.assertIn('<p class="lead">x</p>', with_lead)
+        self.assertIn("H (1件)</h1>", with_lead)
+
+
 class TestSitemapLastmod(unittest.TestCase):
     def it(self, chain, pid, seen, fetched, launch="2026-10-01"):
         return {"chain": chain, "product_id": pid, "name": pid, "launch_date": launch,

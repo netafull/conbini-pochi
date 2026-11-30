@@ -818,10 +818,12 @@ def chain_options() -> str:
 def render_grid_page(title: str, description: str, items: list[dict], canonical: str,
                       show_filters: bool = True, review_chain: str | None = None,
                       heading: str | None = None,
-                      crumbs: list[tuple[str, str]] | None = None) -> str:
+                      crumbs: list[tuple[str, str]] | None = None,
+                      lead_html: str = "") -> str:
     """heading: ページ見出し(h1)。省略時はtitleと同じ。titleは検索結果に出る<title>用で、
     チェーン別ページのように見出しと変えたいときに分ける。crumbs: パンくずの(名前, URL)の並び。"""
     heading = heading or title
+    leadline = (lead_html + "\n") if lead_html else ""   # 導入文が無いページでは空行も出さない（従来の出力と完全一致）
     ld = breadcrumb_ld(crumbs) if crumbs else ""
     nav = breadcrumb_nav(crumbs) if crumbs else ""
     navline = (nav + "\n") if nav else ""   # パンくずが無いページでは空白行も出さない（従来の出力と完全一致させる）
@@ -839,7 +841,7 @@ def render_grid_page(title: str, description: str, items: list[dict], canonical:
 {chain_options()}</select></label>
 </div>"""
     body = f"""<h1 class="page-title">{esc(heading)} ({len(items)}件)</h1>
-{navline}{filters}
+{navline}{leadline}{filters}
 {render_grouped(items)}
 {render_ad_template() if show_filters else ""}
 {SORT_JS if show_filters else ""}
@@ -1195,6 +1197,38 @@ def chain_page_title(chain_name: str) -> str:
     return f"{chain_name}の新商品一覧（発売日順）"
 
 
+def chain_page_heading(chain_name: str) -> str:
+    return f"{chain_name}の新商品一覧"
+
+
+def _md(iso: str) -> str:
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.month}月{d.day}日"
+
+
+def chain_page_lead(items: list[dict], today: datetime.date | None = None) -> str:
+    """チェーン別ページの導入文(事実のみ)。最新の発売日とその件数、今週(JST)の件数と週アーカイブへのリンク。"""
+    dates = []
+    for it in items:
+        d = effective_date(it)
+        if d:
+            try:
+                datetime.date.fromisoformat(d)
+            except ValueError:
+                continue
+            dates.append(d)
+    if not dates:
+        return ""
+    newest = max(dates)
+    text = f"最新は{esc(_md(newest))}発売の{dates.count(newest)}件。"
+    today = today or datetime.datetime.now(JST).date()
+    wk = week_start(today.isoformat())
+    n_week = sum(1 for d in dates if week_start(d) == wk)
+    if n_week:
+        text += (f'<a href="/weeks/{wk}/">今週（{esc(_md(wk))}〜）の新商品</a>は{n_week}件です。')
+    return f'<p class="lead" style="font-size:14px;color:var(--muted);margin:8px 0 12px">{text}</p>'
+
+
 def chain_page_description(chain_name: str, items: list[dict]) -> str:
     """チェーン別ページの説明文。件数と、いちばん新しい商品名(最大3件)の事実の組み立てだけ。
     載せていない項目(ミニストップのカロリー等)は名乗らない。長くなるときは商品名を減らす。"""
@@ -1515,7 +1549,8 @@ def main() -> int:
         canonical = CONFIG.get("site_url", "") + f"chains/{c['slug']}/"
         page = render_grid_page(
             chain_page_title(c["name"]), chain_page_description(c["name"], chain_items), chain_items,
-            canonical, review_chain=c["slug"], heading=c["name"],
+            canonical, review_chain=c["slug"], heading=chain_page_heading(c["name"]),
+            lead_html=chain_page_lead(chain_items),
             crumbs=[("トップ", CONFIG.get("site_url", "")), (c["name"], canonical)],
         )
         (cdir / "index.html").write_text(page, encoding="utf-8")
