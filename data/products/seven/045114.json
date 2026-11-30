@@ -1,0 +1,53 @@
+{
+ "chain": "seven",
+ "product_id": "045114",
+ "name": "おおきなおむすび銀鮭ハラスときのこ",
+ "category": null,
+ "price_excl_tax": 248,
+ "price_incl_tax": 267.84,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "岐阜県",
+  "愛知県",
+  "三重県"
+ ],
+ "region_text": "岐阜県、愛知県、三重県",
+ "description": "脂乗りの良い「銀鮭ハラス」と相性の良い「しめじ」を混ぜ込んだ、食べ応えある大きなおむすびです。",
+ "nutrition": {
+  "kcal": 304.0,
+  "protein_g": 6.0,
+  "fat_g": 6.9,
+  "carbs_g": 55.6,
+  "sugar_g": 53.2,
+  "fiber_g": 2.4,
+  "salt_g": 2.5,
+  "raw": "熱量：304kcal、たんぱく質：6.0g、脂質：6.9g、炭水化物：55.6g（糖質：53.2g、食物繊維：2.4g）、食塩相当量：2.5g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "tokai": {
+   "region_text": "岐阜県、愛知県、三重県",
+   "regions": [
+    "岐阜県",
+    "愛知県",
+    "三重県"
+   ],
+   "price_excl_tax": 248,
+   "price_incl_tax": 267.84,
+   "url": "https://www.sej.co.jp/products/a/item/045114/tokai/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/045114/tokai/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/045114/tokai/"
+ ],
+ "first_seen_at": "2026-12-01T07:04:56+09:00",
+ "fetched_at": "2026-12-01T07:04:56+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

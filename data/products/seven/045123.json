@@ -1,0 +1,52 @@
+{
+ "chain": "seven",
+ "product_id": "045123",
+ "name": "ハンバーグ弁当　デミグラスソース",
+ "category": null,
+ "price_excl_tax": 798,
+ "price_incl_tax": 861.84,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "岡山県",
+  "四国"
+ ],
+ "region_text": "岡山県、四国",
+ "description": "うま味と肉汁を閉じ込めたハンバーグをデミグラスソースで味わう弁当。",
+ "nutrition": {
+  "kcal": 718.0,
+  "protein_g": 29.6,
+  "fat_g": 21.2,
+  "carbs_g": 103.7,
+  "sugar_g": 100.8,
+  "fiber_g": 2.9,
+  "salt_g": 3.0,
+  "raw": "熱量：718kcal、たんぱく質：29.6g、脂質：21.2g、炭水化物：103.7g（糖質：100.8g、食物繊維：2.9g）、食塩相当量：3g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "shikoku": {
+   "region_text": "岡山県、四国",
+   "regions": [
+    "岡山県",
+    "四国"
+   ],
+   "price_excl_tax": 798,
+   "price_incl_tax": 861.84,
+   "url": "https://www.sej.co.jp/products/a/item/045123/shikoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/045123/shikoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/045123/shikoku/"
+ ],
+ "first_seen_at": "2026-12-01T07:06:14+09:00",
+ "fetched_at": "2026-12-01T07:06:14+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

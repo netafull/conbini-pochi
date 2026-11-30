@@ -1,0 +1,53 @@
+{
+ "chain": "seven",
+ "product_id": "045099",
+ "name": "炙り焼きソーセージ＆チキンカツ弁当",
+ "category": null,
+ "price_excl_tax": 698,
+ "price_incl_tax": 753.84,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "岐阜県",
+  "愛知県",
+  "三重県"
+ ],
+ "region_text": "岐阜県、愛知県、三重県",
+ "description": "チキンカツとソーセージの２種のおかずを盛り込んだお弁当です。",
+ "nutrition": {
+  "kcal": 741.0,
+  "protein_g": 23.8,
+  "fat_g": 34.5,
+  "carbs_g": 84.7,
+  "sugar_g": 83.0,
+  "fiber_g": 1.7,
+  "salt_g": 2.7,
+  "raw": "熱量：741kcal、たんぱく質：23.8g、脂質：34.5g、炭水化物：84.7g（糖質：83.0g、食物繊維：1.7g）、食塩相当量：2.7g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "tokai": {
+   "region_text": "岐阜県、愛知県、三重県",
+   "regions": [
+    "岐阜県",
+    "愛知県",
+    "三重県"
+   ],
+   "price_excl_tax": 698,
+   "price_incl_tax": 753.84,
+   "url": "https://www.sej.co.jp/products/a/item/045099/tokai/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/045099/tokai/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/045099/tokai/"
+ ],
+ "first_seen_at": "2026-12-01T07:05:14+09:00",
+ "fetched_at": "2026-12-01T07:05:14+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

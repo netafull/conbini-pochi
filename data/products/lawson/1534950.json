@@ -1,0 +1,31 @@
+{
+ "chain": "lawson",
+ "product_id": "1534950",
+ "name": "地雷也監修　海老天むす",
+ "category": null,
+ "price_excl_tax": null,
+ "price_incl_tax": 297,
+ "launch_date": "2026-12-01",
+ "launch_text": "2026.12.01",
+ "regions": null,
+ "region_text": null,
+ "description": "1985年創業の天むす専門店「地雷也」監修。刻んだ高菜を混ぜ込んだご飯で、ホワイトペッパーをきかせた海老天を2個サンドしたちょっと贅沢な天むすです。",
+ "nutrition": {
+  "kcal": 215.0,
+  "protein_g": 5.2,
+  "fat_g": 4.5,
+  "carbs_g": 39.2,
+  "sugar_g": 37.4,
+  "fiber_g": 1.8,
+  "salt_g": 1.63,
+  "raw": "\r\n\t\t<div class=\"table ac_box\">\r\n\t\t\t<h3>栄養成分<span>【1包装当たり】</span></h3>\r\n\t\t\t<div id=\"nutritionFacts_table_in\" class=\"ac_wrap\"><div class=\"ac_in\">\r\n\t\t\t\t<ul class=\"tbody\">\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>熱量</dt>\r\n\t\t\t\t\t\t<dd>215kcal</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>たんぱく質</dt>\r\n\t\t\t\t\t\t<dd>5.2g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>脂質</dt>\r\n\t\t\t\t\t\t<dd>4.5g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>炭水化物</dt>\r\n\t\t\t\t\t\t<dd>39.2g</dd>\r\n\t\t\t\t\t</dl>\r\n\t\t\t\t\t<ul>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>糖質</dt>\r\n\t\t\t\t\t\t<dd>37.4g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>食物繊維</dt>\r\n\t\t\t\t\t\t<dd>1.8g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t</ul>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>食塩相当量</dt>\r\n\t\t\t\t\t\t<dd>1.63g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t</ul>\r\n\t\t\t"
+ },
+ "allergens": [],
+ "spec": "規格（内容量）: 1食",
+ "variants": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1534950_1996.html",
+ "first_seen_at": "2026-12-01T07:08:22+09:00",
+ "fetched_at": "2026-12-01T07:08:22+09:00",
+ "source_list": "/recommend/new/list/1534957_5162.html",
+ "image": null
+}

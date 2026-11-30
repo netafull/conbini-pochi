@@ -1,0 +1,68 @@
+{
+ "chain": "seven",
+ "product_id": "054173",
+ "name": "フルーツミックスサンド",
+ "category": null,
+ "price_excl_tax": 388,
+ "price_incl_tax": 419.04,
+ "launch_date": "2026-12-09",
+ "launch_text": "2026年12月09日（水）以降順次発売",
+ "regions": [
+  "東北",
+  "埼玉県",
+  "千葉県",
+  "東京都",
+  "神奈川県",
+  "新潟県",
+  "北陸",
+  "東海",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": "東北、埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、東海、九州、沖縄",
+ "description": "黄桃、白桃、みかん、パインを盛り付けたスイーツとしても楽しめるフルーツサンドです。",
+ "nutrition": {
+  "kcal": 263.0,
+  "protein_g": 5.4,
+  "fat_g": 10.0,
+  "carbs_g": 38.7,
+  "sugar_g": 37.1,
+  "fiber_g": 1.6,
+  "salt_g": 0.54,
+  "raw": "熱量：263kcal、たんぱく質：5.4g、脂質：10.0g、炭水化物：38.7g（糖質：37.1g、食物繊維：1.6g）、食塩相当量：0.54g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "okinawa": {
+   "region_text": "東北、埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、東海、九州、沖縄",
+   "regions": [
+    "東北",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "新潟県",
+    "北陸",
+    "東海",
+    "九州",
+    "沖縄"
+   ],
+   "price_excl_tax": 388,
+   "price_incl_tax": 419.04,
+   "url": "https://www.sej.co.jp/products/a/item/054173/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/054173/okinawa/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/054173/okinawa/"
+ ],
+ "first_seen_at": "2026-12-01T07:06:51+09:00",
+ "fetched_at": "2026-12-01T07:06:51+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

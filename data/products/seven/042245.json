@@ -1,0 +1,46 @@
+{
+ "chain": "seven",
+ "product_id": "042245",
+ "name": "粒あんおはぎ２個入り",
+ "category": null,
+ "price_excl_tax": 298,
+ "price_incl_tax": 321.84,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "東北"
+ ],
+ "region_text": "東北",
+ "description": "うるち米ともち米を一緒に炊き上げたもちもち食感の御飯を、北海道産小豆使用の粒あんで包み込んだおはぎです。",
+ "nutrition": {
+  "kcal": 363.0,
+  "protein_g": 10.4,
+  "fat_g": 1.1,
+  "carbs_g": 82.2,
+  "sugar_g": 73.6,
+  "fiber_g": 8.6,
+  "salt_g": 0.77,
+  "raw": "熱量：363kcal、たんぱく質：10.4g、脂質：1.1g、炭水化物：82.2g（糖質：73.6g、食物繊維：8.6g）、食塩相当量：0.77g"
+ },
+ "allergens": [],
+ "spec": null,
+ "variants": {
+  "tohoku": {
+   "region_text": "東北",
+   "regions": [
+    "東北"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042245/tohoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042245/tohoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042245/tohoku/"
+ ],
+ "first_seen_at": "2026-12-01T07:02:14+09:00",
+ "fetched_at": "2026-12-01T07:02:14+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

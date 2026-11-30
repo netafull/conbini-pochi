@@ -1,0 +1,38 @@
+{
+ "chain": "dailyyamazaki",
+ "product_id": "137893",
+ "name": "フライドチキンサンド",
+ "category": "パン",
+ "price_excl_tax": 361,
+ "price_incl_tax": 389,
+ "launch_date": "2026-12-01",
+ "launch_text": "12月度(12月1日(火)発売)のデイリーホット新商品",
+ "regions": null,
+ "region_text": null,
+ "description": "フライドチキンをサンドし、バジルマヨソースと粒野菜ケチャップ、マヨネーズで味付し、表面にチーズをのせて香ばしく焼き上げました。",
+ "nutrition": {
+  "kcal": 406.0,
+  "protein_g": null,
+  "fat_g": null,
+  "carbs_g": null,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": null,
+  "raw": "熱量：406kcal"
+ },
+ "allergens": [
+  "卵",
+  "小麦",
+  "乳成分",
+  "大豆",
+  "鶏肉",
+  "りんご"
+ ],
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.daily-yamazaki.jp/new/",
+ "first_seen_at": "2026-12-01T07:08:33+09:00",
+ "fetched_at": "2026-12-01T07:08:33+09:00",
+ "source_list": "new",
+ "image": null
+}

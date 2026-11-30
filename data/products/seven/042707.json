@@ -1,0 +1,150 @@
+{
+ "chain": "seven",
+ "product_id": "042707",
+ "name": "にんにく推しサンドおむすびフライドチキン",
+ "category": null,
+ "price_excl_tax": 298,
+ "price_incl_tax": 321.84,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "全国"
+ ],
+ "region_text": "全国",
+ "description": "ブラックペッパーやガーリックなどのスパイスを効かせたフライドチキンおむすびです。さらにガーリックマヨネーズを組み合わせた、やみつき感のある味わいです。",
+ "nutrition": {
+  "kcal": 367.0,
+  "protein_g": 11.9,
+  "fat_g": 13.1,
+  "carbs_g": 51.9,
+  "sugar_g": 48.9,
+  "fiber_g": 3.0,
+  "salt_g": 3.1,
+  "raw": "熱量：367kcal、たんぱく質：11.9g、脂質：13.1g、炭水化物：51.9g（糖質：48.9g、食物繊維：3.0g）、食塩相当量：3.1g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/hokkaido/"
+  },
+  "tohoku": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/tohoku/"
+  },
+  "kanto": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/kanto/"
+  },
+  "koshinetsu": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/koshinetsu/"
+  },
+  "hokuriku": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/hokuriku/"
+  },
+  "tokai": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/tokai/"
+  },
+  "kinki": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/kinki/"
+  },
+  "chugoku": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/chugoku/"
+  },
+  "shikoku": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/shikoku/"
+  },
+  "kyushu": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/kyushu/"
+  },
+  "okinawa": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/042707/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042707/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042707/chugoku/",
+  "https://www.sej.co.jp/products/a/item/042707/hokkaido/",
+  "https://www.sej.co.jp/products/a/item/042707/hokuriku/",
+  "https://www.sej.co.jp/products/a/item/042707/kanto/",
+  "https://www.sej.co.jp/products/a/item/042707/kinki/",
+  "https://www.sej.co.jp/products/a/item/042707/koshinetsu/",
+  "https://www.sej.co.jp/products/a/item/042707/kyushu/",
+  "https://www.sej.co.jp/products/a/item/042707/okinawa/",
+  "https://www.sej.co.jp/products/a/item/042707/shikoku/",
+  "https://www.sej.co.jp/products/a/item/042707/tohoku/",
+  "https://www.sej.co.jp/products/a/item/042707/tokai/"
+ ],
+ "first_seen_at": "2026-12-01T07:01:32+09:00",
+ "fetched_at": "2026-12-01T07:01:32+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

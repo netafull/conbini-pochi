@@ -1,0 +1,40 @@
+{
+ "chain": "dailyyamazaki",
+ "product_id": "137774",
+ "name": "焼肉重",
+ "category": "お弁当",
+ "price_excl_tax": 621,
+ "price_incl_tax": 670,
+ "launch_date": "2026-12-01",
+ "launch_text": "12月度(12月1日(火)発売)のデイリーホット新商品",
+ "regions": null,
+ "region_text": null,
+ "description": "ご飯に焼き肉炒めとコロッケを乗せ、キャベツとマヨネーズを組み合わせて仕上げた、スタミナボリューム系弁当です。　※豚バラスライスの製造ラインでは、エビ、イカを使用した製品を製造しています。",
+ "nutrition": {
+  "kcal": 611.0,
+  "protein_g": null,
+  "fat_g": null,
+  "carbs_g": null,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": null,
+  "raw": "熱量：611kcal"
+ },
+ "allergens": [
+  "卵",
+  "小麦",
+  "乳成分",
+  "大豆",
+  "豚肉",
+  "鶏肉",
+  "ごま",
+  "りんご"
+ ],
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.daily-yamazaki.jp/new/",
+ "first_seen_at": "2026-12-01T07:08:33+09:00",
+ "fetched_at": "2026-12-01T07:08:33+09:00",
+ "source_list": "new",
+ "image": null
+}

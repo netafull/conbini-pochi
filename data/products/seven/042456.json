@@ -1,0 +1,97 @@
+{
+ "chain": "seven",
+ "product_id": "042456",
+ "name": "イカフライおかか御飯（もち麦）",
+ "category": null,
+ "price_excl_tax": 430,
+ "price_incl_tax": 464.4,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "東北",
+  "埼玉県",
+  "千葉県",
+  "東京都",
+  "神奈川県",
+  "島根県",
+  "広島県",
+  "山口県"
+ ],
+ "region_text": "東北、埼玉県、千葉県、東京都、神奈川県、島根県、広島県、山口県",
+ "description": "麦飯にイカフライ，れんこんのきんぴら，玉子そぼろを盛り付けたお弁当です。",
+ "nutrition": {
+  "kcal": 536.0,
+  "protein_g": 13.7,
+  "fat_g": 23.0,
+  "carbs_g": 71.8,
+  "sugar_g": 65.3,
+  "fiber_g": 6.5,
+  "salt_g": 2.7,
+  "raw": "熱量：536kcal、たんぱく質：13.7g、脂質：23.0g、炭水化物：71.8g（糖質：65.3g、食物繊維：6.5g）、食塩相当量：2.7g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "tohoku": {
+   "region_text": "東北、埼玉県、千葉県、東京都、神奈川県、島根県、広島県、山口県",
+   "regions": [
+    "東北",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "島根県",
+    "広島県",
+    "山口県"
+   ],
+   "price_excl_tax": 430,
+   "price_incl_tax": 464.4,
+   "url": "https://www.sej.co.jp/products/a/item/042456/tohoku/"
+  },
+  "kanto": {
+   "region_text": "東北、埼玉県、千葉県、東京都、神奈川県、島根県、広島県、山口県",
+   "regions": [
+    "東北",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "島根県",
+    "広島県",
+    "山口県"
+   ],
+   "price_excl_tax": 430,
+   "price_incl_tax": 464.4,
+   "url": "https://www.sej.co.jp/products/a/item/042456/kanto/"
+  },
+  "chugoku": {
+   "region_text": "東北、埼玉県、千葉県、東京都、神奈川県、島根県、広島県、山口県",
+   "regions": [
+    "東北",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "島根県",
+    "広島県",
+    "山口県"
+   ],
+   "price_excl_tax": 430,
+   "price_incl_tax": 464.4,
+   "url": "https://www.sej.co.jp/products/a/item/042456/chugoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042456/tohoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042456/chugoku/",
+  "https://www.sej.co.jp/products/a/item/042456/kanto/",
+  "https://www.sej.co.jp/products/a/item/042456/tohoku/"
+ ],
+ "first_seen_at": "2026-12-01T07:02:38+09:00",
+ "fetched_at": "2026-12-01T07:02:38+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

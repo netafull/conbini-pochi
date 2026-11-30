@@ -1,0 +1,22 @@
+{
+ "chain": "dailyyamazaki",
+ "product_id": "137265",
+ "name": "チャーシュー高菜丼",
+ "category": "お弁当",
+ "price_excl_tax": 647,
+ "price_incl_tax": 698,
+ "launch_date": "2026-12-01",
+ "launch_text": "12月1日（火）発売の新商品",
+ "regions": null,
+ "region_text": null,
+ "description": "スライスしたチャーシューと、高菜、ゆでたまごをのせたボリュームのある弁当です。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.daily-yamazaki.jp/new/",
+ "first_seen_at": "2026-12-01T07:08:33+09:00",
+ "fetched_at": "2026-12-01T07:08:33+09:00",
+ "source_list": "new",
+ "image": null
+}

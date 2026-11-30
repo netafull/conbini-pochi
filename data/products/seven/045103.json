@@ -1,0 +1,48 @@
+{
+ "chain": "seven",
+ "product_id": "045103",
+ "name": "おおきなおむすび　　　わかめ",
+ "category": null,
+ "price_excl_tax": 220,
+ "price_incl_tax": 237.6,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "近畿"
+ ],
+ "region_text": "近畿",
+ "description": "だしで炊いたご飯に、三陸産わかめを混ぜ込んだ風味豊かな味わいのおむすびです。",
+ "nutrition": {
+  "kcal": 240.0,
+  "protein_g": 4.7,
+  "fat_g": 1.7,
+  "carbs_g": 52.7,
+  "sugar_g": 50.2,
+  "fiber_g": 2.5,
+  "salt_g": 3.4,
+  "raw": "熱量：240kcal、たんぱく質：4.7g、脂質：1.7g、炭水化物：52.7g（糖質：50.2g、食物繊維：2.5g）、食塩相当量：3.4g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "近畿",
+   "regions": [
+    "近畿"
+   ],
+   "price_excl_tax": 220,
+   "price_incl_tax": 237.6,
+   "url": "https://www.sej.co.jp/products/a/item/045103/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/045103/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/045103/kinki/"
+ ],
+ "first_seen_at": "2026-12-01T07:05:26+09:00",
+ "fetched_at": "2026-12-01T07:05:26+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

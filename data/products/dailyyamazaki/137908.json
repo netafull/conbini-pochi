@@ -1,0 +1,36 @@
+{
+ "chain": "dailyyamazaki",
+ "product_id": "137908",
+ "name": "しっとりカップケーキ(チョコ)",
+ "category": "パン",
+ "price_excl_tax": 139,
+ "price_incl_tax": 150,
+ "launch_date": "2026-12-01",
+ "launch_text": "12月度(12月1日(火)発売)のデイリーホット新商品",
+ "regions": null,
+ "region_text": null,
+ "description": "しっとりとした食感のチョコケーキ生地をカップに絞り焼き上げました。※はちみつが含まれますので、1歳未満の乳児には与えない様、ご注意ください。",
+ "nutrition": {
+  "kcal": 169.0,
+  "protein_g": null,
+  "fat_g": null,
+  "carbs_g": null,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": null,
+  "raw": "熱量：169kcal"
+ },
+ "allergens": [
+  "卵",
+  "小麦",
+  "乳成分",
+  "大豆"
+ ],
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.daily-yamazaki.jp/new/",
+ "first_seen_at": "2026-12-01T07:08:33+09:00",
+ "fetched_at": "2026-12-01T07:08:33+09:00",
+ "source_list": "new",
+ "image": null
+}

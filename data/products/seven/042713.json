@@ -1,0 +1,51 @@
+{
+ "chain": "seven",
+ "product_id": "042713",
+ "name": "味付海苔おにぎり　海老マヨネーズ",
+ "category": null,
+ "price_excl_tax": 220,
+ "price_incl_tax": 237.6,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "千葉県"
+ ],
+ "region_text": "千葉県",
+ "description": "プリッとした海老に甘みのあるマヨネーズを合わせて中具にした、手巻タイプの味付海苔おにぎりです。",
+ "nutrition": {
+  "kcal": 255.0,
+  "protein_g": 4.3,
+  "fat_g": 9.2,
+  "carbs_g": 39.7,
+  "sugar_g": 37.8,
+  "fiber_g": 1.9,
+  "salt_g": 1.3,
+  "raw": "熱量：255kcal、たんぱく質：4.3g、脂質：9.2g、炭水化物：39.7g（糖質：37.8g、食物繊維：1.9g）、食塩相当量：1.3g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦",
+  "えび"
+ ],
+ "spec": null,
+ "variants": {
+  "kanto": {
+   "region_text": "千葉県",
+   "regions": [
+    "千葉県"
+   ],
+   "price_excl_tax": 220,
+   "price_incl_tax": 237.6,
+   "url": "https://www.sej.co.jp/products/a/item/042713/kanto/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042713/kanto/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042713/kanto/"
+ ],
+ "first_seen_at": "2026-12-01T07:03:21+09:00",
+ "fetched_at": "2026-12-01T07:03:21+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

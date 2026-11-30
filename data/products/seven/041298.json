@@ -1,0 +1,48 @@
+{
+ "chain": "seven",
+ "product_id": "041298",
+ "name": "銀しゃりむすび　ゆず明太子",
+ "category": null,
+ "price_excl_tax": 158,
+ "price_incl_tax": 170.64,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "九州",
+  "沖縄"
+ ],
+ "region_text": "九州、沖縄",
+ "description": "お米のおいしさをまっすぐ味わう、御飯と中具のシンプルな銀しゃりむすびです。博多辛子明太子を使用した「ゆず明太子」を中具に合わせました。",
+ "nutrition": {
+  "kcal": 170.0,
+  "protein_g": 3.4,
+  "fat_g": 0.8,
+  "carbs_g": 38.0,
+  "sugar_g": 36.5,
+  "fiber_g": 1.5,
+  "salt_g": 1.3,
+  "raw": "熱量：170kcal、たんぱく質：3.4g、脂質：0.8g、炭水化物：38.0g（糖質：36.5g、食物繊維：1.5g）、食塩相当量：1.3g"
+ },
+ "allergens": [],
+ "spec": null,
+ "variants": {
+  "okinawa": {
+   "region_text": "九州、沖縄",
+   "regions": [
+    "九州",
+    "沖縄"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/041298/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/041298/okinawa/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/041298/okinawa/"
+ ],
+ "first_seen_at": "2026-12-01T07:06:38+09:00",
+ "fetched_at": "2026-12-01T07:06:38+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

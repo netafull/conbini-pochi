@@ -1,0 +1,54 @@
+{
+ "chain": "seven",
+ "product_id": "045108",
+ "name": "オムライスおむすび　トマトソース",
+ "category": null,
+ "price_excl_tax": 198,
+ "price_incl_tax": 213.84,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "岐阜県",
+  "愛知県",
+  "三重県"
+ ],
+ "region_text": "岐阜県、愛知県、三重県",
+ "description": "バターで炒めたケチャップライスにトマトソースを合わせ、ふんわりと焼き上げたオムレツを組み合わせたおむすびです。",
+ "nutrition": {
+  "kcal": 255.0,
+  "protein_g": 7.8,
+  "fat_g": 10.8,
+  "carbs_g": 32.4,
+  "sugar_g": 30.7,
+  "fiber_g": 1.7,
+  "salt_g": 2.8,
+  "raw": "熱量：255kcal、たんぱく質：7.8g、脂質：10.8g、炭水化物：32.4g（糖質：30.7g、食物繊維：1.7g）、食塩相当量：2.8g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "tokai": {
+   "region_text": "岐阜県、愛知県、三重県",
+   "regions": [
+    "岐阜県",
+    "愛知県",
+    "三重県"
+   ],
+   "price_excl_tax": 198,
+   "price_incl_tax": 213.84,
+   "url": "https://www.sej.co.jp/products/a/item/045108/tokai/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/045108/tokai/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/045108/tokai/"
+ ],
+ "first_seen_at": "2026-12-01T07:05:02+09:00",
+ "fetched_at": "2026-12-01T07:05:02+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

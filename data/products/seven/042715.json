@@ -1,0 +1,48 @@
+{
+ "chain": "seven",
+ "product_id": "042715",
+ "name": "新潟県産新之助おむすび　紅鮭とすじこ醤油漬け",
+ "category": null,
+ "price_excl_tax": 288,
+ "price_incl_tax": 311.04,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "新潟県"
+ ],
+ "region_text": "新潟県",
+ "description": "新潟県産新之助を使用したおむすびです。中具にはおにぎりの人気具材の「鮭」と「筋子」を組合せました。",
+ "nutrition": {
+  "kcal": 191.0,
+  "protein_g": 5.4,
+  "fat_g": 2.2,
+  "carbs_g": 38.1,
+  "sugar_g": 36.5,
+  "fiber_g": 1.6,
+  "salt_g": 1.8,
+  "raw": "熱量：191kcal、たんぱく質：5.4g、脂質：2.2g、炭水化物：38.1g（糖質：36.5g、食物繊維：1.6g）、食塩相当量：1.8g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "koshinetsu": {
+   "region_text": "新潟県",
+   "regions": [
+    "新潟県"
+   ],
+   "price_excl_tax": 288,
+   "price_incl_tax": 311.04,
+   "url": "https://www.sej.co.jp/products/a/item/042715/koshinetsu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042715/koshinetsu/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042715/koshinetsu/"
+ ],
+ "first_seen_at": "2026-12-01T07:04:03+09:00",
+ "fetched_at": "2026-12-01T07:04:03+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

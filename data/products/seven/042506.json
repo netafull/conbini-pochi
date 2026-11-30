@@ -1,0 +1,48 @@
+{
+ "chain": "seven",
+ "product_id": "042506",
+ "name": "おおきなおむすび北海道産鮭",
+ "category": null,
+ "price_excl_tax": 218,
+ "price_incl_tax": 235.44,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "北海道"
+ ],
+ "region_text": "北海道",
+ "description": "北海道産の鮭フレークを具材に使用した、シンプルながら食べ応えのある大きなおむすびです。",
+ "nutrition": {
+  "kcal": 264.0,
+  "protein_g": 5.9,
+  "fat_g": 2.0,
+  "carbs_g": 57.0,
+  "sugar_g": 54.4,
+  "fiber_g": 2.6,
+  "salt_g": 1.3,
+  "raw": "熱量：264kcal、たんぱく質：5.9g、脂質：2.0g、炭水化物：57.0g（糖質：54.4g、食物繊維：2.6g）、食塩相当量：1.3g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 218,
+   "price_incl_tax": 235.44,
+   "url": "https://www.sej.co.jp/products/a/item/042506/hokkaido/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042506/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042506/hokkaido/"
+ ],
+ "first_seen_at": "2026-12-01T07:01:38+09:00",
+ "fetched_at": "2026-12-01T07:01:38+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

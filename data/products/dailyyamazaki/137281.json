@@ -1,0 +1,22 @@
+{
+ "chain": "dailyyamazaki",
+ "product_id": "137281",
+ "name": "赤飯おこわおにぎり（北海道産小豆）",
+ "category": "おにぎり",
+ "price_excl_tax": 199,
+ "price_incl_tax": 214,
+ "launch_date": "2026-12-01",
+ "launch_text": "12月1日（火）発売の新商品",
+ "regions": null,
+ "region_text": null,
+ "description": "しっかりと粒感のある北海道産の小豆を使ったもちもちとした食感の赤飯おこわです。ごま塩の程良い塩味が良いアクセントです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.daily-yamazaki.jp/new/",
+ "first_seen_at": "2026-12-01T07:08:33+09:00",
+ "fetched_at": "2026-12-01T07:08:33+09:00",
+ "source_list": "new",
+ "image": null
+}

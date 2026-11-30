@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "4822226",
+ "name": "ショコラサンドクッキー",
+ "category": "お菓子",
+ "price_excl_tax": 304,
+ "price_incl_tax": 328,
+ "launch_date": "2026-12-01",
+ "launch_text": "2026年12月1日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": "ファミマがチョコだらけ！",
+ "description": "ぜいたくな厚みのあるやわらかい食感のチョコレートを、発酵バターを使用したクッキーでサンドしました。［数量限定］",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/snack/4822226.html",
+ "first_seen_at": "2026-12-01T07:07:40+09:00",
+ "fetched_at": "2026-12-01T07:07:40+09:00",
+ "source_list": "thisweek",
+ "list_week_start": "2026-12-01",
+ "image": null
+}

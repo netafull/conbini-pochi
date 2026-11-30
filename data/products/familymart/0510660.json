@@ -1,0 +1,32 @@
+{
+ "chain": "familymart",
+ "product_id": "0510660",
+ "name": "手巻寿司　ねぎとろ（青まぜ）",
+ "category": "お寿司",
+ "price_excl_tax": 259,
+ "price_incl_tax": 279,
+ "launch_date": "2026-12-01",
+ "launch_text": "2026年12月1日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "きはだまぐろのたたきに、素材の旨みと先味を引き立てる国産丸大豆しょうゆで味付けしたねぎとろの手巻寿司です。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sushi/0510660.html",
+ "first_seen_at": "2026-12-01T07:07:00+09:00",
+ "fetched_at": "2026-12-01T07:07:00+09:00",
+ "source_list": "thisweek",
+ "list_week_start": "2026-12-01",
+ "image": null
+}

@@ -1,0 +1,48 @@
+{
+ "chain": "seven",
+ "product_id": "042520",
+ "name": "鶏ガラだしのコク旨　麻婆丼",
+ "category": null,
+ "price_excl_tax": 548,
+ "price_incl_tax": 591.84,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "北海道"
+ ],
+ "region_text": "北海道",
+ "description": "鶏ガラだしのコクとラードの風味、醤の旨みを効かせた麻婆ソースがご飯に絡む、食べ進みのよい麻婆丼です。",
+ "nutrition": {
+  "kcal": 541.0,
+  "protein_g": 21.2,
+  "fat_g": 14.6,
+  "carbs_g": 83.6,
+  "sugar_g": 78.6,
+  "fiber_g": 5.0,
+  "salt_g": 3.2,
+  "raw": "熱量：541kcal、たんぱく質：21.2g、脂質：14.6g、炭水化物：83.6g（糖質：78.6g、食物繊維：5.0g）、食塩相当量：3.2g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 548,
+   "price_incl_tax": 591.84,
+   "url": "https://www.sej.co.jp/products/a/item/042520/hokkaido/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042520/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042520/hokkaido/"
+ ],
+ "first_seen_at": "2026-12-01T07:01:44+09:00",
+ "fetched_at": "2026-12-01T07:01:44+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

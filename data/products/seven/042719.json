@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "042719",
+ "name": "しゃけ海苔弁当",
+ "category": null,
+ "price_excl_tax": 628,
+ "price_incl_tax": 678.24,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "新潟県"
+ ],
+ "region_text": "新潟県",
+ "description": "焼しゃけをメインにした海苔弁当です。ちくわ磯辺揚げ、コロッケなどの定番のおかずも一緒に盛り付けました。",
+ "nutrition": {
+  "kcal": 579.0,
+  "protein_g": 18.5,
+  "fat_g": 17.3,
+  "carbs_g": 88.2,
+  "sugar_g": 86.6,
+  "fiber_g": 1.6,
+  "salt_g": 3.4,
+  "raw": "熱量：579kcal、たんぱく質：18.5g、脂質：17.3g、炭水化物：88.2g（糖質：86.6g、食物繊維：1.6g）、食塩相当量：3.4g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "koshinetsu": {
+   "region_text": "新潟県",
+   "regions": [
+    "新潟県"
+   ],
+   "price_excl_tax": 628,
+   "price_incl_tax": 678.24,
+   "url": "https://www.sej.co.jp/products/a/item/042719/koshinetsu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042719/koshinetsu/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042719/koshinetsu/"
+ ],
+ "first_seen_at": "2026-12-01T07:04:14+09:00",
+ "fetched_at": "2026-12-01T07:04:14+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

@@ -1,0 +1,31 @@
+{
+ "chain": "lawson",
+ "product_id": "1534954",
+ "name": "グリル満天星監修　大人様プレート",
+ "category": null,
+ "price_excl_tax": null,
+ "price_incl_tax": 797,
+ "launch_date": "2026-12-01",
+ "launch_text": "2026.12.01",
+ "regions": null,
+ "region_text": null,
+ "description": "麻布十番に本店を構える老舗洋食レストラン「グリル満天星」監修。オムライスにハンバーグ、海老フライ、ナポリタンを盛り付けた、大人も食べたいご褒美ワンプレートです。",
+ "nutrition": {
+  "kcal": 674.0,
+  "protein_g": 26.5,
+  "fat_g": 32.4,
+  "carbs_g": 73.3,
+  "sugar_g": 64.7,
+  "fiber_g": 8.6,
+  "salt_g": 5.98,
+  "raw": "\r\n\t\t<div class=\"table ac_box\">\r\n\t\t\t<h3>栄養成分<span>【1包装当たり】</span></h3>\r\n\t\t\t<div id=\"nutritionFacts_table_in\" class=\"ac_wrap\"><div class=\"ac_in\">\r\n\t\t\t\t<ul class=\"tbody\">\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>熱量</dt>\r\n\t\t\t\t\t\t<dd>674kcal</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>たんぱく質</dt>\r\n\t\t\t\t\t\t<dd>26.5g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>脂質</dt>\r\n\t\t\t\t\t\t<dd>32.4g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>炭水化物</dt>\r\n\t\t\t\t\t\t<dd>73.3g</dd>\r\n\t\t\t\t\t</dl>\r\n\t\t\t\t\t<ul>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>糖質</dt>\r\n\t\t\t\t\t\t<dd>64.7g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>食物繊維</dt>\r\n\t\t\t\t\t\t<dd>8.6g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t</ul>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>食塩相当量</dt>\r\n\t\t\t\t\t\t<dd>5.98g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t</ul>\r\n\t\t\t"
+ },
+ "allergens": [],
+ "spec": "規格（内容量）: 1食",
+ "variants": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1534954_1996.html",
+ "first_seen_at": "2026-12-01T07:08:19+09:00",
+ "fetched_at": "2026-12-01T07:08:19+09:00",
+ "source_list": "/recommend/new/list/1534957_5162.html",
+ "image": null
+}

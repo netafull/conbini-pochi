@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "043086",
+ "name": "ちりめんと明太子のごはん（もち麦）",
+ "category": null,
+ "price_excl_tax": 398,
+ "price_incl_tax": 429.84,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "近畿"
+ ],
+ "region_text": "近畿",
+ "description": "ぷちもちとした食感のよいもち麦ご飯にちりめん煮と辛子明太子，広島菜などを彩りよく盛りつけました。",
+ "nutrition": {
+  "kcal": 268.0,
+  "protein_g": 11.2,
+  "fat_g": 1.0,
+  "carbs_g": 55.9,
+  "sugar_g": 51.3,
+  "fiber_g": 4.6,
+  "salt_g": 2.4,
+  "raw": "熱量：268kcal、たんぱく質：11.2g、脂質：1.0g、炭水化物：55.9g（糖質：51.3g、食物繊維：4.6g）、食塩相当量：2.4g"
+ },
+ "allergens": [
+  "小麦",
+  "えび",
+  "かに"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "近畿",
+   "regions": [
+    "近畿"
+   ],
+   "price_excl_tax": 398,
+   "price_incl_tax": 429.84,
+   "url": "https://www.sej.co.jp/products/a/item/043086/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/043086/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/043086/kinki/"
+ ],
+ "first_seen_at": "2026-12-01T07:05:44+09:00",
+ "fetched_at": "2026-12-01T07:05:44+09:00",
+ "source_list": "nextweek",
+ "image": null
+}
