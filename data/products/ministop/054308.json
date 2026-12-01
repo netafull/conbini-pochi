@@ -1,0 +1,28 @@
+{
+ "chain": "ministop",
+ "product_id": "054308",
+ "name": "かつおぶし香るあったかきしめん",
+ "category": "そば・うどん・中華めん",
+ "price_excl_tax": 398,
+ "price_incl_tax": 429.84,
+ "launch_date": "2026-12-01",
+ "launch_text": "2026年12月1日",
+ "regions": [
+  "東北",
+  "関東",
+  "東海",
+  "近畿",
+  "四国"
+ ],
+ "region_text": "東北、関東、東海、近畿、四国",
+ "description": "つるみのある食感としっかりとしたコシが特徴のきしめんです。刻み揚げと青ねぎ、かつお節、七味を添えました。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.ministop.co.jp/syohin/products/detail054308.html",
+ "first_seen_at": "2026-12-02T07:01:08+09:00",
+ "fetched_at": "2026-12-02T07:01:08+09:00",
+ "source_list": "recommend",
+ "image": null
+}

@@ -1,0 +1,22 @@
+{
+ "chain": "ministop",
+ "product_id": "054309",
+ "name": "スフレバーガー(苺のショートケーキ風)",
+ "category": "デザート",
+ "price_excl_tax": 228,
+ "price_incl_tax": 246.24,
+ "launch_date": "2026-12-01",
+ "launch_text": "2026年12月1日",
+ "regions": null,
+ "region_text": "全国",
+ "description": "ショートケーキをイメージした、ボリュームのあるスフレバーガーです。焼きスフレ生地を3段に仕立て、1段目に苺クリームと苺ソース、2段目にホイップクリームをサンドしました。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.ministop.co.jp/syohin/products/detail054309.html",
+ "first_seen_at": "2026-12-02T07:01:05+09:00",
+ "fetched_at": "2026-12-02T07:01:05+09:00",
+ "source_list": "recommend",
+ "image": null
+}

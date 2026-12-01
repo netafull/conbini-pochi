@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://conbini.netaful.jp/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://conbini.netaful.jp/weeks/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://conbini.netaful.jp/chains/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://conbini.netaful.jp/chains/seven/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://conbini.netaful.jp/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/weeks/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/chains/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/chains/seven/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://conbini.netaful.jp/chains/familymart/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://conbini.netaful.jp/chains/lawson/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://conbini.netaful.jp/chains/dailyyamazaki/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://conbini.netaful.jp/chains/ministop/</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/chains/ministop/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://conbini.netaful.jp/chains/seicomart/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://conbini.netaful.jp/weeks/2026-08-31/</loc><lastmod>2026-10-16</lastmod></url>
 <url><loc>https://conbini.netaful.jp/weeks/2026-09-07/</loc><lastmod>2026-09-25</lastmod></url>
@@ -22,8 +22,8 @@
 <url><loc>https://conbini.netaful.jp/weeks/2026-11-09/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://conbini.netaful.jp/weeks/2026-11-16/</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://conbini.netaful.jp/weeks/2026-11-23/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://conbini.netaful.jp/weeks/2026-11-30/</loc><lastmod>2026-12-01</lastmod></url>
-<url><loc>https://conbini.netaful.jp/weeks/2026-12-07/</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://conbini.netaful.jp/weeks/2026-11-30/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/weeks/2026-12-07/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seven-040043.html</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seven-040061.html</loc><lastmod>2026-10-06</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seven-040093.html</loc><lastmod>2026-09-29</lastmod></url>
@@ -284,6 +284,7 @@
 <url><loc>https://conbini.netaful.jp/items/seven-043606.html</loc><lastmod>2026-10-27</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seven-043649.html</loc><lastmod>2026-10-20</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seven-043651.html</loc><lastmod>2026-09-25</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/seven-043671.html</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seven-043672.html</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seven-043694.html</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seven-043717.html</loc><lastmod>2026-10-06</lastmod></url>
@@ -1844,6 +1845,18 @@
 <url><loc>https://conbini.netaful.jp/items/ministop-054294.html</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/ministop-054295.html</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/ministop-054296.html</loc><lastmod>2026-11-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054302.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054303.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054304.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054305.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054306.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054307.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054308.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054309.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054310.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054311.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054312.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/ministop-054313.html</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seicomart-20261123_01.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seicomart-20261123_02.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seicomart-20261123_03.html</loc><lastmod>2026-11-25</lastmod></url>

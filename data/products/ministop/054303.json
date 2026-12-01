@@ -1,0 +1,27 @@
+{
+ "chain": "ministop",
+ "product_id": "054303",
+ "name": "炭火焼き牛カルビ弁当",
+ "category": "お弁当",
+ "price_excl_tax": 698,
+ "price_incl_tax": 753.84,
+ "launch_date": "2026-12-01",
+ "launch_text": "2026年12月1日",
+ "regions": [
+  "東北",
+  "関東",
+  "四国",
+  "九州"
+ ],
+ "region_text": "東北、関東、四国、九州",
+ "description": "炭火の風味が程よくきいた牛カルビ焼肉のお弁当です。コチュジャンとごま油の風味をきかせたタレをかけ、肉の旨味を引き立たせました。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.ministop.co.jp/syohin/products/detail054303.html",
+ "first_seen_at": "2026-12-02T07:01:23+09:00",
+ "fetched_at": "2026-12-02T07:01:23+09:00",
+ "source_list": "recommend",
+ "image": null
+}
