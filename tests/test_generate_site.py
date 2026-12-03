@@ -527,9 +527,20 @@ class TestSeoPages(unittest.TestCase):
     def test_item_section_headings_are_h2(self):
         h = gs.render_item_page(make_item("seven", "1se"))
         self.assertIn("<h2>栄養成分</h2>", h)
-        # アレルゲンは節見出しではなく、行頭のラベル(今の見た目のまま)
-        self.assertIn("<strong>アレルゲン：</strong>", h)
         self.assertNotIn("<h3", h)
+
+    def test_item_page_does_not_show_allergen_values(self):
+        # アレルゲンの値は表示せず、公式での確認の案内だけ出す(オーナー決定 2026-12-04)
+        h = gs.render_item_page(make_item("seven", "1se"))  # allergens=["卵"]
+        self.assertIn("アレルギー情報は公式サイトでご確認ください。", h)
+        self.assertNotIn("<strong>アレルゲン：</strong>", h)
+        self.assertNotIn("特定原材料8品目は含まれていません", h)
+
+    def test_item_page_without_allergen_data_has_no_allergen_note(self):
+        it = make_item("seven", "1se")
+        it["allergens"] = None
+        h = gs.render_item_page(it)
+        self.assertNotIn("アレルギー情報は公式サイトでご確認ください", h)
 
     def test_breadcrumb_json_ld(self):
         import json

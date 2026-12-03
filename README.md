@@ -43,7 +43,8 @@ GitHub Actionsで1日1回自動実行する想定（`.github/workflows/update.ym
 - **社別一覧**(`/chains/{seven|familymart|lawson|dailyyamazaki|ministop|seicomart}/`) — その社のネタフル最新レビュー
   5件も表示
 - **商品ページ**(`/items/{chain}-{product_id}.html`) — 価格・発売日・販売地域・
-  栄養成分・アレルゲンを表示。説明文は `<blockquote cite="公式URL">` で引用し、
+  栄養成分を表示。アレルゲンの値は表示せず、公式サイトでの確認を案内する
+  （オーナー決定 2026-12-04。収集自体は続けている）。説明文は `<blockquote cite="公式URL">` で引用し、
   出典と取得日・公式ページへのリンクを添える。「現在は公式ページが削除されて
   いる、または内容が変更されている場合があります」という一言も添える。ひも付いた
   ネタフルのレビュー記事があれば「ネタフルのレビュー」欄に、キーワードで関連する
