@@ -1311,11 +1311,13 @@ def render_item_page(item: dict, ctx: dict | None = None) -> str:
         if trs:
             nut_rows = f"<h2>栄養成分</h2><table>{''.join(trs)}</table>"
 
+    # アレルゲンの値は表示しない(オーナー決定 2026-12-04: 誤りが食べた人の体に直結する
+    # デリケートな情報のため、全ポチ共通で転記表示をやめ、公式での確認の案内に替える)。
+    # 収集は続けていて、アレルゲンのデータが有る商品にだけ案内を出す
+    # (データが無い商品は今まで通り何も出さない)
     allergen_html = ""
-    allergens = item.get("allergens")
-    if allergens is not None:
-        text = "、".join(allergens) if allergens else "特定原材料8品目は含まれていません"
-        allergen_html = f"<p class='tags'><strong>アレルゲン：</strong>{esc(text)}</p>"
+    if item.get("allergens") is not None:
+        allergen_html = "<p class='note'>アレルギー情報は公式サイトでご確認ください。</p>"
 
     # 基本情報の表(table.facts)。データが無い項目は行ごと出さない
     fact_rows: list[tuple[str, str]] = []
