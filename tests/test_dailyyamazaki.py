@@ -198,7 +198,7 @@ class TestSiteGeneration(unittest.TestCase):
         self.assertNotIn("たんぱく質", h)
         self.assertIn('<blockquote cite="https://www.daily-yamazaki.jp/new/">合成の説明文です。</blockquote>', h)
         self.assertIn("出典：デイリーヤマザキ公式サイト（2026年10月16日時点）", h)
-        self.assertEqual(h.count('<div class="ad-slot">'), 1)
+        self.assertEqual(h.count('<div class="ad-slot">'), 2)
 
     def test_item_page_without_nutrition_uses_fallback_title(self):
         h = gs.render_item_page(self.item(nutrition=None, allergens=None))

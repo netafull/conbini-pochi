@@ -228,9 +228,10 @@ class TestAdSlots(unittest.TestCase):
             self.assertEqual(tpl.count('<ins class="adsbygoogle"'), 1, name)
             self.assertLessEqual(body.count('<div class="ad-slot">'), MAX_ADS, name)
 
-    def test_item_page_has_one_ad_and_no_grid_js(self):
+    def test_item_page_has_two_ads_and_no_grid_js(self):
+        # ヘッダー下1枠(トップと同じ、2026-12-04追加) + 本文内1枠
         h = self.pages()["item"]
-        self.assertEqual(h.split("<body>")[1].count('<ins class="adsbygoogle"'), 1)
+        self.assertEqual(h.split("<body>")[1].count('<ins class="adsbygoogle"'), 2)
         self.assertNotIn("<template", h)
         self.assertNotIn("AD_EVERY", h)
         self.assertIn("function syncAds()", h)
@@ -261,10 +262,23 @@ class TestAdSlots(unittest.TestCase):
             finally:
                 os.unlink(f.name)
 
+    def test_item_page_header_ad_is_same_as_top_and_above_crumbs(self):
+        # 商品ページのヘッダー下の枠は、トップページとまったく同じマークアップで、
+        # ヘッダーの直後・パンくずリストより前に出る(2026-12-04)
+        import re
+        slot_re = r'<div class="ad-slot">.*?</div>'
+        top = self.pages()["top"]
+        item = self.pages()["item"]
+        top_slot = re.search(slot_re, top, re.S).group(0)
+        item_slot = re.search(slot_re, item, re.S).group(0)
+        self.assertEqual(item_slot, top_slot)
+        self.assertLess(item.index("</header>"), item.index('<div class="ad-slot">'))
+        self.assertLess(item.index('<div class="ad-slot">'), item.index('<nav class="crumbs">'))
+
     def test_item_page_ad_not_adjacent_to_quote(self):
         import re
         h = self.pages()["item"]
-        self.assertEqual(h.count('<div class="ad-slot">'), 1)
+        self.assertEqual(h.count('<div class="ad-slot">'), 2)
         for m in re.finditer(r'<div class="ad-slot">', h):
             before = h[:m.start()].rstrip()
             self.assertFalse(before.endswith("</blockquote>") or before.endswith("削除されている、または内容が変更されている場合があります。</p>"))
@@ -272,13 +286,14 @@ class TestAdSlots(unittest.TestCase):
         self.assertGreater(i_ad, h.index("</blockquote>"))
         self.assertLess(i_ad, h.index("ネタフル") if "ネタフルのレビュー" in h[i_ad:] else len(h))
 
-    def test_item_without_extras_has_one_ad_at_the_bottom(self):
+    def test_item_without_extras_has_bottom_ad_plus_header_ad(self):
         it = make_item("seven", "9", with_nutrition=False)
         it["allergens"] = None
         h = gs.render_item_page(it)
-        self.assertEqual(h.count('<div class="ad-slot">'), 1)
-        # 上部には置かない(スマホで最初の画面が広告で埋まるため)。引用の直後でもない
-        self.assertGreater(h.index('<div class="ad-slot">'), h.index("</blockquote>") + 300)
+        self.assertEqual(h.count('<div class="ad-slot">'), 2)
+        # 1枠目はヘッダー下(パンくずより前)。本文内の枠は末尾で、引用の直後でもない
+        self.assertLess(h.index('<div class="ad-slot">'), h.index('<nav class="crumbs">'))
+        self.assertGreater(h.rindex('<div class="ad-slot">'), h.index("</blockquote>") + 300)
 
     def test_no_ads_on_empty_pages(self):
         self.assertNotIn('class="ad-slot"', gs.render_chains_top())

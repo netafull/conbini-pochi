@@ -1398,10 +1398,12 @@ def render_item_page(item: dict, ctx: dict | None = None) -> str:
 {chr(10).join(render_review_card(a) for a in recent)}
 </div>"""
 
-    # 商品ページの広告は1枠だけ(2026-10-07)。ページ上部の枠は、スマホで最初の画面が広告で
-    # 埋まり商品名が下に押し出されるため置かない。栄養成分・アレルゲン・地域別価格がある商品は
+    # 商品ページの本文内の広告は1枠だけ。栄養成分・アレルゲン・地域別価格がある商品は
     # その下(ネタフルのレビュー欄の上)、無い商品はページ末尾に置く。どちらも公式説明文の
-    # 引用ブロック(出典・注意書き含む)のすぐ隣にはならない
+    # 引用ブロック(出典・注意書き含む)のすぐ隣にはならない。
+    # これとは別に、ヘッダー下の枠(トップページと同じ枠)を2026-12-04のオーナー決定で
+    # 追加した(page_shellのheader_adで出す)。2026-10-07時点では「スマホで最初の画面が
+    # 広告で埋まる」ため上部には置かない判断だったが、デザイン統一を優先して置く
     has_extras = bool(nut_rows or allergen_html or variants_html)
     mid_ad = render_ad_slot() if has_extras else ""
     bottom_ad = "" if has_extras else render_ad_slot()
@@ -1457,7 +1459,7 @@ border-radius:4px;padding:2px 8px;background:var(--{esc(item['chain'])})">{esc(c
     if date:
         bits.append(f"{date}発売")
     seo_desc = "、".join(bits) + "。" + (item.get("description") or "")
-    return page_shell(seo_title, seo_desc[:200], body, canonical, extra_head=ld)
+    return page_shell(seo_title, seo_desc[:200], body, canonical, extra_head=ld, header_ad=True)
 
 
 # AIの学習データ集め専用のクローラーは断る。商品説明は各社公式サイトからの引用なので、
