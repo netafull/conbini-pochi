@@ -14,13 +14,15 @@ import parsers  # noqa: E402
 FIX = ROOT / "tests" / "fixtures"
 
 # 公式ページのスナップショットはリポジトリに入れていない(規約対策。tests/fixtures_manifest.txt 参照)。
-# 手元に無い環境では、このモジュールのテストは丸ごとスキップする。
-if not (FIX.is_dir() and any(FIX.iterdir())):
-    raise unittest.SkipTest("公式ページのスナップショット(tests/fixtures/)が無い。リポジトリには入れていない")
-
-
+# 必要なスナップショットが手元に無いテストは、read() の中でファイル単位にスキップする。
+# スナップショットが有るのに内容が想定と違う場合は、従来どおり失敗する。
 def read(path: str) -> str:
-    return (FIX / path).read_text(encoding="utf-8")
+    target = FIX / path
+    if not target.is_file():
+        raise unittest.SkipTest(
+            f"公式ページのスナップショット(tests/fixtures/{path})が無い。リポジトリには入れていない"
+        )
+    return target.read_text(encoding="utf-8")
 
 
 class TestSeven(unittest.TestCase):
