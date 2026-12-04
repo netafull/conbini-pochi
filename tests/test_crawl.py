@@ -15,10 +15,10 @@ import crawl  # noqa: E402
 FIX = ROOT / "tests" / "fixtures"
 
 # 公式ページのスナップショットはリポジトリに入れていない(規約対策。tests/fixtures_manifest.txt 参照)。
-# 手元に無い環境では、このモジュールのテストは丸ごとスキップする。
-if not (FIX.is_dir() and any(FIX.iterdir())):
-    raise unittest.SkipTest("公式ページのスナップショット(tests/fixtures/)が無い。リポジトリには入れていない")
-DETAIL_HTML = (FIX / "familymart" / "item_0415613.html").read_text(encoding="utf-8")
+# スナップショットを使うテストだけ、ファイルが無い環境ではスキップする(下の skipUnless)。
+# スナップショットが有るのに内容が想定と違う場合は、従来どおり失敗する。
+LIST_HTML_PATH = FIX / "familymart" / "newgoods.html"
+DETAIL_HTML_PATH = FIX / "familymart" / "item_0415613.html"
 
 
 class TestFamilymartExcludeCategory(unittest.TestCase):
@@ -31,17 +31,22 @@ class TestFamilymartExcludeCategory(unittest.TestCase):
         self.assertFalse(crawl.is_familymart_excluded(""))
         self.assertFalse(crawl.is_familymart_excluded(None))
 
+    @unittest.skipUnless(
+        LIST_HTML_PATH.is_file() and DETAIL_HTML_PATH.is_file(),
+        "公式ページのスナップショット(tests/fixtures/familymart/)が無い。リポジトリには入れていない",
+    )
     def test_crawl_familymart_skips_excluded_category_without_detail_fetch(self):
         """一覧に対象外カテゴリの商品が混ざっていても、詳細ページへの
         リクエストは発生せず、data/products/にも保存されないことを確認する。"""
-        list_html = (FIX / "familymart" / "newgoods.html").read_text(encoding="utf-8")
+        detail_html = DETAIL_HTML_PATH.read_text(encoding="utf-8")
+        list_html = LIST_HTML_PATH.read_text(encoding="utf-8")
         fetched_urls: list[str] = []
 
         def fake_get(chain: str, url: str) -> str:
             fetched_urls.append(url)
             if chain != "familymart":
                 raise AssertionError(f"unexpected chain: {chain}")
-            return list_html if "newgoods" in url else DETAIL_HTML
+            return list_html if "newgoods" in url else detail_html
 
         with tempfile.TemporaryDirectory() as tmp:
             orig_products = crawl.PRODUCTS
