@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "5831081",
+ "name": "サッポロ　21時のレモネードサワー　ピーチ仕立て　350ml",
+ "category": "お酒",
+ "price_excl_tax": 220,
+ "price_incl_tax": 242,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "2種類のレモン果汁とピーチ果汁を加えた、フレッシュな香りが特徴の微炭酸レモネードサワーです。おうちでの夜時間を豊かに彩ります。【アルコール度数：5%】［ファミリーマート限定・数量限定］",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/alcohol/5831081.html",
+ "first_seen_at": "2026-12-05T07:03:03+09:00",
+ "fetched_at": "2026-12-05T07:03:03+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

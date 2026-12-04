@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "0615228",
+ "name": "ごはん250g！洋食ミックス弁当",
+ "category": "お弁当",
+ "price_excl_tax": 675,
+ "price_incl_tax": 729,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "東海"
+ ],
+ "region_text": "東海",
+ "description": "チキンカツやコロッケ、ハンバーグ、ミートボールなどをトッピングし、複数のおかずを楽しめるボリューム感のあるお弁当です。※静岡県の一部では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0615228.html",
+ "first_seen_at": "2026-12-05T07:00:54+09:00",
+ "fetched_at": "2026-12-05T07:00:54+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

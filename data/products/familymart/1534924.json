@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "1534924",
+ "name": "［店舗スタッフ発案］シークワーサーホイップクリームパン",
+ "category": "パン",
+ "price_excl_tax": 232,
+ "price_incl_tax": 250,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "沖縄"
+ ],
+ "region_text": "沖縄",
+ "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の沖縄エリア代表商品です。沖縄県産シークワーサー果汁入りのカスタークリームとレモンピールを包み込んで焼き上げ、仕上げに沖縄県産シークワーサー果汁入りホイップクリームを注入しました。爽やかな酸味とやさしい甘さが楽しめます。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/bread/1534924.html",
+ "first_seen_at": "2026-12-05T07:01:45+09:00",
+ "fetched_at": "2026-12-05T07:01:45+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

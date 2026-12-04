@@ -1,0 +1,32 @@
+{
+ "chain": "familymart",
+ "product_id": "1952803",
+ "name": "ライオンコーヒーワッフル",
+ "category": "デザート",
+ "price_excl_tax": 207,
+ "price_incl_tax": 223,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": null,
+ "description": "ライオンコーヒーとコラボしたコーヒーワッフルです。高い香りと苦味、酸味のバランスの取れた風味が特徴のアラビカ種のコーヒーエキスを使用しました。［ファミリーマート限定］",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/dessert/1952803.html",
+ "first_seen_at": "2026-12-05T07:02:54+09:00",
+ "fetched_at": "2026-12-05T07:02:54+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

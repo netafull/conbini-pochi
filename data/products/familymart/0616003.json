@@ -1,0 +1,31 @@
+{
+ "chain": "familymart",
+ "product_id": "0616003",
+ "name": "2種のタレで味わう豚焼肉弁当（醤油ダレ・塩ダレ）",
+ "category": "お弁当",
+ "price_excl_tax": 554,
+ "price_incl_tax": 598,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "コクのある醤油ダレとごま油が香る塩ダレの2種類のタレで豚焼肉を味わうお弁当です。※宮崎県、鹿児島県では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0616003.html",
+ "first_seen_at": "2026-12-05T07:00:51+09:00",
+ "fetched_at": "2026-12-05T07:00:51+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

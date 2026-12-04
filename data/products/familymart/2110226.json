@@ -1,0 +1,28 @@
+{
+ "chain": "familymart",
+ "product_id": "2110226",
+ "name": "豆腐スティック焼きがんも",
+ "category": "チルド惣菜",
+ "price_excl_tax": 190,
+ "price_incl_tax": 205,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海"
+ ],
+ "region_text": null,
+ "description": "1本で植物性たんぱく質が11.6g摂取できます。きくらげ・しいたけ・ごぼう・玉ねぎ・人参の5種の具材が入ったワンハンドのおかず豆腐スティックです。※静岡県の一部では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sidedishes/2110226.html",
+ "first_seen_at": "2026-12-05T07:02:33+09:00",
+ "fetched_at": "2026-12-05T07:02:33+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

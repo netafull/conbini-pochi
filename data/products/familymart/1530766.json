@@ -1,0 +1,26 @@
+{
+ "chain": "familymart",
+ "product_id": "1530766",
+ "name": "［店舗スタッフ発案］甘酸っぱさ広がるレモンホイップコロネ",
+ "category": "パン",
+ "price_excl_tax": 165,
+ "price_incl_tax": 178,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "東海",
+  "北陸"
+ ],
+ "region_text": "東海・北陸",
+ "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の東海・北陸エリア代表商品です。デニッシュ生地の表面をレモン風味のチョコでコーティングし、中にレモン風味のホイップクリームを詰めました。甘酸っぱいレモンの香りと味わいを楽しめるコロネです。※静岡県の一部店舗、三重県の一部店舗、和歌山県の一部店舗では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/bread/1530766.html",
+ "first_seen_at": "2026-12-05T07:01:36+09:00",
+ "fetched_at": "2026-12-05T07:01:36+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

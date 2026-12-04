@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "0812405",
+ "name": "コク旨味噌油そば",
+ "category": "そば・うどん・中華めん",
+ "price_excl_tax": 599,
+ "price_incl_tax": 646,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": "「BE:FIRST」コラボ",
+ "description": "ファミリーマートのクリスマスアンバサダー「BE:FIRST」とのコラボ麺です。SHUNTOさんが監修しました。2種類の米味噌をベースに、豚骨を加えた、旨み豊かな一杯です。にんにくのアクセントをきかせ、肉みそやフライドオニオン、青ねぎ、メンマ、もやしをトッピングしました。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/noodle/0812405.html",
+ "first_seen_at": "2026-12-05T07:01:51+09:00",
+ "fetched_at": "2026-12-05T07:01:51+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

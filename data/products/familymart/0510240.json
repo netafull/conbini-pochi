@@ -1,0 +1,31 @@
+{
+ "chain": "familymart",
+ "product_id": "0510240",
+ "name": "手巻寿司　キムチ納豆&めかぶオクラ納豆",
+ "category": "お寿司",
+ "price_excl_tax": 230,
+ "price_incl_tax": 248,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "東北",
+  "関東",
+  "東海",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "1本でキムチ納豆とめかぶオクラ納豆の2種類の具材が楽しめる手巻寿司です。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sushi/0510240.html",
+ "first_seen_at": "2026-12-05T07:01:00+09:00",
+ "fetched_at": "2026-12-05T07:01:00+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

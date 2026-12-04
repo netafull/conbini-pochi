@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "1536942",
+ "name": "［店舗スタッフ発案］カフェホイップパン",
+ "category": "パン",
+ "price_excl_tax": 165,
+ "price_incl_tax": 178,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "九州"
+ ],
+ "region_text": "宮崎県・鹿児島県",
+ "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の南九州エリア代表商品です。コーヒー風味の生地にコーヒー風味クリームとカフェホイップを包み、粉糖をふって仕上げました。※宮崎県、鹿児島県での取り扱いです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/bread/1536942.html",
+ "first_seen_at": "2026-12-05T07:01:48+09:00",
+ "fetched_at": "2026-12-05T07:01:48+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

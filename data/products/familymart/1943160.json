@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "1943160",
+ "name": "ピエール・エルメ アンソロジー監修　コーヒーエクレア",
+ "category": "デザート",
+ "price_excl_tax": 241,
+ "price_incl_tax": 260,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "「ピエール・エルメ アンソロジー」監修商品です。重厚感のあるコーヒーの味わいを楽しめるエクレアです。上面にはコーヒーチップをトッピングし食感も楽しめます。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/dessert/1943160.html",
+ "first_seen_at": "2026-12-05T07:02:45+09:00",
+ "fetched_at": "2026-12-05T07:02:45+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "1023077",
+ "name": "野菜の旨味！　もつ煮",
+ "category": "スープ・グラタン・お好み焼き",
+ "price_excl_tax": 369,
+ "price_incl_tax": 398,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "関東"
+ ],
+ "region_text": "関東の一部",
+ "description": "具材感のあるもつ煮です。野菜の煮汁を使用した旨みを感じるスープです。旨みのあるスープと相性のいい豆腐、こんにゃく、人参大根煮をトッピングしました。※関東の一部店舗での取り扱いです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/deli/1023077.html",
+ "first_seen_at": "2026-12-05T07:02:36+09:00",
+ "fetched_at": "2026-12-05T07:02:36+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

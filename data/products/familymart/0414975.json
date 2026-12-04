@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "0414975",
+ "name": "津軽味噌　豚みそ",
+ "category": "おむすび",
+ "price_excl_tax": 156,
+ "price_incl_tax": 168,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "東北"
+ ],
+ "region_text": "東北",
+ "description": "ダイスカットにした豚肉をすっきりとした味わいの米味噌である「かねさ味噌」やしょうゆ、みりんなどと炒めた豚みそのおむすびです。※新潟県の一部では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/omusubi/0414975.html",
+ "first_seen_at": "2026-12-05T07:00:48+09:00",
+ "fetched_at": "2026-12-05T07:00:48+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

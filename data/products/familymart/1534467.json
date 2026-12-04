@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "1534467",
+ "name": "［店舗スタッフ発案］ザクザク！ダブル食感クッキーデニッシュ（ホイップクリーム）",
+ "category": "パン",
+ "price_excl_tax": 160,
+ "price_incl_tax": 172,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "関東"
+ ],
+ "region_text": "関東の一部",
+ "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の南関東エリア代表商品です。ザラメをトッピングしたクッキー生地とデニッシュ生地で、ホイップクリームをサンドしました。クッキーとデニッシュの2つの食感を楽しめます。※東京都、神奈川県、山梨県、長野県、静岡県（一部店舗）での取り扱いです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/bread/1534467.html",
+ "first_seen_at": "2026-12-05T07:01:24+09:00",
+ "fetched_at": "2026-12-05T07:01:24+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}
