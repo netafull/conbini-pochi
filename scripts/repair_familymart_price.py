@@ -31,6 +31,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import parsers  # noqa: E402
 from fetch import BlockedError, fetch  # noqa: E402
+from jsonio import write_json_atomic  # noqa: E402
 
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 PRODUCTS = ROOT / "data" / "products" / "familymart"
@@ -104,7 +105,7 @@ def main() -> int:
                 changed = True
 
         if changed and not dry_run:
-            f.write_text(json.dumps(product, ensure_ascii=False, indent=1), encoding="utf-8")
+            write_json_atomic(f, product, ensure_ascii=False, indent=1)
 
     print(f"価格を埋めた: {price_filled}件")
     print(f"list_week_startを埋めた: {week_filled}件")
