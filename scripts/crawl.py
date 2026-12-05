@@ -25,6 +25,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 import parsers  # noqa: E402
 from fetch import BlockedError, fetch  # noqa: E402
+from jsonio import read_json, write_json_atomic  # noqa: E402
 
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 DATA = ROOT / "data"
@@ -51,18 +52,12 @@ def now_iso() -> str:
 
 
 def load_pending() -> dict:
-    try:
-        return json.loads(PENDING_PATH.read_text(encoding="utf-8"))
-    except FileNotFoundError:
-        return {}
+    # ファイルが無ければ空。壊れていれば BrokenJSONError で止める(既定値で続けない)
+    return read_json(PENDING_PATH, {})
 
 
 def save_pending(pending: dict) -> None:
-    PENDING_PATH.parent.mkdir(parents=True, exist_ok=True)
-    PENDING_PATH.write_text(
-        json.dumps(pending, ensure_ascii=False, indent=1, sort_keys=True),
-        encoding="utf-8",
-    )
+    write_json_atomic(PENDING_PATH, pending, ensure_ascii=False, indent=1, sort_keys=True)
 
 
 def mark_list_failed(stats: dict, chain: str, reason: str) -> None:
@@ -77,18 +72,14 @@ def product_path(chain: str, product_id: str) -> Path:
 
 def save_product(chain: str, product: dict) -> None:
     p = product_path(chain, product["product_id"])
-    p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps(product, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_json_atomic(p, product, ensure_ascii=False, indent=1)
 
 
 def load_product(chain: str, product_id: str) -> dict | None:
     p = product_path(chain, product_id)
-    if not p.is_file():
-        return None
-    try:
-        return json.loads(p.read_text(encoding="utf-8"))
-    except json.JSONDecodeError:
-        return None
+    # ファイルが無ければ None(未取得)。壊れていれば BrokenJSONError で止める。
+    # 握りつぶして None を返すと「未取得」扱いになり、初回検出日などが今日に戻ってしまう
+    return read_json(p, None)
 
 
 class Throttle:
@@ -831,7 +822,7 @@ def save_run_summary(stats: dict[str, dict], streaks: dict[str, int] | None = No
     summary["streaks"] = streaks or {}
     summary["detail_failed"] = {c: s["failed"] for c, s in stats.items()
                                 if s.get("failed") and not s.get("list_failed")}
-    RUN_SUMMARY.write_text(json.dumps(summary, ensure_ascii=False), encoding="utf-8")
+    write_json_atomic(RUN_SUMMARY, summary, ensure_ascii=False)
 
 
 def main() -> int:
