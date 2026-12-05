@@ -16,6 +16,7 @@ import unicodedata
 from pathlib import Path
 
 from icon_guess import guess_icon
+from jsonio import read_json, write_json_atomic
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
@@ -183,10 +184,9 @@ def load_all_products() -> list[dict]:
         if not d.is_dir():
             continue
         for f in sorted(d.glob("*.json")):
-            try:
-                items.append(json.loads(f.read_text(encoding="utf-8")))
-            except json.JSONDecodeError:
-                continue
+            # 壊れた商品JSONは黙って飛ばさず BrokenJSONError で止める
+            # (飛ばすと商品ページが掃除で削除され、sitemapからも消えるため)
+            items.append(read_json(f))
     return items
 
 
@@ -1596,9 +1596,7 @@ def main() -> int:
             f.unlink()
             stale_items += 1
 
-    (DOCS / "search-index.json").write_text(
-        json.dumps(build_search_index(items), ensure_ascii=False), encoding="utf-8"
-    )
+    write_json_atomic(DOCS / "search-index.json", build_search_index(items), ensure_ascii=False)
     (DOCS / "sitemap.xml").write_text(generate_sitemap(items, weeks), encoding="utf-8")
     (DOCS / "robots.txt").write_text(generate_robots(), encoding="utf-8")
     (DOCS / "CNAME").write_text(
