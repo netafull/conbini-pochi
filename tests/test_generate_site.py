@@ -2,6 +2,7 @@
 """generate_site.py のうち、ネタフル記事のキーワード照合・関連記事選定・
 カード描画ロジックのユニットテスト。本番へは一切アクセスしない。"""
 
+import json
 import re
 import sys
 import unittest
@@ -801,3 +802,44 @@ class ItemPageIconTest(unittest.TestCase):
         self.assertNotIn("cat-icon\" src", h)
         self.assertNotIn('class="item-head"', h)
         self.assertIn("<h1>ほげほげ</h1>", h)
+
+
+class JsonLdEscapeTest(unittest.TestCase):
+    """JSON-LD に商品名を入れても </script> で script から抜け出せない（2026-12 指摘）。"""
+
+    EVIL = "a</script><b>"
+    PATTERN = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+
+    def test_breadcrumb_ld_escapes_lt_and_roundtrips(self):
+        out = gs.breadcrumb_ld([("トップ", "https://x/"), (self.EVIL, "https://x/i/")])
+        m = self.PATTERN.fullmatch(out)
+        self.assertIsNotNone(m)
+        self.assertNotIn("<", m.group(1))
+        data = json.loads(m.group(1))
+        self.assertEqual(data["itemListElement"][1]["name"], self.EVIL)
+
+    def test_item_page_has_no_script_breakout(self):
+        it = {"chain": "seven", "product_id": "i1", "name": self.EVIL, "price_incl_tax": 200,
+              "launch_date": "2026-11-03", "fetched_at": "2026-10-27T01:00:00"}
+        html = gs.render_item_page(it)
+        blocks = self.PATTERN.findall(html)
+        self.assertTrue(blocks)
+        names = []
+        for b in blocks:
+            self.assertNotIn("<", b)
+            d = json.loads(b)
+            names += [e["name"] for e in d.get("itemListElement", [])]
+        self.assertIn(self.EVIL, names)
+
+    def test_top_site_name_ld_is_escaped(self):
+        old = gs.CONFIG["site_title"]
+        gs.CONFIG["site_title"] = self.EVIL
+        try:
+            html = gs.render_top([])
+        finally:
+            gs.CONFIG["site_title"] = old
+        blocks = self.PATTERN.findall(html)
+        self.assertTrue(blocks)
+        for b in blocks:
+            self.assertNotIn("<", b)
+        self.assertEqual(json.loads(blocks[0])["name"], self.EVIL)
