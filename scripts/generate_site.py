@@ -936,7 +936,7 @@ placeholder="商品名で検索（例: おむすび、チョコ）"></div>
         "name": CONFIG["site_title"],
         "alternateName": ["Conbini Pochi"],
         "url": site_url,
-    }, ensure_ascii=False)
+    }, ensure_ascii=False).replace("<", "\\u003c")
     return page_shell(
         CONFIG["site_title"], CONFIG["site_description"], body, site_url,
         extra_head=f'<script type="application/ld+json">{site_name_ld}</script>',
@@ -996,7 +996,9 @@ def breadcrumb_ld(crumbs: list[tuple[str, str]]) -> str:
             for i, (name, url) in enumerate(crumbs, 1)
         ],
     }
-    return f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False)}</script>'
+    # 商品名に </script> が入っても script から抜け出せないよう < をエスケープする
+    ld_json = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    return f'<script type="application/ld+json">{ld_json}</script>'
 
 
 def breadcrumb_nav(crumbs: list[tuple[str, str]]) -> str:
