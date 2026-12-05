@@ -570,6 +570,38 @@ class TestSeoPages(unittest.TestCase):
         self.assertNotIn("Product", h)
 
 
+class TestListPageBreadcrumb(unittest.TestCase):
+    """一覧系ページ(週別アーカイブ・コンビニ一覧・週別)にも BreadcrumbList が入る。"""
+    BASE = "https://conbini.netaful.jp/"
+
+    @staticmethod
+    def _els(h):
+        import json
+        lds = re.findall(r'<script type="application/ld\+json">(\{"@context": "https://schema.org", "@type": "BreadcrumbList".*?)</script>', h)
+        assert len(lds) == 1
+        return json.loads(lds[0])["itemListElement"]
+
+    def _check(self, els, expected):
+        self.assertEqual([e["position"] for e in els], list(range(1, len(expected) + 1)))
+        self.assertEqual([(e["name"], e["item"]) for e in els], expected)
+
+    def test_weeks_index(self):
+        for items in ([], [make_item("seven", "1se")]):
+            self._check(self._els(gs.render_weeks_index(items)),
+                        [("トップ", self.BASE), ("週別アーカイブ", self.BASE + "weeks/")])
+
+    def test_chains_top(self):
+        self._check(self._els(gs.render_chains_top()),
+                    [("トップ", self.BASE), ("コンビニ一覧", self.BASE + "chains/")])
+
+    def test_week_page_has_ld_but_no_visible_crumbs(self):
+        h = gs.render_grid_page("2026-11-30 の週の新商品", "d", [make_item("seven", "1se")],
+                                self.BASE + "weeks/2026-11-30/", ld_crumbs=gs.week_breadcrumbs("2026-11-30"))
+        self._check(self._els(h), [("トップ", self.BASE), ("週別アーカイブ", self.BASE + "weeks/"),
+                                   ("2026-11-30 の週", self.BASE + "weeks/2026-11-30/")])
+        self.assertNotIn('class="crumbs"', h)  # 見た目は変えない
+
+
 class TestChainPageHeadingAndLead(unittest.TestCase):
     TODAY = __import__("datetime").date(2026, 12, 3)  # 週の開始は 2026-11-30(月)
 
