@@ -827,12 +827,14 @@ def render_grid_page(title: str, description: str, items: list[dict], canonical:
                       show_filters: bool = True, review_chain: str | None = None,
                       heading: str | None = None,
                       crumbs: list[tuple[str, str]] | None = None,
-                      lead_html: str = "") -> str:
+                      lead_html: str = "",
+                      ld_crumbs: list[tuple[str, str]] | None = None) -> str:
     """heading: ページ見出し(h1)。省略時はtitleと同じ。titleは検索結果に出る<title>用で、
-    チェーン別ページのように見出しと変えたいときに分ける。crumbs: パンくずの(名前, URL)の並び。"""
+    チェーン別ページのように見出しと変えたいときに分ける。crumbs: パンくずの(名前, URL)の並び。
+    ld_crumbs: 見えるパンくずは出さず、BreadcrumbList の JSON-LD だけ出したいときの並び(crumbs があればそちらが優先)。"""
     heading = heading or title
     leadline = (lead_html + "\n") if lead_html else ""   # 導入文が無いページでは空行も出さない（従来の出力と完全一致）
-    ld = breadcrumb_ld(crumbs) if crumbs else ""
+    ld = breadcrumb_ld(crumbs or ld_crumbs) if (crumbs or ld_crumbs) else ""
     nav = breadcrumb_nav(crumbs) if crumbs else ""
     navline = (nav + "\n") if nav else ""   # パンくずが無いページでは空白行も出さない（従来の出力と完全一致させる）
     reviews_section = render_review_cards("ネタフルの最新レビュー", latest_reviews(review_chain, 5))
@@ -958,15 +960,26 @@ def render_weeks_index(items: list[dict]) -> str:
 <div class="weeklist">
 {rows}
 </div>"""
+    site_url = CONFIG.get("site_url", "")
     return page_shell("週別アーカイブ", "週ごとの新商品一覧", body,
-                       CONFIG.get("site_url", "") + "weeks/")
+                       site_url + "weeks/",
+                       extra_head=breadcrumb_ld([("トップ", site_url), ("週別アーカイブ", site_url + "weeks/")]))
 
 
 def render_chains_top() -> str:
     links = "\n".join(f'<a href="/chains/{c["slug"]}/">{esc(c["name"])}</a>' for c in CHAINS)
     body = f'<h1 class="page-title">コンビニ一覧</h1><div class="chainlist">{links}</div>'
+    site_url = CONFIG.get("site_url", "")
     return page_shell("コンビニ一覧", "・".join(c["name"] for c in CHAINS) + "の商品一覧", body,
-                       CONFIG.get("site_url", "") + "chains/")
+                       site_url + "chains/",
+                       extra_head=breadcrumb_ld([("トップ", site_url), ("コンビニ一覧", site_url + "chains/")]))
+
+
+def week_breadcrumbs(week: str) -> list[tuple[str, str]]:
+    """週別ページ(/weeks/YYYY-MM-DD/)の BreadcrumbList 用。トップ > 週別アーカイブ > その週。"""
+    site_url = CONFIG.get("site_url", "")
+    return [("トップ", site_url), ("週別アーカイブ", site_url + "weeks/"),
+            (f"{week} の週", site_url + f"weeks/{week}/")]
 
 
 # ---------------------------------------------------------------------------
@@ -1536,6 +1549,7 @@ def main() -> int:
         page = render_grid_page(
             f"{w} の週の新商品", f"{w}の週に発売された新商品一覧", week_items,
             CONFIG.get("site_url", "") + f"weeks/{w}/",
+            ld_crumbs=week_breadcrumbs(w),
         )
         (wdir / "index.html").write_text(page, encoding="utf-8")
 
