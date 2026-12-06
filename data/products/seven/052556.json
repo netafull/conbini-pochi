@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "052556",
+ "name": "ブリトータコスミートサルサチーズ",
+ "category": null,
+ "price_excl_tax": 288,
+ "price_incl_tax": 311.04,
+ "launch_date": "2026-12-09",
+ "launch_text": "2026年12月09日（水）以降順次発売",
+ "regions": [
+  "全国"
+ ],
+ "region_text": "全国",
+ "description": "辛味の効いたタコスミートとサルサソースを組み合わせたブリトーです。",
+ "nutrition": {
+  "kcal": 292.0,
+  "protein_g": 11.6,
+  "fat_g": 12.3,
+  "carbs_g": 34.6,
+  "sugar_g": 32.8,
+  "fiber_g": 1.8,
+  "salt_g": 1.5,
+  "raw": "熱量：292kcal、たんぱく質：11.6g、脂質：12.3g、炭水化物：34.6g（糖質：32.8g、食物繊維：1.8g）、食塩相当量：1.5g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "okinawa": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 288,
+   "price_incl_tax": 311.04,
+   "url": "https://www.sej.co.jp/products/a/item/052556/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/052556/okinawa/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/052556/okinawa/"
+ ],
+ "first_seen_at": "2026-12-07T07:01:03+09:00",
+ "fetched_at": "2026-12-07T07:01:03+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

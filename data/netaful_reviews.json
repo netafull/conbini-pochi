@@ -5652,6 +5652,18 @@
   ],
   "seven": [
    {
+    "date": "2026-12-06T09:00:00",
+    "id": 217007,
+    "link": "https://netaful.jp/seven-eleven/0217007.html",
+    "product_name": "ちいかわ 草むしり検定合格おめでとう！背徳ラーメン",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/711-chiikawa-haitoku-ramen-003-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「ちいかわ 草むしり検定合格おめでとう！背徳ラーメン」小さいながらずっしり367g、二郎系の味がしっかり楽しめるお試しサイズ"
+   },
+   {
     "date": "2026-11-29T14:00:00",
     "id": 216438,
     "link": "https://netaful.jp/seven-eleven/0216438.html",
@@ -12226,7 +12238,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-06T07:01:00+09:00",
+ "fetched_at": "2026-12-07T07:01:34+09:00",
  "matches": {
   "familymart-0412018": [
    210488
@@ -12287,6 +12299,9 @@
   ],
   "seven-044992": [
    212241
+  ],
+  "seven-092102": [
+   217007
   ]
  }
 }

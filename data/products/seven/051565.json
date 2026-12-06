@@ -1,0 +1,74 @@
+{
+ "chain": "seven",
+ "product_id": "051565",
+ "name": "コク深ビーフシチュー　赤ワイン仕立て",
+ "category": null,
+ "price_excl_tax": 330,
+ "price_incl_tax": 356.4,
+ "launch_date": "2026-12-09",
+ "launch_text": "2026年12月09日（水）以降順次発売",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "甲信越",
+  "北陸",
+  "東海",
+  "近畿",
+  "鳥取県",
+  "島根県",
+  "岡山県",
+  "広島県",
+  "四国",
+  "九州"
+ ],
+ "region_text": "北海道、東北、関東、甲信越、北陸、東海、近畿、鳥取県、島根県、岡山県、広島県、四国、九州",
+ "description": "たっぷりのビーフシチューに、じゃがいも、牛肉、玉葱、2種のチーズを乗せて焼いた、温めて美味しいロールです。",
+ "nutrition": {
+  "kcal": 281.0,
+  "protein_g": 9.2,
+  "fat_g": 12.9,
+  "carbs_g": 33.3,
+  "sugar_g": 30.6,
+  "fiber_g": 2.7,
+  "salt_g": 1.5,
+  "raw": "熱量：281kcal、たんぱく質：9.2g、脂質：12.9g、炭水化物：33.3g（糖質：30.6g、食物繊維：2.7g）、食塩相当量：1.5g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "北海道、東北、関東、甲信越、北陸、東海、近畿、鳥取県、島根県、岡山県、広島県、四国、九州",
+   "regions": [
+    "北海道",
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "鳥取県",
+    "島根県",
+    "岡山県",
+    "広島県",
+    "四国",
+    "九州"
+   ],
+   "price_excl_tax": 330,
+   "price_incl_tax": 356.4,
+   "url": "https://www.sej.co.jp/products/a/item/051565/hokkaido/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/051565/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/051565/hokkaido/"
+ ],
+ "first_seen_at": "2026-12-07T07:00:50+09:00",
+ "fetched_at": "2026-12-07T07:00:50+09:00",
+ "source_list": "nextweek",
+ "image": null
+}
