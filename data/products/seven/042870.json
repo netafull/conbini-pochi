@@ -1,0 +1,49 @@
+{
+ "chain": "seven",
+ "product_id": "042870",
+ "name": "豚玉あんかけ飯",
+ "category": null,
+ "price_excl_tax": 648,
+ "price_incl_tax": 699.84,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "北海道"
+ ],
+ "region_text": "北海道",
+ "description": "豚肉とふんわりとした食感に仕上げた玉子を使用し、旨みのある醤油あんを組み合わせたご飯です",
+ "nutrition": {
+  "kcal": 751.0,
+  "protein_g": 16.8,
+  "fat_g": 28.1,
+  "carbs_g": 109.4,
+  "sugar_g": 105.9,
+  "fiber_g": 3.5,
+  "salt_g": 3.7,
+  "raw": "熱量：751kcal、たんぱく質：16.8g、脂質：28.1g、炭水化物：109.4g（糖質：105.9g、食物繊維：3.5g）、食塩相当量：3.7g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 648,
+   "price_incl_tax": 699.84,
+   "url": "https://www.sej.co.jp/products/a/item/042870/hokkaido/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042870/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042870/hokkaido/"
+ ],
+ "first_seen_at": "2026-12-08T07:01:21+09:00",
+ "fetched_at": "2026-12-08T07:01:21+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

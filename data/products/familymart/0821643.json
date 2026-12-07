@@ -1,0 +1,51 @@
+{
+ "chain": "familymart",
+ "product_id": "0821643",
+ "name": "増量　大盛　ナポリタン",
+ "category": "パスタ",
+ "price_excl_tax": 554,
+ "price_incl_tax": 598,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": null,
+ "description": "人気の大盛りナポリタンを期間限定で、ウィンナー1/2本を増量しています。※宮崎県、鹿児島県では取り扱いがございません。",
+ "nutrition": {
+  "kcal": 704.0,
+  "protein_g": 21.9,
+  "fat_g": 24.0,
+  "carbs_g": 104.2,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 6.1,
+  "raw": "\n                    <table>\n                      <tbody>\n                        <tr>\n                          <td class=\"tit_nut\">熱量<br>（kcal）</td>\n                          <td class=\"tit_nut\">たんぱく質<br>（g）</td>\n                          <td class=\"tit_nut\">脂質<br>（g）</td>\n                          <td class=\"tit_nut\">炭水化物<br>（g）</td>\n                          <td class=\"tit_nut\">食塩相当量<br>（g）</td>\n                        </tr>\n                        <tr>\n                          <td class=\"con_nut\">704</td>\n                          <td class=\"con_nut\">21.9</td>\n                          <td class=\"con_nut\">24.0</td>\n                          <td class=\"con_nut\">104.2</td>\n                          <td class=\"con_nut\">6.10</td>\n                        </tr>\n                      </tbody>\n                    </table>\n                  "
+ },
+ "allergens": [
+  "小麦",
+  "卵",
+  "乳成分",
+  "牛肉",
+  "ごま",
+  "大豆",
+  "豚肉",
+  "りんご",
+  "ゼラチン"
+ ],
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/pasta/0821643.html",
+ "first_seen_at": "2026-12-08T07:07:09+09:00",
+ "fetched_at": "2026-12-08T07:07:09+09:00",
+ "source_list": "thisweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

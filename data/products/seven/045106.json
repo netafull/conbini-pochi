@@ -1,0 +1,49 @@
+{
+ "chain": "seven",
+ "product_id": "045106",
+ "name": "醤油まぶししらすおむすび静岡県水揚げしらす",
+ "category": null,
+ "price_excl_tax": 178,
+ "price_incl_tax": 192.24,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "静岡県"
+ ],
+ "region_text": "静岡県",
+ "description": "ふっくらと煮た静岡県水揚げしらすを醤油味のご飯で包んだおむすびです。",
+ "nutrition": {
+  "kcal": 176.0,
+  "protein_g": 4.3,
+  "fat_g": 0.9,
+  "carbs_g": 38.4,
+  "sugar_g": 36.9,
+  "fiber_g": 1.5,
+  "salt_g": 1.2,
+  "raw": "熱量：176kcal、たんぱく質：4.3g、脂質：0.9g、炭水化物：38.4g（糖質：36.9g、食物繊維：1.5g）、食塩相当量：1.2g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "tokai": {
+   "region_text": "静岡県",
+   "regions": [
+    "静岡県"
+   ],
+   "price_excl_tax": 178,
+   "price_incl_tax": 192.24,
+   "url": "https://www.sej.co.jp/products/a/item/045106/tokai/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/045106/tokai/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/045106/tokai/"
+ ],
+ "first_seen_at": "2026-12-08T07:04:51+09:00",
+ "fetched_at": "2026-12-08T07:04:51+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

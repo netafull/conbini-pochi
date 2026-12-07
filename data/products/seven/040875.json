@@ -1,0 +1,84 @@
+{
+ "chain": "seven",
+ "product_id": "040875",
+ "name": "バター香る海老ピラフ",
+ "category": null,
+ "price_excl_tax": 460,
+ "price_incl_tax": 496.8,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "東北",
+  "関東",
+  "甲信越",
+  "北陸",
+  "東海",
+  "島根県",
+  "広島県",
+  "山口県",
+  "九州"
+ ],
+ "region_text": "東北、関東、甲信越、北陸、東海、島根県、広島県、山口県、九州",
+ "description": "旨みを感じるご飯に具材を合わせて、バターで炒めた香ばしい海老ピラフです。",
+ "nutrition": {
+  "kcal": 546.0,
+  "protein_g": 12.6,
+  "fat_g": 14.1,
+  "carbs_g": 93.6,
+  "sugar_g": 90.6,
+  "fiber_g": 3.0,
+  "salt_g": 4.6,
+  "raw": "熱量：546kcal、たんぱく質：12.6g、脂質：14.1g、炭水化物：93.6g（糖質：90.6g、食物繊維：3.0g）、食塩相当量：4.6g"
+ },
+ "allergens": [
+  "乳",
+  "小麦",
+  "えび"
+ ],
+ "spec": null,
+ "variants": {
+  "tohoku": {
+   "region_text": "東北、関東、甲信越、北陸、東海、島根県、広島県、山口県、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "島根県",
+    "広島県",
+    "山口県",
+    "九州"
+   ],
+   "price_excl_tax": 460,
+   "price_incl_tax": 496.8,
+   "url": "https://www.sej.co.jp/products/a/item/040875/tohoku/"
+  },
+  "kyushu": {
+   "region_text": "東北、関東、甲信越、北陸、東海、島根県、広島県、山口県、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "島根県",
+    "広島県",
+    "山口県",
+    "九州"
+   ],
+   "price_excl_tax": 460,
+   "price_incl_tax": 496.8,
+   "url": "https://www.sej.co.jp/products/a/item/040875/kyushu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/040875/tohoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/040875/kyushu/",
+  "https://www.sej.co.jp/products/a/item/040875/tohoku/"
+ ],
+ "first_seen_at": "2026-12-08T07:02:09+09:00",
+ "fetched_at": "2026-12-08T07:02:09+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

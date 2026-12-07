@@ -1,0 +1,72 @@
+{
+ "chain": "seven",
+ "product_id": "042913",
+ "name": "黒胡椒仕立てのとりめし（もち麦）",
+ "category": null,
+ "price_excl_tax": 598,
+ "price_incl_tax": 645.84,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "鳥取県",
+  "島根県",
+  "岡山県",
+  "広島県",
+  "四国"
+ ],
+ "region_text": "鳥取県、島根県、岡山県、広島県、四国",
+ "description": "スパイシーな黒胡椒タレで味付けした鶏唐揚げに甘めの特製タレをかけて食べる弁当です。",
+ "nutrition": {
+  "kcal": 647.0,
+  "protein_g": 27.3,
+  "fat_g": 9.8,
+  "carbs_g": 115.1,
+  "sugar_g": 109.6,
+  "fiber_g": 5.5,
+  "salt_g": 4.9,
+  "raw": "熱量：647kcal、たんぱく質：27.3g、脂質：9.8g、炭水化物：115.1g（糖質：109.6g、食物繊維：5.5g）、食塩相当量：4.9g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "chugoku": {
+   "region_text": "鳥取県、島根県、岡山県、広島県、四国",
+   "regions": [
+    "鳥取県",
+    "島根県",
+    "岡山県",
+    "広島県",
+    "四国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042913/chugoku/"
+  },
+  "shikoku": {
+   "region_text": "鳥取県、島根県、岡山県、広島県、四国",
+   "regions": [
+    "鳥取県",
+    "島根県",
+    "岡山県",
+    "広島県",
+    "四国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042913/shikoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042913/chugoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042913/chugoku/",
+  "https://www.sej.co.jp/products/a/item/042913/shikoku/"
+ ],
+ "first_seen_at": "2026-12-08T07:05:57+09:00",
+ "fetched_at": "2026-12-08T07:05:57+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

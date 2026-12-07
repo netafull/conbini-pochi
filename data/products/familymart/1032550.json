@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "1032550",
+ "name": "明太子の旨味広がる明太もちチーズグラタン",
+ "category": "スープ・グラタン・お好み焼き",
+ "price_excl_tax": 499,
+ "price_incl_tax": 538,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "旨み広がる明太ソース、2種のチーズ（ゴーダ、モッツァレラ）、もちをトッピングし焼き上げたグラタンです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/deli/1032550.html",
+ "first_seen_at": "2026-12-08T07:07:12+09:00",
+ "fetched_at": "2026-12-08T07:07:12+09:00",
+ "source_list": "thisweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}

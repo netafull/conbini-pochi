@@ -1,0 +1,54 @@
+{
+ "chain": "seven",
+ "product_id": "042900",
+ "name": "篠島港水揚げしらすごはん（もち麦）",
+ "category": null,
+ "price_excl_tax": 398,
+ "price_incl_tax": 429.84,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "岐阜県",
+  "愛知県",
+  "三重県"
+ ],
+ "region_text": "岐阜県、愛知県、三重県",
+ "description": "醤油出汁ベースのタレをご飯にまぶし、ふっくらやわらかな篠島港水揚げしらすに小松菜炒め煮、おかか煮を盛り付けました。",
+ "nutrition": {
+  "kcal": 255.0,
+  "protein_g": 9.5,
+  "fat_g": 0.5,
+  "carbs_g": 55.0,
+  "sugar_g": 51.4,
+  "fiber_g": 3.6,
+  "salt_g": 2.6,
+  "raw": "熱量：255kcal、たんぱく質：9.5g、脂質：0.5g、炭水化物：55.0g（糖質：51.4g、食物繊維：3.6g）、食塩相当量：2.6g"
+ },
+ "allergens": [
+  "小麦",
+  "えび",
+  "かに"
+ ],
+ "spec": null,
+ "variants": {
+  "tokai": {
+   "region_text": "岐阜県、愛知県、三重県",
+   "regions": [
+    "岐阜県",
+    "愛知県",
+    "三重県"
+   ],
+   "price_excl_tax": 398,
+   "price_incl_tax": 429.84,
+   "url": "https://www.sej.co.jp/products/a/item/042900/tokai/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042900/tokai/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042900/tokai/"
+ ],
+ "first_seen_at": "2026-12-08T07:04:57+09:00",
+ "fetched_at": "2026-12-08T07:04:57+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

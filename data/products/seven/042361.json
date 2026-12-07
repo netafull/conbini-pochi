@@ -89,16 +89,35 @@
    "price_excl_tax": 648,
    "price_incl_tax": 699.84,
    "url": "https://www.sej.co.jp/products/a/item/042361/okinawa/"
+  },
+  "hokkaido": {
+   "region_text": "北海道、関東、甲信越、北陸、東海、島根県、広島県、山口県、九州、沖縄",
+   "regions": [
+    "北海道",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "島根県",
+    "広島県",
+    "山口県",
+    "九州",
+    "沖縄"
+   ],
+   "price_excl_tax": 648,
+   "price_incl_tax": 699.84,
+   "url": "https://www.sej.co.jp/products/a/item/042361/hokkaido/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/042361/hokuriku/",
  "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042361/hokkaido/",
   "https://www.sej.co.jp/products/a/item/042361/hokuriku/",
   "https://www.sej.co.jp/products/a/item/042361/okinawa/",
   "https://www.sej.co.jp/products/a/item/042361/shikoku/"
  ],
  "first_seen_at": "2026-12-01T07:04:51+09:00",
- "fetched_at": "2026-12-01T07:04:51+09:00",
+ "fetched_at": "2026-12-08T07:00:45+09:00",
  "source_list": "nextweek",
  "image": null
 }

@@ -1,0 +1,49 @@
+{
+ "chain": "seven",
+ "product_id": "042869",
+ "name": "炙り鶏の特製親子丼",
+ "category": null,
+ "price_excl_tax": 598,
+ "price_incl_tax": 645.84,
+ "launch_date": "2026-12-17",
+ "launch_text": "2026年12月17日（木）以降順次発売",
+ "regions": [
+  "北海道"
+ ],
+ "region_text": "北海道",
+ "description": "原材料の高騰により、税抜価格を５５０円から５９８円に変更します。香ばしく炙った鶏肉を、かつおだしの風味や鶏ガラの旨味を感じられる割り下と玉子でとじた親子丼です",
+ "nutrition": {
+  "kcal": 547.0,
+  "protein_g": 21.6,
+  "fat_g": 9.7,
+  "carbs_g": 94.3,
+  "sugar_g": 92.5,
+  "fiber_g": 1.8,
+  "salt_g": 2.4,
+  "raw": "熱量：547kcal、たんぱく質：21.6g、脂質：9.7g、炭水化物：94.3g（糖質：92.5g、食物繊維：1.8g）、食塩相当量：2.4g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042869/hokkaido/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042869/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042869/hokkaido/"
+ ],
+ "first_seen_at": "2026-12-08T07:01:15+09:00",
+ "fetched_at": "2026-12-08T07:01:15+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

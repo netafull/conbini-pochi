@@ -1,0 +1,48 @@
+{
+ "chain": "seven",
+ "product_id": "042893",
+ "name": "山梨の味　まぜごはんおむすび",
+ "category": null,
+ "price_excl_tax": 158,
+ "price_incl_tax": 170.64,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "山梨県"
+ ],
+ "region_text": "山梨県",
+ "description": "山梨で親しまれている甘濃い味付けが特長のおむすびです。原材料高騰により価格を１４８円（税抜）から１５８円（税抜）に変更させていただきます。",
+ "nutrition": {
+  "kcal": 210.0,
+  "protein_g": 5.2,
+  "fat_g": 1.5,
+  "carbs_g": 44.8,
+  "sugar_g": 43.0,
+  "fiber_g": 1.8,
+  "salt_g": 1.0,
+  "raw": "熱量：210kcal、たんぱく質：5.2g、脂質：1.5g、炭水化物：44.8g（糖質：43.0g、食物繊維：1.8g）、食塩相当量：1g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "koshinetsu": {
+   "region_text": "山梨県",
+   "regions": [
+    "山梨県"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/042893/koshinetsu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042893/koshinetsu/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042893/koshinetsu/"
+ ],
+ "first_seen_at": "2026-12-08T07:04:09+09:00",
+ "fetched_at": "2026-12-08T07:04:09+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

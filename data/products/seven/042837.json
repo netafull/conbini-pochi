@@ -1,0 +1,48 @@
+{
+ "chain": "seven",
+ "product_id": "042837",
+ "name": "塩麹仕立ての焼さば御飯（もち麦）",
+ "category": null,
+ "price_excl_tax": 430,
+ "price_incl_tax": 464.4,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "沖縄"
+ ],
+ "region_text": "沖縄",
+ "description": "脂がたっぷりのったさばを塩麹で味付け、柔らかくしっとりとした食感に焼き上げたさばをほぐし、もち麦飯に盛り付けました。",
+ "nutrition": {
+  "kcal": 340.0,
+  "protein_g": 12.2,
+  "fat_g": 8.2,
+  "carbs_g": 56.9,
+  "sugar_g": 52.0,
+  "fiber_g": 4.9,
+  "salt_g": 2.0,
+  "raw": "熱量：340kcal、たんぱく質：12.2g、脂質：8.2g、炭水化物：56.9g（糖質：52.0g、食物繊維：4.9g）、食塩相当量：2g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "okinawa": {
+   "region_text": "沖縄",
+   "regions": [
+    "沖縄"
+   ],
+   "price_excl_tax": 430,
+   "price_incl_tax": 464.4,
+   "url": "https://www.sej.co.jp/products/a/item/042837/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042837/okinawa/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042837/okinawa/"
+ ],
+ "first_seen_at": "2026-12-08T07:06:39+09:00",
+ "fetched_at": "2026-12-08T07:06:39+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

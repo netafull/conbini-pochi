@@ -1,0 +1,57 @@
+{
+ "chain": "seven",
+ "product_id": "042868",
+ "name": "豚焼肉弁当（唐辛子マヨネーズ）",
+ "category": null,
+ "price_excl_tax": 598,
+ "price_incl_tax": 645.84,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "栃木県",
+  "埼玉県",
+  "千葉県",
+  "東京都",
+  "神奈川県"
+ ],
+ "region_text": "栃木県、埼玉県、千葉県、東京都、神奈川県",
+ "description": "豚焼肉を甘辛い醤油タレで味付けした、ご飯が進むお弁当です。",
+ "nutrition": {
+  "kcal": 817.0,
+  "protein_g": 27.1,
+  "fat_g": 28.8,
+  "carbs_g": 114.5,
+  "sugar_g": 110.2,
+  "fiber_g": 4.3,
+  "salt_g": 4.9,
+  "raw": "熱量：817kcal、たんぱく質：27.1g、脂質：28.8g、炭水化物：114.5g（糖質：110.2g、食物繊維：4.3g）、食塩相当量：4.9g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kanto": {
+   "region_text": "栃木県、埼玉県、千葉県、東京都、神奈川県",
+   "regions": [
+    "栃木県",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042868/kanto/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042868/kanto/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042868/kanto/"
+ ],
+ "first_seen_at": "2026-12-08T07:03:57+09:00",
+ "fetched_at": "2026-12-08T07:03:57+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

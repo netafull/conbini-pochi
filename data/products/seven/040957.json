@@ -60,15 +60,27 @@
    "price_excl_tax": 550,
    "price_incl_tax": 594,
    "url": "https://www.sej.co.jp/products/a/item/040957/kyushu/"
+  },
+  "kinki": {
+   "region_text": "新潟県、北陸、近畿",
+   "regions": [
+    "新潟県",
+    "北陸",
+    "近畿"
+   ],
+   "price_excl_tax": 550,
+   "price_incl_tax": 594,
+   "url": "https://www.sej.co.jp/products/a/item/040957/kinki/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/040957/hokuriku/",
  "official_urls": [
   "https://www.sej.co.jp/products/a/item/040957/hokuriku/",
+  "https://www.sej.co.jp/products/a/item/040957/kinki/",
   "https://www.sej.co.jp/products/a/item/040957/kyushu/"
  ],
  "first_seen_at": "2026-10-27T07:04:29+09:00",
- "fetched_at": "2026-10-27T07:04:29+09:00",
+ "fetched_at": "2026-12-08T07:05:27+09:00",
  "source_list": "nextweek",
  "image": null
 }

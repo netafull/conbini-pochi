@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "042895",
+ "name": "ごはん大盛　ソーセージ＆唐揚げ弁当",
+ "category": null,
+ "price_excl_tax": 798,
+ "price_incl_tax": 861.84,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "近畿"
+ ],
+ "region_text": "近畿",
+ "description": "香ばしく焼いたソーセージと唐揚げを盛りつけたボリューム感のあるお弁当です。",
+ "nutrition": {
+  "kcal": 855.0,
+  "protein_g": 36.1,
+  "fat_g": 28.0,
+  "carbs_g": 117.1,
+  "sugar_g": 112.2,
+  "fiber_g": 4.9,
+  "salt_g": 5.1,
+  "raw": "熱量：855kcal、たんぱく質：36.1g、脂質：28.0g、炭水化物：117.1g（糖質：112.2g、食物繊維：4.9g）、食塩相当量：5.1g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "近畿",
+   "regions": [
+    "近畿"
+   ],
+   "price_excl_tax": 798,
+   "price_incl_tax": 861.84,
+   "url": "https://www.sej.co.jp/products/a/item/042895/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042895/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042895/kinki/"
+ ],
+ "first_seen_at": "2026-12-08T07:05:21+09:00",
+ "fetched_at": "2026-12-08T07:05:21+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

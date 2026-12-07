@@ -57,15 +57,32 @@
    "price_excl_tax": 550,
    "price_incl_tax": 594,
    "url": "https://www.sej.co.jp/products/a/item/042092/kinki/"
+  },
+  "okinawa": {
+   "region_text": "埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、九州、沖縄",
+   "regions": [
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "山梨県",
+    "長野県",
+    "九州",
+    "沖縄"
+   ],
+   "price_excl_tax": 550,
+   "price_incl_tax": 594,
+   "url": "https://www.sej.co.jp/products/a/item/042092/okinawa/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/042092/kanto/",
  "official_urls": [
   "https://www.sej.co.jp/products/a/item/042092/kanto/",
-  "https://www.sej.co.jp/products/a/item/042092/kinki/"
+  "https://www.sej.co.jp/products/a/item/042092/kinki/",
+  "https://www.sej.co.jp/products/a/item/042092/okinawa/"
  ],
  "first_seen_at": "2026-11-10T07:03:55+09:00",
- "fetched_at": "2026-11-21T07:00:45+09:00",
+ "fetched_at": "2026-12-08T07:06:51+09:00",
  "source_list": "nextweek",
  "image": null
 }

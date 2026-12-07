@@ -5652,6 +5652,18 @@
   ],
   "seven": [
    {
+    "date": "2026-12-07T12:05:00",
+    "id": 217136,
+    "link": "https://netaful.jp/seven-eleven/0217136.html",
+    "product_name": "捕まっちゃった！ちいかわハチワレのトルティーヤ巻き巻き",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/711-chiikawa-tortiya-002-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「捕まっちゃった！ちいかわハチワレのトルティーヤ巻き巻き」中身がぎっしり、ワンハンドで手軽に食べられるチリコンカンのラップロール"
+   },
+   {
     "date": "2026-12-06T09:00:00",
     "id": 217007,
     "link": "https://netaful.jp/seven-eleven/0217007.html",
@@ -12238,7 +12250,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-07T07:01:34+09:00",
+ "fetched_at": "2026-12-08T07:07:39+09:00",
  "matches": {
   "familymart-0412018": [
    210488

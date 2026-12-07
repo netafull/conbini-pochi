@@ -202,6 +202,33 @@
    "price_excl_tax": 268,
    "price_incl_tax": 289.44,
    "url": "https://www.sej.co.jp/products/a/item/042181/shikoku/"
+  },
+  "okinawa": {
+   "region_text": "青森県、岩手県、宮城県、秋田県、福島県、埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、岐阜県、愛知県、三重県、近畿、島根県、広島県、山口県、沖縄",
+   "regions": [
+    "青森県",
+    "岩手県",
+    "宮城県",
+    "秋田県",
+    "福島県",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "山梨県",
+    "長野県",
+    "岐阜県",
+    "愛知県",
+    "三重県",
+    "近畿",
+    "島根県",
+    "広島県",
+    "山口県",
+    "沖縄"
+   ],
+   "price_excl_tax": 268,
+   "price_incl_tax": 289.44,
+   "url": "https://www.sej.co.jp/products/a/item/042181/okinawa/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/042181/tohoku/",
@@ -210,12 +237,13 @@
   "https://www.sej.co.jp/products/a/item/042181/kanto/",
   "https://www.sej.co.jp/products/a/item/042181/kinki/",
   "https://www.sej.co.jp/products/a/item/042181/koshinetsu/",
+  "https://www.sej.co.jp/products/a/item/042181/okinawa/",
   "https://www.sej.co.jp/products/a/item/042181/shikoku/",
   "https://www.sej.co.jp/products/a/item/042181/tohoku/",
   "https://www.sej.co.jp/products/a/item/042181/tokai/"
  ],
  "first_seen_at": "2026-11-17T07:01:59+09:00",
- "fetched_at": "2026-11-17T07:01:59+09:00",
+ "fetched_at": "2026-12-08T07:06:33+09:00",
  "source_list": "nextweek",
  "image": null
 }

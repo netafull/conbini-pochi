@@ -161,6 +161,17 @@
    "price_excl_tax": 220,
    "price_incl_tax": 237.6,
    "url": "https://www.sej.co.jp/products/a/item/045053/okinawa/"
+  },
+  "shikoku": {
+   "region_text": "中国、四国、沖縄",
+   "regions": [
+    "中国",
+    "四国",
+    "沖縄"
+   ],
+   "price_excl_tax": 220,
+   "price_incl_tax": 237.6,
+   "url": "https://www.sej.co.jp/products/a/item/045053/shikoku/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/045053/kanto/",
@@ -171,10 +182,11 @@
   "https://www.sej.co.jp/products/a/item/045053/kinki/",
   "https://www.sej.co.jp/products/a/item/045053/koshinetsu/",
   "https://www.sej.co.jp/products/a/item/045053/kyushu/",
-  "https://www.sej.co.jp/products/a/item/045053/okinawa/"
+  "https://www.sej.co.jp/products/a/item/045053/okinawa/",
+  "https://www.sej.co.jp/products/a/item/045053/shikoku/"
  ],
  "first_seen_at": "2026-11-10T07:03:49+09:00",
- "fetched_at": "2026-11-24T07:00:43+09:00",
+ "fetched_at": "2026-12-08T07:06:15+09:00",
  "source_list": "nextweek",
  "image": null
 }

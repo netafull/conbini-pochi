@@ -1,0 +1,92 @@
+{
+ "chain": "seven",
+ "product_id": "042865",
+ "name": "焼鮭のほぐし御飯（もち麦）",
+ "category": null,
+ "price_excl_tax": 398,
+ "price_incl_tax": 429.84,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "青森県",
+  "岩手県",
+  "秋田県",
+  "福島県",
+  "埼玉県",
+  "千葉県",
+  "東京都",
+  "神奈川県",
+  "山梨県",
+  "長野県",
+  "静岡県",
+  "九州"
+ ],
+ "region_text": "青森県、岩手県、秋田県、福島県、埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、静岡県、九州",
+ "description": "焼鮭のほぐし身，小松菜と揚げの炒め煮，錦糸玉子を彩りよく盛り付けたミニサイズのお弁当です。",
+ "nutrition": {
+  "kcal": 311.0,
+  "protein_g": 12.3,
+  "fat_g": 6.0,
+  "carbs_g": 53.9,
+  "sugar_g": 50.1,
+  "fiber_g": 3.8,
+  "salt_g": 2.2,
+  "raw": "熱量：311kcal、たんぱく質：12.3g、脂質：6.0g、炭水化物：53.9g（糖質：50.1g、食物繊維：3.8g）、食塩相当量：2.2g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "tohoku": {
+   "region_text": "青森県、岩手県、秋田県、福島県、埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、静岡県、九州",
+   "regions": [
+    "青森県",
+    "岩手県",
+    "秋田県",
+    "福島県",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "山梨県",
+    "長野県",
+    "静岡県",
+    "九州"
+   ],
+   "price_excl_tax": 398,
+   "price_incl_tax": 429.84,
+   "url": "https://www.sej.co.jp/products/a/item/042865/tohoku/"
+  },
+  "kyushu": {
+   "region_text": "青森県、岩手県、秋田県、福島県、埼玉県、千葉県、東京都、神奈川県、山梨県、長野県、静岡県、九州",
+   "regions": [
+    "青森県",
+    "岩手県",
+    "秋田県",
+    "福島県",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "山梨県",
+    "長野県",
+    "静岡県",
+    "九州"
+   ],
+   "price_excl_tax": 398,
+   "price_incl_tax": 429.84,
+   "url": "https://www.sej.co.jp/products/a/item/042865/kyushu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042865/tohoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042865/kyushu/",
+  "https://www.sej.co.jp/products/a/item/042865/tohoku/"
+ ],
+ "first_seen_at": "2026-12-08T07:01:53+09:00",
+ "fetched_at": "2026-12-08T07:01:53+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

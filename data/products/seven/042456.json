@@ -82,16 +82,35 @@
    "price_excl_tax": 430,
    "price_incl_tax": 464.4,
    "url": "https://www.sej.co.jp/products/a/item/042456/chugoku/"
+  },
+  "hokuriku": {
+   "region_text": "東北、埼玉県、千葉県、東京都、神奈川県、甲信越、北陸、島根県、広島県、山口県",
+   "regions": [
+    "東北",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "甲信越",
+    "北陸",
+    "島根県",
+    "広島県",
+    "山口県"
+   ],
+   "price_excl_tax": 430,
+   "price_incl_tax": 464.4,
+   "url": "https://www.sej.co.jp/products/a/item/042456/hokuriku/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/042456/tohoku/",
  "official_urls": [
   "https://www.sej.co.jp/products/a/item/042456/chugoku/",
+  "https://www.sej.co.jp/products/a/item/042456/hokuriku/",
   "https://www.sej.co.jp/products/a/item/042456/kanto/",
   "https://www.sej.co.jp/products/a/item/042456/tohoku/"
  ],
  "first_seen_at": "2026-12-01T07:02:38+09:00",
- "fetched_at": "2026-12-01T07:02:38+09:00",
+ "fetched_at": "2026-12-08T07:00:33+09:00",
  "source_list": "nextweek",
  "image": null
 }
