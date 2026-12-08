@@ -1,0 +1,22 @@
+{
+ "chain": "ministop",
+ "product_id": "054374",
+ "name": "フランボワーズケーキ",
+ "category": "デザート",
+ "price_excl_tax": 428,
+ "price_incl_tax": 462.24,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": null,
+ "region_text": "全国",
+ "description": "真っ赤なフランボワーズソースが目を惹く、クリスマスにぴったりなケーキです。しっとりとしたスポンジに、フランボワーズムースとフランボワーズソースを絞り、ホワイトチョコフレークをトッピングしました。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.ministop.co.jp/syohin/products/detail054374.html",
+ "first_seen_at": "2026-12-09T07:01:01+09:00",
+ "fetched_at": "2026-12-09T07:01:01+09:00",
+ "source_list": "recommend",
+ "image": null
+}

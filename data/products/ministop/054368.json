@@ -1,0 +1,22 @@
+{
+ "chain": "ministop",
+ "product_id": "054368",
+ "name": "うなぎ蒲焼重(中国産うなぎ使用)",
+ "category": "お弁当",
+ "price_excl_tax": 1350,
+ "price_incl_tax": 1458,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月8日",
+ "regions": null,
+ "region_text": "全国",
+ "description": "ふっくらと焼き上げた中国産のうなぎを使用した蒲焼重です。別添のタレをかけてお召し上がりください。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.ministop.co.jp/syohin/products/detail054368.html",
+ "first_seen_at": "2026-12-09T07:01:19+09:00",
+ "fetched_at": "2026-12-09T07:01:19+09:00",
+ "source_list": "recommend",
+ "image": null
+}

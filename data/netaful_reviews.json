@@ -5652,6 +5652,18 @@
   ],
   "seven": [
    {
+    "date": "2026-12-08T09:00:00",
+    "id": 217183,
+    "link": "https://netaful.jp/seven-eleven/0217183.html",
+    "product_name": "旨辛麻婆豆腐まぜそば",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/711-mabo-mazesoba-005-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「旨辛麻婆豆腐まぜそば」まぜそばも美味しいけど、やっぱり麻婆豆腐の相方は焼きそばだと確信した"
+   },
+   {
     "date": "2026-12-07T12:05:00",
     "id": 217136,
     "link": "https://netaful.jp/seven-eleven/0217136.html",
@@ -12250,7 +12262,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-08T07:07:39+09:00",
+ "fetched_at": "2026-12-09T07:01:31+09:00",
  "matches": {
   "familymart-0412018": [
    210488
