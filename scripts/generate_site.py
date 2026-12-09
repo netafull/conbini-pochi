@@ -15,6 +15,7 @@ import shutil
 import unicodedata
 from pathlib import Path
 
+import access_ranking
 from icon_guess import guess_icon
 from jsonio import read_json, write_json_atomic
 
@@ -288,7 +289,7 @@ def item_head_icon_html(item: dict) -> str:
             f'alt="{esc(icon[1])}" decoding="async">')
 
 
-def render_card(item: dict) -> str:
+def render_card(item: dict, rank: int | None = None) -> str:
     chain_name = CHAIN_NAME.get(item["chain"], item["chain"])
     date = effective_date(item) or ""
     kcal = (item.get("nutrition") or {}).get("kcal")
@@ -297,9 +298,10 @@ def render_card(item: dict) -> str:
     icon = category_icon(item)
     icon_html = (f'<img class="cat-icon" src="/assets/icons/cat/{icon[0]}.svg" width="32" height="32" '
                  f'alt="{esc(icon[1])}" loading="lazy" decoding="async">\n  ') if icon else ""
+    rank_html = f'<div class="rank-no">{rank}位</div>\n  ' if rank else ""
     return f"""<a class="item{' has-icon' if icon else ''}" href="/{esc(item_url(item))}" data-kcal="{kcal if kcal is not None else ''}"
    data-date="{esc(date)}" data-chain="{esc(item['chain'])}">
-  {icon_html}<div class="badge">{esc(chain_name)}</div>
+  {icon_html}{rank_html}<div class="badge">{esc(chain_name)}</div>
   <div class="t">{esc(item['name'])}</div>
   <div class="price">{price_html(item)}{kcal_html}</div>
   <div class="meta">{esc(date)} 発売{('・' + esc(item['category'])) if item.get('category') else ''}</div>
@@ -581,6 +583,7 @@ def page_shell(title: str, description: str, body: str, canonical: str, extra_he
     else:
         disclosure = ""
     disclosure_line = disclosure + "\n" if disclosure else ""
+    ranking_footer_link = ' ｜ <a href="/ranking/">アクセスランキング</a>' if RANKING else ""
 
     # h1は1ページに1つ。トップだけサイト名をh1にし、他のページは各ページの見出しがh1になる
     site_name_tag = (
@@ -606,7 +609,7 @@ def page_shell(title: str, description: str, body: str, canonical: str, extra_he
 <meta property="og:site_name" content="{esc(CONFIG['site_title'])}">
 <meta property="og:locale" content="ja_JP">
 {chr(10).join(ogp_tags)}
-<style>{CSS}</style>
+<style>{CSS}{RANKING_CSS if RANKING else ''}</style>
 {extra_head}
 </head>
 <body>
@@ -621,7 +624,7 @@ def page_shell(title: str, description: str, body: str, canonical: str, extra_he
 <footer>
 価格・発売日・在庫は取得時点のものです。最新の状況は各社公式サイトでご確認ください。
 当サイトはセブン-イレブン・ジャパン、ファミリーマート、ローソン、デイリーヤマザキ、ミニストップ、セイコーマート各社とは関係のない非公式サイトです。
-{disclosure_line}｜ <a href="/weeks/">週別アーカイブ</a>
+{disclosure_line}｜ <a href="/weeks/">週別アーカイブ</a>{ranking_footer_link}
 {related_html}
 {SERIES_INDEX_HTML}
 </footer>
@@ -859,6 +862,57 @@ def render_grid_page(title: str, description: str, items: list[dict], canonical:
     return page_shell(title, description, body, canonical, extra_head=ld, header_ad=True)
 
 
+# --- アクセスランキング(直近7日) ---------------------------------------------
+# 集計は別サービス。ここでは data/access_ranking.json(scripts/access_ranking.py が保存)を読むだけで、
+# ネットワークには行かない。表示回数は画面に出さない。ranking_url が空・データ無し・古い・
+# 突き合わせて0件のときは、トップの欄もランキングページもフッターのリンクも出さない。
+RANKING_TOP_LIMIT = 5
+RANKING_PAGE_LIMIT = 20
+# 順位表示のCSS。ランキングが有効なときだけ出す(無効時は全ページの出力を従来と完全に一致させる)
+RANKING_CSS = ".item .rank-no { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 2px; }\n"
+RANKING: list[tuple[int, dict]] = []   # main() が set_ranking() で設定する [(順位, 商品), ...]
+RANKING_PERIOD = ""
+
+
+def set_ranking(entries: list[tuple[int, dict]], period: str = "") -> None:
+    global RANKING, RANKING_PERIOD
+    RANKING, RANKING_PERIOD = list(entries), period
+
+
+def build_ranking(items: list[dict], now: datetime.datetime | None = None, path: Path | None = None):
+    """保存済みランキングを、実在する商品ページだけに絞って [(順位, 商品), ...] と期間表記を返す。"""
+    saved = access_ranking.load_saved(path or access_ranking.RANKING_PATH, now)
+    valid = {"/" + item_url(it): it for it in items}
+    entries = access_ranking.match_items(saved, valid, RANKING_PAGE_LIMIT)
+    return entries, (access_ranking.period_label(saved) if saved and entries else "")
+
+
+def render_ranking_top() -> str:
+    if not RANKING:
+        return ""
+    cards = "\n".join(render_card(it, rank) for rank, it in RANKING[:RANKING_TOP_LIMIT])
+    return f"""<h2>よく見られている商品（直近7日）</h2>
+<div class="grid">
+{cards}
+</div>
+<p><a href="/ranking/">ランキングをもっと見る →</a></p>"""
+
+
+def render_ranking_page() -> str:
+    cards = "\n".join(render_card(it, rank) for rank, it in RANKING[:RANKING_PAGE_LIMIT])
+    site_url = CONFIG.get("site_url", "")
+    body = f"""<h1 class="page-title">よく見られている商品ランキング（直近7日）</h1>
+<p class="empty">{esc(RANKING_PERIOD)}に、このサイトでよく見られたページです。毎日更新しています。</p>
+<div class="grid">
+{cards}
+</div>"""
+    return page_shell("アクセスランキング（直近7日）",
+                       f"{RANKING_PERIOD}に、コンビニポチでよく見られた商品のランキングです。毎日更新しています。",
+                       body, site_url + "ranking/",
+                       extra_head=breadcrumb_ld([("トップ", site_url), ("アクセスランキング", site_url + "ranking/")]),
+                       header_ad=True)
+
+
 def render_top(items: list[dict]) -> str:
     weeks = sorted({w for it in items if (w := week_start(effective_date(it)))}, reverse=True)
     weeks_set = set(weeks)
@@ -907,6 +961,9 @@ placeholder="商品名で検索（例: おむすび、チョコ）"></div>
         next_section = f"""<h2>来週の新商品 ({len(next_items)}件)</h2>
 {render_grouped(next_items, sortable=False)}"""
 
+    ranking_html = render_ranking_top()
+    ranking_block = (ranking_html + "\n") if ranking_html else ""   # 無いときは出力を従来と完全に一致させる
+
     body = f"""<div class="chainlist">
 {chain_links}
 </div>
@@ -925,7 +982,7 @@ placeholder="商品名で検索（例: おむすび、チョコ）"></div>
 {render_ad_template()}
 {SORT_JS}
 {next_section}
-{weeks_link}
+{ranking_block}{weeks_link}
 {about_html}"""
     # 検索結果のサイト名。サブドメイン(conbini.netaful.jp)は何も指定しないと親ドメインの
     # 「ネタフル」と表示されるので、トップページに WebSite 構造化データでサイト名を伝える
@@ -1518,6 +1575,8 @@ def generate_sitemap(items: list[dict], weeks: list[str]) -> str:
     entries: list[tuple[str, str | None]] = [
         (site_url, newest(items)), (site_url + "weeks/", newest(items)), (site_url + "chains/", newest(items)),
     ]
+    if RANKING:
+        entries.append((site_url + "ranking/", None))
     for c in CHAINS:
         entries.append((f"{site_url}chains/{c['slug']}/", newest([it for it in items if it["chain"] == c["slug"]])))
     for w in weeks:
@@ -1538,6 +1597,15 @@ def generate_sitemap(items: list[dict], weeks: list[str]) -> str:
 def main() -> int:
     items = load_all_products()
     DOCS.mkdir(parents=True, exist_ok=True)
+
+    # アクセスランキング。0件なら欄もページもリンクも出さない(前回のページが残っていれば消す)
+    ranking_entries, ranking_period = build_ranking(items)
+    set_ranking(ranking_entries, ranking_period)
+    if RANKING:
+        (DOCS / "ranking").mkdir(parents=True, exist_ok=True)
+        (DOCS / "ranking" / "index.html").write_text(render_ranking_page(), encoding="utf-8")
+    elif (DOCS / "ranking").is_dir():
+        shutil.rmtree(DOCS / "ranking")
 
     (DOCS / "index.html").write_text(render_top(items), encoding="utf-8")
 

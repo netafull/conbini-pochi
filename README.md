@@ -332,3 +332,15 @@ GitHub Actionsで1日1回自動実行する想定（`.github/workflows/update.ym
 
 セイコーマートも同様に、fixtureに依存しない合成HTMLのテスト(`tests/test_seicomart.py`)を中心にしてあり、
 実HTML(`seicomart/new.html`)を使うテスト1件だけがfixtureの有無でスキップされる。
+
+## アクセスランキング(直近7日)
+
+別サービス(集計係。GA4を読む)が返すJSONを `config.json` の `ranking_url` から取得し、
+トップに上位5件、`/ranking/` に上位20件を出す。**表示回数は画面に出さない。**
+
+- `ranking_url` が空(既定)なら機能オフ。何も表示せず、ネットワークにも行かない。出力は機能追加前と完全に同じ
+- `scripts/access_ranking.py`(update.yml の「アクセスランキングを取得」ステップ、`generate_site.py` の前)が
+  1回だけGET(タイムアウト10秒)し、`data/access_ranking.json` に保存する。失敗・形式不正・site違い・
+  `generated_at` が14日より古いJSONは保存せず、保存済みのファイルを使う(それも無ければ表示しない)。常に正常終了する
+- `generate_site.py` は保存済みファイルだけを読む。パスを自サイトの実在する商品ページ(`/items/…`)と突き合わせ、
+  無いものは落として順位を詰め直す。0件ならトップの欄・`/ranking/`・フッターのリンク・sitemapの項目を出さない
