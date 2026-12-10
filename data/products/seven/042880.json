@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "042880",
+ "name": "加賀屋監修　白だしの旨味　牛すき重",
+ "category": null,
+ "price_excl_tax": 758,
+ "price_incl_tax": 818.64,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日（火）以降順次発売",
+ "regions": [
+  "新潟県",
+  "北陸"
+ ],
+ "region_text": "新潟県、北陸",
+ "description": "加賀屋監修の白だしで煮た牛肉をメインに、車麩・長葱・白滝・小松菜・人参、様々な具材が楽しめるすき焼き弁当です。",
+ "nutrition": {
+  "kcal": 593.0,
+  "protein_g": 19.5,
+  "fat_g": 15.8,
+  "carbs_g": 94.1,
+  "sugar_g": 92.2,
+  "fiber_g": 1.9,
+  "salt_g": 3.2,
+  "raw": "熱量：593kcal、たんぱく質：19.5g、脂質：15.8g、炭水化物：94.1g（糖質：92.2g、食物繊維：1.9g）、食塩相当量：3.2g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokuriku": {
+   "region_text": "新潟県、北陸",
+   "regions": [
+    "新潟県",
+    "北陸"
+   ],
+   "price_excl_tax": 758,
+   "price_incl_tax": 818.64,
+   "url": "https://www.sej.co.jp/products/a/item/042880/hokuriku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042880/hokuriku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042880/hokuriku/"
+ ],
+ "first_seen_at": "2026-12-11T07:00:39+09:00",
+ "fetched_at": "2026-12-11T07:00:39+09:00",
+ "source_list": "nextweek",
+ "image": null
+}
