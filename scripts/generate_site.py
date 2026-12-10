@@ -970,7 +970,7 @@ placeholder="商品名で検索（例: おむすび、チョコ）"></div>
 <h2>商品名で検索</h2>
 {search_html}
 {SEARCH_JS}
-{render_review_cards("ネタフルの最新レビュー", latest_reviews(None, 6))}
+{ranking_block}{render_review_cards("ネタフルの最新レビュー", latest_reviews(None, 6))}
 <h2>{esc(current_label)} ({len(current_items)}件)</h2>
 <div class="sort-bar">
 <label>並び替え: <select id="sort-select"><option value="date">発売日順</option>
@@ -982,7 +982,7 @@ placeholder="商品名で検索（例: おむすび、チョコ）"></div>
 {render_ad_template()}
 {SORT_JS}
 {next_section}
-{ranking_block}{weeks_link}
+{weeks_link}
 {about_html}"""
     # 検索結果のサイト名。サブドメイン(conbini.netaful.jp)は何も指定しないと親ドメインの
     # 「ネタフル」と表示されるので、トップページに WebSite 構造化データでサイト名を伝える
