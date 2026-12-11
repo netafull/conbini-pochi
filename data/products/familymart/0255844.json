@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "0255844",
+ "name": "ファミマプレミアムチキン（骨付き）",
+ "category": "ホットスナック・惣菜",
+ "price_excl_tax": 352,
+ "price_incl_tax": 380,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "18種類のスパイス＆ハーブを使用し、芳醇な香りと本格ジューシーな食感が特徴のプレミアムチキンです。［数量限定］",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/friedfoods/0255844.html",
+ "first_seen_at": "2026-12-12T07:02:52+09:00",
+ "fetched_at": "2026-12-12T07:02:52+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

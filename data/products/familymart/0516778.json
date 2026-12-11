@@ -1,0 +1,26 @@
+{
+ "chain": "familymart",
+ "product_id": "0516778",
+ "name": "ちらし寿司セット",
+ "category": "お寿司",
+ "price_excl_tax": 417,
+ "price_incl_tax": 450,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "関西",
+  "中国・四国"
+ ],
+ "region_text": "関西、中国・四国",
+ "description": "海老やれんこん、錦糸たまごをのせた彩り豊かなちらし寿司と、太巻、いなり寿司を合わせたお寿司のセットです。※和歌山県の一部、山口県の一部では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sushi/0516778.html",
+ "first_seen_at": "2026-12-12T07:00:58+09:00",
+ "fetched_at": "2026-12-12T07:00:58+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

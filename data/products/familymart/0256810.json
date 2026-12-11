@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "0256810",
+ "name": "直火焼ローストチキンレッグ",
+ "category": "ホットスナック・惣菜",
+ "price_excl_tax": 473,
+ "price_incl_tax": 510,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "甘辛い味付けと直火焼きの香ばしさが特徴のローストチキンレッグ。隠し味にりんご果汁と香味野菜を使用し、さわやかな甘みと旨みを加えました。電子レンジで温めると、さらにおいしくお召し上がりいただけます。※はちみつを使用しているため、1歳未満のお子さまがお召し上がりにならないようご注意ください。［数量限定］",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/friedfoods/0256810.html",
+ "first_seen_at": "2026-12-12T07:02:55+09:00",
+ "fetched_at": "2026-12-12T07:02:55+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

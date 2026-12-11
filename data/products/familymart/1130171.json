@@ -1,0 +1,30 @@
+{
+ "chain": "familymart",
+ "product_id": "1130171",
+ "name": "冷製汁なし担担麺風しらたき",
+ "category": "チルド惣菜",
+ "price_excl_tax": 258,
+ "price_incl_tax": 278,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": null,
+ "description": "ごまの風味が特徴の担担麺風な味わいのしらたきです。小ねぎと甜面醤や醤油などで味付けしたそぼろをトッピングしました。※宮崎県、鹿児島県では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sidedishes/1130171.html",
+ "first_seen_at": "2026-12-12T07:02:16+09:00",
+ "fetched_at": "2026-12-12T07:02:16+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

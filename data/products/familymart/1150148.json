@@ -1,0 +1,27 @@
+{
+ "chain": "familymart",
+ "product_id": "1150148",
+ "name": "直火焼ハンバーグ　濃厚デミグラスソース",
+ "category": "チルド惣菜",
+ "price_excl_tax": 304,
+ "price_incl_tax": 328,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東"
+ ],
+ "region_text": "北海道・東北・関東",
+ "description": "直火焼きならではの香ばしさと、コク深い濃厚なデミグラスソースが特徴のハンバーグです。※静岡県の一部では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sidedishes/1150148.html",
+ "first_seen_at": "2026-12-12T07:02:40+09:00",
+ "fetched_at": "2026-12-12T07:02:40+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "4823117",
+ "name": "じゃがスティックはちみつ南高梅味",
+ "category": "お菓子",
+ "price_excl_tax": 147,
+ "price_incl_tax": 158,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "紀州産南高梅※を使用した、はちみつの甘さをほんのり感じる甘酸っぱい味わいのサクッと軽い食感のじゃがいもスナックです。※梅肉パウダー中の梅肉に紀州産南高梅を90％使用しています。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/snack/4823117.html",
+ "first_seen_at": "2026-12-12T07:03:13+09:00",
+ "fetched_at": "2026-12-12T07:03:13+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

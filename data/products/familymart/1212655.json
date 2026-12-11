@@ -1,0 +1,26 @@
+{
+ "chain": "familymart",
+ "product_id": "1212655",
+ "name": "混ぜて食べる！納豆と雑穀のねばねばサラダ",
+ "category": "サラダ",
+ "price_excl_tax": 323,
+ "price_incl_tax": 348,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "関東",
+  "関西"
+ ],
+ "region_text": "関東・関西",
+ "description": "6種の雑穀と角切り野菜（大根・人参・きゅうり）をベースに、納豆、オクラ、海藻をトッピングしました。だし醤油ジュレを全体に混ぜ合わせることで、ねばねば感とシャキシャキ食感が口いっぱいに広がります。※静岡県の一部では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/salad/1212655.html",
+ "first_seen_at": "2026-12-12T07:02:10+09:00",
+ "fetched_at": "2026-12-12T07:02:10+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

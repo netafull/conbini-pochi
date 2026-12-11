@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "5020270",
+ "name": "トレイルミックスアーモンド×クランベリー×黒大豆",
+ "category": "お菓子",
+ "price_excl_tax": 258,
+ "price_incl_tax": 278,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "アーモンド、クランベリー、黒大豆の3種類の素材をミックスした手軽にたんぱく質が摂取できる商品です。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/snack/5020270.html",
+ "first_seen_at": "2026-12-12T07:03:19+09:00",
+ "fetched_at": "2026-12-12T07:03:19+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

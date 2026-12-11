@@ -1,0 +1,31 @@
+{
+ "chain": "lawson",
+ "product_id": "1535390",
+ "name": "徳島産業　クレームブリュレ",
+ "category": null,
+ "price_excl_tax": null,
+ "price_incl_tax": 238,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026.12.15",
+ "regions": null,
+ "region_text": null,
+ "description": "とろけるカスタードプリンに、カラメルクラッシュをかけて食べるデザート。",
+ "nutrition": {
+  "kcal": 152.0,
+  "protein_g": 4.3,
+  "fat_g": 5.2,
+  "carbs_g": 22.6,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 0.13,
+  "raw": "\r\n\t\t<div class=\"table ac_box\">\r\n\t\t\t<h3>栄養成分<span>【1包装当たり】</span></h3>\r\n\t\t\t<div id=\"nutritionFacts_table_in\" class=\"ac_wrap\"><div class=\"ac_in\">\r\n\t\t\t\t<ul class=\"tbody\">\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>熱量</dt>\r\n\t\t\t\t\t\t<dd>152kcal</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>たんぱく質</dt>\r\n\t\t\t\t\t\t<dd>4.3g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>脂質</dt>\r\n\t\t\t\t\t\t<dd>5.2g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>炭水化物</dt>\r\n\t\t\t\t\t\t<dd>22.6g</dd>\r\n\t\t\t\t\t</dl>\r\n\t\t\t\t\t<ul>\r\n\t\t\t\t\t</ul>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>食塩相当量</dt>\r\n\t\t\t\t\t\t<dd>0.13g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t</ul>\r\n\t\t\t"
+ },
+ "allergens": [],
+ "spec": "規格（内容量）: 110g+2g(カラメルクラッシュ)",
+ "variants": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1535390_1996.html",
+ "first_seen_at": "2026-12-12T07:05:11+09:00",
+ "fetched_at": "2026-12-12T07:05:11+09:00",
+ "source_list": "/recommend/new/list/1535377_5162.html",
+ "image": null
+}

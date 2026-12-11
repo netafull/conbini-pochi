@@ -1,0 +1,31 @@
+{
+ "chain": "lawson",
+ "product_id": "1535383",
+ "name": "神田まつや監修　海老かき揚げそば",
+ "category": null,
+ "price_excl_tax": null,
+ "price_incl_tax": 697,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026.12.15",
+ "regions": null,
+ "region_text": null,
+ "description": "老舗「神田まつや」監修。醤油が効いたつゆとぷりっと海老かき揚げが溶け合うそば。",
+ "nutrition": {
+  "kcal": 544.0,
+  "protein_g": 27.6,
+  "fat_g": 21.6,
+  "carbs_g": 63.2,
+  "sugar_g": 56.2,
+  "fiber_g": 7.0,
+  "salt_g": 7.32,
+  "raw": "\r\n\t\t<div class=\"table ac_box\">\r\n\t\t\t<h3>栄養成分<span>【1包装当たり】</span></h3>\r\n\t\t\t<div id=\"nutritionFacts_table_in\" class=\"ac_wrap\"><div class=\"ac_in\">\r\n\t\t\t\t<ul class=\"tbody\">\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>熱量</dt>\r\n\t\t\t\t\t\t<dd>544kcal</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>たんぱく質</dt>\r\n\t\t\t\t\t\t<dd>27.6g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>脂質</dt>\r\n\t\t\t\t\t\t<dd>21.6g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>炭水化物</dt>\r\n\t\t\t\t\t\t<dd>63.2g</dd>\r\n\t\t\t\t\t</dl>\r\n\t\t\t\t\t<ul>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>糖質</dt>\r\n\t\t\t\t\t\t<dd>56.2g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>食物繊維</dt>\r\n\t\t\t\t\t\t<dd>7.0g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t</ul>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>食塩相当量</dt>\r\n\t\t\t\t\t\t<dd>7.32g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t</ul>\r\n\t\t\t"
+ },
+ "allergens": [],
+ "spec": "規格（内容量）: 1食",
+ "variants": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1535383_1996.html",
+ "first_seen_at": "2026-12-12T07:04:43+09:00",
+ "fetched_at": "2026-12-12T07:04:43+09:00",
+ "source_list": "/recommend/new/list/1535377_5162.html",
+ "image": null
+}

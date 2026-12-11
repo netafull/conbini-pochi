@@ -1,0 +1,32 @@
+{
+ "chain": "familymart",
+ "product_id": "0736015",
+ "name": "タンドリー風チキンとチーズの焼きカレードリア",
+ "category": "お弁当",
+ "price_excl_tax": 554,
+ "price_incl_tax": 598,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": null,
+ "description": "まろやかな甘みと牛の旨みを感じるコク深い味わいのカレーとタンドリー風チキンやチーズソースなどをイエローライスにトッピングして香ばしく焼いたドリアです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0736015.html",
+ "first_seen_at": "2026-12-12T07:00:48+09:00",
+ "fetched_at": "2026-12-12T07:00:48+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

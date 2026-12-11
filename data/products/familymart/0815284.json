@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "0815284",
+ "name": "富山名物　もつ煮込み風うどん",
+ "category": "そば・うどん・中華めん",
+ "price_excl_tax": 599,
+ "price_incl_tax": 646,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "北陸"
+ ],
+ "region_text": "北陸",
+ "description": "合わせ味噌のコクとだしの旨みがきいたつゆに、もっちりとした食感の麺、もつを合わせたもつ煮込み風うどんです。もつの旨みがつゆに溶け込み、旨みの強い味わいです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/noodle/0815284.html",
+ "first_seen_at": "2026-12-12T07:01:43+09:00",
+ "fetched_at": "2026-12-12T07:01:43+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

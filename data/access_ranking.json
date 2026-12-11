@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "conbini",
-  "generated_at": "2026-12-11T07:01:17+09:00",
+  "generated_at": "2026-12-12T07:05:29+09:00",
   "period": {
-    "start": "2026-12-04",
-    "end": "2026-12-10"
+    "start": "2026-12-05",
+    "end": "2026-12-11"
   },
   "items": [
     {
@@ -13,19 +13,19 @@
     },
     {
       "rank": 2,
-      "path": "/items/seven-042179.html"
+      "path": "/items/familymart-0812429.html"
     },
     {
       "rank": 3,
-      "path": "/items/dailyyamazaki-130585.html"
+      "path": "/items/seven-041541.html"
     },
     {
       "rank": 4,
-      "path": "/items/seven-042198.html"
+      "path": "/items/familymart-0826495.html"
     },
     {
       "rank": 5,
-      "path": "/items/familymart-0812429.html"
+      "path": "/items/familymart-0920186.html"
     },
     {
       "rank": 6,
@@ -33,35 +33,35 @@
     },
     {
       "rank": 7,
-      "path": "/items/seven-041541.html"
+      "path": "/items/seven-042179.html"
     },
     {
       "rank": 8,
-      "path": "/items/dailyyamazaki-137313.html"
+      "path": "/items/seven-042198.html"
     },
     {
       "rank": 9,
-      "path": "/items/familymart-0826495.html"
+      "path": "/items/lawson-1535219.html"
     },
     {
       "rank": 10,
-      "path": "/items/familymart-0920186.html"
+      "path": "/items/dailyyamazaki-137313.html"
     },
     {
       "rank": 11,
-      "path": "/items/seven-106098.html"
+      "path": "/items/familymart-1163032.html"
     },
     {
       "rank": 12,
-      "path": "/items/dailyyamazaki-137945.html"
-    },
-    {
-      "rank": 13,
       "path": "/items/familymart-0920148.html"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "path": "/items/familymart-1510539.html"
+    },
+    {
+      "rank": 14,
+      "path": "/items/familymart-1952803.html"
     },
     {
       "rank": 15,
@@ -69,23 +69,23 @@
     },
     {
       "rank": 16,
-      "path": "/items/lawson-1535219.html"
+      "path": "/items/seven-106098.html"
     },
     {
       "rank": 17,
-      "path": "/items/familymart-0842716.html"
+      "path": "/items/dailyyamazaki-138024.html"
     },
     {
       "rank": 18,
-      "path": "/items/familymart-1163018.html"
+      "path": "/items/seven-043279.html"
     },
     {
       "rank": 19,
-      "path": "/items/familymart-1952803.html"
+      "path": "/items/seven-045095.html"
     },
     {
       "rank": 20,
-      "path": "/items/seven-045095.html"
+      "path": "/items/seven-045102.html"
     }
   ]
 }

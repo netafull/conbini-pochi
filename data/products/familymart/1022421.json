@@ -1,0 +1,31 @@
+{
+ "chain": "familymart",
+ "product_id": "1022421",
+ "name": "ぽかぽか生姜スープ",
+ "category": "スープ・グラタン・お好み焼き",
+ "price_excl_tax": 348,
+ "price_incl_tax": 375,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": null,
+ "description": "しょうがの風味をきかせたスープです。和風だしをベースに鶏や野菜の旨みをきかせた味わいで、具材にはそぼろ、野菜、もち麦などを使用しています。※宮崎県、鹿児島県では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/deli/1022421.html",
+ "first_seen_at": "2026-12-12T07:02:48+09:00",
+ "fetched_at": "2026-12-12T07:02:48+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

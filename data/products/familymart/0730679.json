@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "0730679",
+ "name": "コク旨しょうゆたれの豚バラ丼（麦入りごはん）",
+ "category": "お弁当",
+ "price_excl_tax": 554,
+ "price_incl_tax": 598,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "関東"
+ ],
+ "region_text": "関東の一部",
+ "description": "豚バラ肉を甘さのあるタレで絡めて食べるお弁当です。※神奈川県の一部、長野県、山梨県の一部、静岡県（東部）では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0730679.html",
+ "first_seen_at": "2026-12-12T07:00:45+09:00",
+ "fetched_at": "2026-12-12T07:00:45+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}
