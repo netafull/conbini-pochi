@@ -174,6 +174,14 @@ def esc(s) -> str:
     return html.escape(s or "", quote=True)
 
 
+def safe_http_url(url) -> str:
+    """外部URLを href に入れてよいか検証する。http(s):// で始まる文字列だけ返し、それ以外（javascript: / data: / 相対 / 空）は空文字。"""
+    if not isinstance(url, str):
+        return ""
+    u = url.strip()
+    return u if re.match(r"https?://", u, re.I) and not re.search(r"[\x00-\x20]", u) else ""
+
+
 def has_asset(name: str) -> bool:
     return (DOCS / "assets" / name).is_file()
 
@@ -1434,7 +1442,7 @@ def render_item_page(item: dict, ctx: dict | None = None) -> str:
             rows.append(f"<tr><th>{esc(SEVEN_AREA_NAMES.get(key, key))}</th><td>{price}</td></tr>")
         variants_html = f"<h2>地域別の価格</h2><table>{''.join(rows)}</table>"
 
-    official_url = item.get("official_url") or (item.get("official_urls") or [None])[0]
+    official_url = safe_http_url(item.get("official_url") or (item.get("official_urls") or [None])[0])
     # 商品説明(あれば)→出典の行。説明が無い商品にも、公式URLがあれば出典の行を出す
     quote_html = ""
     if item.get("description"):
