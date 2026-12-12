@@ -725,6 +725,18 @@ class TestSearchJsEscapes(unittest.TestCase):
             self.assertNotRegex(stripped, re.escape(field) + r"\b")
 
 
+class TestSafeHttpUrl(unittest.TestCase):
+    """外部URLは http(s):// のときだけリンクにする（javascript: などは出さない）。"""
+
+    def test_unsafe_scheme_rejected(self):
+        for bad in ("javascript:alert(1)", "JavaScript:alert(1)", " javascript:alert(1)", "data:text/html,x", "/relative", "//evil.example/x", "", None):
+            self.assertEqual(gs.safe_http_url(bad), "", bad)
+
+    def test_https_accepted(self):
+        self.assertEqual(gs.safe_http_url("https://example.com/a"), "https://example.com/a")
+        self.assertEqual(gs.safe_http_url("http://example.com/a"), "http://example.com/a")
+
+
 if __name__ == "__main__":
     unittest.main()
 
