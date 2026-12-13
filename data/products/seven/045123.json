@@ -39,14 +39,25 @@
    "price_excl_tax": 798,
    "price_incl_tax": 861.84,
    "url": "https://www.sej.co.jp/products/a/item/045123/shikoku/"
+  },
+  "chugoku": {
+   "region_text": "岡山県、四国",
+   "regions": [
+    "岡山県",
+    "四国"
+   ],
+   "price_excl_tax": 798,
+   "price_incl_tax": 861.84,
+   "url": "https://www.sej.co.jp/products/a/item/045123/chugoku/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/045123/shikoku/",
  "official_urls": [
+  "https://www.sej.co.jp/products/a/item/045123/chugoku/",
   "https://www.sej.co.jp/products/a/item/045123/shikoku/"
  ],
  "first_seen_at": "2026-12-01T07:06:14+09:00",
- "fetched_at": "2026-12-01T07:06:14+09:00",
+ "fetched_at": "2026-12-14T07:01:14+09:00",
  "source_list": "nextweek",
  "image": null
 }

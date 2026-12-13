@@ -1,0 +1,49 @@
+{
+ "chain": "seven",
+ "product_id": "044049",
+ "name": "温玉とりそぼろ丼（もち麦ごはん）",
+ "category": null,
+ "price_excl_tax": 480,
+ "price_incl_tax": 518.4,
+ "launch_date": "2026-12-08",
+ "launch_text": "2026年12月08日（火）以降順次発売",
+ "regions": [
+  "近畿"
+ ],
+ "region_text": "近畿",
+ "description": "もち麦ごはんに鶏そぼろと温玉をのせた丼です。温玉のまろやかさとそぼろの旨みで、食べやすく仕上げました。",
+ "nutrition": {
+  "kcal": 450.0,
+  "protein_g": 23.1,
+  "fat_g": 11.9,
+  "carbs_g": 65.7,
+  "sugar_g": 59.6,
+  "fiber_g": 6.1,
+  "salt_g": 2.3,
+  "raw": "熱量：450kcal、たんぱく質：23.1g、脂質：11.9g、炭水化物：65.7g（糖質：59.6g、食物繊維：6.1g）、食塩相当量：2.3g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "近畿",
+   "regions": [
+    "近畿"
+   ],
+   "price_excl_tax": 480,
+   "price_incl_tax": 518.4,
+   "url": "https://www.sej.co.jp/products/a/item/044049/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/044049/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/044049/kinki/"
+ ],
+ "first_seen_at": "2026-12-14T07:01:08+09:00",
+ "fetched_at": "2026-12-14T07:01:08+09:00",
+ "source_list": "thisweek",
+ "image": null
+}

@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "conbini",
-  "generated_at": "2026-12-13T07:00:53+09:00",
+  "generated_at": "2026-12-14T07:02:19+09:00",
   "period": {
-    "start": "2026-12-06",
-    "end": "2026-12-12"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "items": [
     {
@@ -17,35 +17,35 @@
     },
     {
       "rank": 3,
-      "path": "/items/familymart-0812429.html"
-    },
-    {
-      "rank": 4,
       "path": "/items/familymart-0920186.html"
     },
     {
+      "rank": 4,
+      "path": "/items/familymart-0812429.html"
+    },
+    {
       "rank": 5,
-      "path": "/items/seven-041541.html"
-    },
-    {
-      "rank": 6,
-      "path": "/items/seven-042179.html"
-    },
-    {
-      "rank": 7,
       "path": "/items/familymart-0826495.html"
     },
     {
+      "rank": 6,
+      "path": "/items/seven-041541.html"
+    },
+    {
+      "rank": 7,
+      "path": "/items/lawson-1535219.html"
+    },
+    {
       "rank": 8,
-      "path": "/items/dailyyamazaki-137313.html"
+      "path": "/items/seven-042179.html"
     },
     {
       "rank": 9,
-      "path": "/items/lawson-1534082.html"
+      "path": "/items/familymart-1510539.html"
     },
     {
       "rank": 10,
-      "path": "/items/lawson-1535219.html"
+      "path": "/items/seven-043279.html"
     },
     {
       "rank": 11,
@@ -53,27 +53,27 @@
     },
     {
       "rank": 12,
-      "path": "/items/familymart-1510539.html"
-    },
-    {
-      "rank": 13,
-      "path": "/items/seven-043279.html"
-    },
-    {
-      "rank": 14,
       "path": "/items/dailyyamazaki-138024.html"
     },
     {
-      "rank": 15,
+      "rank": 13,
       "path": "/items/familymart-0920148.html"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "path": "/items/familymart-1163032.html"
     },
     {
+      "rank": 15,
+      "path": "/items/seven-106098.html"
+    },
+    {
+      "rank": 16,
+      "path": "/items/dailyyamazaki-137313.html"
+    },
+    {
       "rank": 17,
-      "path": "/items/familymart-1952803.html"
+      "path": "/items/lawson-1534082.html"
     },
     {
       "rank": 18,
@@ -85,7 +85,7 @@
     },
     {
       "rank": 20,
-      "path": "/items/seven-106098.html"
+      "path": "/items/seven-042388.html"
     }
   ]
 }

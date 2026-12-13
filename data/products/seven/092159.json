@@ -1,0 +1,52 @@
+{
+ "chain": "seven",
+ "product_id": "092159",
+ "name": "名島亭監修　豚骨ラーメン",
+ "category": null,
+ "price_excl_tax": 580,
+ "price_incl_tax": 626.4,
+ "launch_date": "2026-12-16",
+ "launch_text": "2026年12月16日（水）以降順次発売",
+ "regions": [
+  "山口県",
+  "九州"
+ ],
+ "region_text": "山口県、九州",
+ "description": "福岡で愛される老舗「名島亭」監修の豚骨ラーメンです。",
+ "nutrition": {
+  "kcal": 469.0,
+  "protein_g": 25.5,
+  "fat_g": 14.5,
+  "carbs_g": 62.0,
+  "sugar_g": 56.0,
+  "fiber_g": 6.0,
+  "salt_g": 5.6,
+  "raw": "熱量：469kcal、たんぱく質：25.5g、脂質：14.5g、炭水化物：62.0g（糖質：56.0g、食物繊維：6.0g）、食塩相当量：5.6g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kyushu": {
+   "region_text": "山口県、九州",
+   "regions": [
+    "山口県",
+    "九州"
+   ],
+   "price_excl_tax": 580,
+   "price_incl_tax": 626.4,
+   "url": "https://www.sej.co.jp/products/a/item/092159/kyushu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/092159/kyushu/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/092159/kyushu/"
+ ],
+ "first_seen_at": "2026-12-14T07:01:43+09:00",
+ "fetched_at": "2026-12-14T07:01:43+09:00",
+ "source_list": "nextweek",
+ "image": null
+}
