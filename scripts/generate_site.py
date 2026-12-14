@@ -923,14 +923,14 @@ def render_ranking_page() -> str:
                        header_ad=True)
 
 
-def render_top(items: list[dict]) -> str:
+def render_top(items: list[dict], today: datetime.date | None = None) -> str:
     weeks = sorted({w for it in items if (w := week_start(effective_date(it)))}, reverse=True)
     weeks_set = set(weeks)
 
     # トップは「今日(Asia/Tokyo)を含む週」を主に表示する。来週発売分だけの
     # 週が最大の週になっていても、それをトップに出さない(未来週バグ対策)。
     # 今週が0件なら直近の過去週を出す。
-    today_week = week_start(datetime.datetime.now(JST).date().isoformat())
+    today_week = week_start((today or datetime.datetime.now(JST).date()).isoformat())
     if today_week in weeks_set:
         current_week = today_week
     else:
@@ -974,7 +974,9 @@ placeholder="商品名で検索（例: おむすび、チョコ）"></div>
     ranking_html = render_ranking_top()
     ranking_block = (ranking_html + "\n") if ranking_html else ""   # 無いときは出力を従来と完全に一致させる
 
-    body = f"""<div class="chainlist">
+    summary_html = top_summary(items, current_week, "今週" if current_week == today_week else "直近の週")
+
+    body = f"""{summary_html}<div class="chainlist">
 {chain_links}
 </div>
 <h2>商品名で検索</h2>
@@ -1319,6 +1321,101 @@ def chain_page_lead(items: list[dict], today: datetime.date | None = None) -> st
     return f'<p class="lead" style="font-size:14px;color:var(--muted);margin:8px 0 12px">{text}</p>'
 
 
+SUMMARY_STYLE = "font-size:14px;color:var(--muted);margin:8px 0 12px"
+SUMMARY_CATEGORY_LIMIT = 6
+SUMMARY_RANKING_LIMIT = 3
+
+
+def _week_items(items: list[dict], wk: str) -> list[dict]:
+    return [it for it in items if week_start(effective_date(it)) == wk]
+
+
+def _range_text(lo, hi, fmt) -> str:
+    return fmt(lo) if lo == hi else f"{fmt(lo)}〜{fmt(hi)}"
+
+
+def chain_page_summary(chain_slug: str, items: list[dict], today: datetime.date | None = None,
+                       weeks: set[str] | None = None,
+                       ranking: list[tuple[int, dict]] | None = None) -> str:
+    """チェーン別ページの要約ブロック(導入文の直下)。data/products と保存済みランキングだけから、
+    生成時に計算する。事実のみ。公式カテゴリ・カロリーは、今週分の半分以上に値があるときだけ出す
+    (商品名からの推定は件数に使わない)。weeks: サイト全体で商品がある週の集合(前週ページの有無の判定用)。"""
+    today = today or datetime.datetime.now(JST).date()
+    wk = week_start(today.isoformat())
+    prev = (datetime.date.fromisoformat(wk) - datetime.timedelta(days=7)).isoformat()
+    weeks = weeks if weeks is not None else {w for it in items if (w := week_start(effective_date(it)))}
+    cur = _week_items(items, wk)
+    n_prev = len(_week_items(items, prev))
+    rows: list[str] = []
+
+    if cur:
+        row = f"今週の新商品 {len(cur)}件"
+        if n_prev and prev in weeks:
+            row += f'（<a href="/weeks/{prev}/">前週</a> {n_prev}件）'
+        else:
+            row += f"（前週 {n_prev}件）"
+        rows.append(row)
+
+        incl = [float(it["price_incl_tax"]) for it in cur if it.get("price_incl_tax") is not None]
+        excl = [float(it["price_excl_tax"]) for it in cur if it.get("price_excl_tax") is not None]
+        if incl:
+            rows.append("今週分の価格帯 " + _range_text(min(incl), max(incl), lambda v: f"¥{yen(v)}"))
+        elif excl:
+            rows.append("今週分の価格帯 " + _range_text(min(excl), max(excl), lambda v: f"¥{yen(v)}") + "（税抜）")
+
+        cats: dict[str, int] = {}
+        for it in cur:
+            if it.get("category"):
+                cats[it["category"]] = cats.get(it["category"], 0) + 1
+        n_cat = sum(cats.values())
+        if n_cat and n_cat * 2 >= len(cur):
+            ordered = sorted(cats.items(), key=lambda kv: (-kv[1], kv[0]))
+            parts = [f"{esc(c)} {n}件" for c, n in ordered[:SUMMARY_CATEGORY_LIMIT]]
+            rest = sum(n for _, n in ordered[SUMMARY_CATEGORY_LIMIT:])
+            if rest:
+                parts.append(f"ほか {rest}件")
+            rows.append("カテゴリ内訳（公式カテゴリ）: " + "・".join(parts))
+
+        kcals = [float((it.get("nutrition") or {})["kcal"]) for it in cur
+                 if (it.get("nutrition") or {}).get("kcal") is not None]
+        if kcals and len(kcals) * 2 >= len(cur):
+            rows.append("今週分のカロリー帯 " + _range_text(min(kcals), max(kcals), lambda v: f"{int(v)}") + "kcal")
+    else:
+        past = sorted((w for w in {week_start(effective_date(it)) for it in items} if w and w < wk), reverse=True)
+        if past:
+            rows.append(f"今週（{esc(_md(wk))}〜）の新商品はまだありません。"
+                        f'直近は<a href="/weeks/{past[0]}/">{esc(_md(past[0]))}の週</a>の'
+                        f"{len(_week_items(items, past[0]))}件です。")
+
+    ranked = [it for _, it in (RANKING if ranking is None else ranking) if it.get("chain") == chain_slug]
+    if ranked:
+        links = "・".join(f'<a href="/{item_url(it)}">{esc(it["name"])}</a>'
+                          for it in ranked[:SUMMARY_RANKING_LIMIT])
+        rows.append(f"よく見られている商品（直近7日）: {links}")
+
+    others = "・".join(f'<a href="/chains/{c["slug"]}/">{esc(c["name"])}</a>' for c in CHAINS
+                      if c["slug"] != chain_slug)
+    if others:
+        rows.append(f"ほかのコンビニ: {others}")
+
+    lis = "\n".join(f"<li>{r}</li>" for r in rows)
+    return (f'<div class="summary" style="{SUMMARY_STYLE}">\n'
+            f'<ul style="margin:0;padding-left:1.2em;list-style:disc">\n{lis}\n</ul>\n</div>')
+
+
+def top_summary(items: list[dict], wk: str | None, label: str) -> str:
+    """トップの冒頭1文。指定週のチェーン別件数を、多い順(同数はCHAINSの並び)に並べる。0件のチェーンは省く。"""
+    if not wk:
+        return ""
+    counts = {c["slug"]: len(_week_items([it for it in items if it["chain"] == c["slug"]], wk)) for c in CHAINS}
+    order = sorted((c for c in CHAINS if counts[c["slug"]]), key=lambda c: -counts[c["slug"]])
+    if not order:
+        return ""
+    total = sum(counts.values())
+    parts = "・".join(f'<a href="/chains/{c["slug"]}/">{esc(c["name"])}</a> {counts[c["slug"]]}件' for c in order)
+    return (f'<p class="summary" style="{SUMMARY_STYLE}">{esc(label)}（{esc(_md(wk))}〜）の新商品は全{total}件。{parts}。</p>\n')
+
+
 def chain_page_description(chain_name: str, items: list[dict]) -> str:
     """チェーン別ページの説明文。件数と、いちばん新しい商品名(最大3件)の事実の組み立てだけ。
     載せていない項目(ミニストップのカロリー等)は名乗らない。長くなるときは商品名を減らす。"""
@@ -1645,6 +1742,7 @@ def main() -> int:
 
     (DOCS / "chains").mkdir(parents=True, exist_ok=True)
     (DOCS / "chains" / "index.html").write_text(render_chains_top(), encoding="utf-8")
+    all_weeks = set(weeks)
     for c in CHAINS:
         cdir = DOCS / "chains" / c["slug"]
         cdir.mkdir(parents=True, exist_ok=True)
@@ -1656,7 +1754,8 @@ def main() -> int:
         page = render_grid_page(
             chain_page_title(c["name"]), chain_page_description(c["name"], chain_items), chain_items,
             canonical, review_chain=c["slug"], heading=chain_page_heading(c["name"]),
-            lead_html=chain_page_lead(chain_items),
+            lead_html="\n".join(h for h in (chain_page_lead(chain_items),
+                                            chain_page_summary(c["slug"], chain_items, weeks=all_weeks)) if h),
             crumbs=[("トップ", CONFIG.get("site_url", "")), (c["name"], canonical)],
         )
         (cdir / "index.html").write_text(page, encoding="utf-8")
