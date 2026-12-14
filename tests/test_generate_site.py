@@ -855,3 +855,116 @@ class JsonLdEscapeTest(unittest.TestCase):
         for b in blocks:
             self.assertNotIn("<", b)
         self.assertEqual(json.loads(blocks[0])["name"], self.EVIL)
+
+
+class TestChainSummary(unittest.TestCase):
+    TODAY = __import__("datetime").date(2026, 12, 3)  # 週の開始は 2026-11-30(月)、前週は 2026-11-23
+
+    @staticmethod
+    def _it(pid, date, chain="familymart", **kw):
+        it = {"chain": chain, "product_id": str(pid), "name": f"商品{pid}", "launch_date": date,
+              "price_incl_tax": 200}
+        it.update(kw)
+        return it
+
+    def _summary(self, items, ranking=(), weeks=None, chain="familymart"):
+        return gs.chain_page_summary(chain, items, today=self.TODAY, weeks=weeks, ranking=list(ranking))
+
+    def test_week_counts_with_prev_link(self):
+        items = [self._it(1, "2026-12-01"), self._it(2, "2026-12-02"), self._it(3, "2026-11-25")]
+        h = self._summary(items, weeks={"2026-11-23", "2026-11-30"})
+        self.assertIn("今週の新商品 2件", h)
+        self.assertIn('<a href="/weeks/2026-11-23/">前週</a> 1件', h)
+        self.assertNotIn('href="/weeks/2026-11-30/"', h)  # 今週リンクは導入文にあるので重ねない
+
+    def test_prev_week_without_link_when_zero(self):
+        h = self._summary([self._it(1, "2026-12-01")], weeks={"2026-11-30"})
+        self.assertIn("（前週 0件）", h)
+        self.assertNotIn("/weeks/2026-11-23/", h)
+
+    def test_price_range_incl_and_single(self):
+        h = self._summary([self._it(1, "2026-12-01", price_incl_tax=198), self._it(2, "2026-12-01", price_incl_tax=498.5)])
+        self.assertIn("価格帯 ¥198〜¥498", h)
+        h = self._summary([self._it(1, "2026-12-01", price_incl_tax=198)])
+        self.assertIn("価格帯 ¥198<", h)
+
+    def test_price_falls_back_to_excl(self):
+        h = self._summary([self._it(1, "2026-12-01", price_incl_tax=None, price_excl_tax=100)])
+        self.assertIn("価格帯 ¥100（税抜）", h)
+
+    def test_price_row_absent_without_price(self):
+        h = self._summary([self._it(1, "2026-12-01", price_incl_tax=None)])
+        self.assertNotIn("価格帯", h)
+
+    def test_category_counts_sorted_and_limited(self):
+        items = [self._it(i, "2026-12-01", category=f"C{i}") for i in range(8)]
+        items += [self._it(20 + i, "2026-12-01", category="おにぎり") for i in range(3)]
+        h = self._summary(items)
+        self.assertIn("カテゴリ内訳（公式カテゴリ）: おにぎり 3件・C0 1件", h)
+        self.assertIn("ほか 3件", h)  # 8種+おにぎり=9種のうち上位6を出し、残り3種(各1件)=3件
+
+    def test_category_hidden_when_under_half(self):
+        items = [self._it(1, "2026-12-01", category="パン")] + [self._it(i, "2026-12-01") for i in range(2, 5)]
+        self.assertNotIn("カテゴリ内訳", self._summary(items))
+        items = [self._it(1, "2026-12-01", category="パン"), self._it(2, "2026-12-01")]  # ちょうど半分は出す
+        self.assertIn("カテゴリ内訳", self._summary(items))
+
+    def test_category_not_guessed_from_name(self):
+        items = [self._it(1, "2026-12-01", chain="seven", name="ツナマヨおにぎり")]
+        self.assertNotIn("カテゴリ内訳", self._summary(items, chain="seven"))
+
+    def test_kcal_range_and_half_rule(self):
+        items = [self._it(1, "2026-12-01", nutrition={"kcal": 120.0}), self._it(2, "2026-12-01", nutrition={"kcal": 560})]
+        self.assertIn("カロリー帯 120〜560kcal", self._summary(items))
+        items += [self._it(3, "2026-12-01"), self._it(4, "2026-12-01"), self._it(5, "2026-12-01", nutrition=None)]
+        self.assertNotIn("カロリー帯", self._summary(items))
+
+    def test_ranking_only_this_chain_max_three(self):
+        mine = [self._it(i, "2026-11-01") for i in range(5)]
+        other = self._it(99, "2026-11-01", chain="seven")
+        ranking = [(1, other)] + [(i + 2, m) for i, m in enumerate(mine)]
+        h = self._summary(mine, ranking=ranking)
+        self.assertIn("よく見られている商品（直近7日）", h)
+        self.assertIn("items/familymart-0.html", h)
+        self.assertIn("items/familymart-2.html", h)
+        self.assertNotIn("items/familymart-3.html", h)
+        self.assertNotIn("seven-99", h)
+
+    def test_ranking_row_absent_when_none_for_chain(self):
+        h = self._summary([self._it(1, "2026-12-01")], ranking=[(1, self._it(99, "2026-11-01", chain="seven"))])
+        self.assertNotIn("よく見られている", h)
+        self.assertNotIn("よく見られている", self._summary([self._it(1, "2026-12-01")], ranking=[]))
+
+    def test_other_chains_exclude_self(self):
+        h = self._summary([self._it(1, "2026-12-01")])
+        self.assertNotIn('href="/chains/familymart/"', h)
+        self.assertIn('href="/chains/seven/"', h)
+
+    def test_zero_this_week_shows_latest_past_week(self):
+        items = [self._it(1, "2026-11-20"), self._it(2, "2026-11-19"), self._it(3, "2026-11-10")]
+        h = self._summary(items, weeks={"2026-11-16"})
+        self.assertIn("今週（11月30日〜）の新商品はまだありません", h)
+        self.assertIn('<a href="/weeks/2026-11-16/">11月16日の週</a>の2件', h)
+        self.assertNotIn("価格帯", h)
+        self.assertNotIn("今週の新商品 ", h)
+
+    def test_zero_this_week_and_no_past(self):
+        h = self._summary([self._it(1, "2026-12-20")])
+        self.assertNotIn("まだありません", h)
+
+    def test_top_summary_sorted_and_zero_omitted(self):
+        items = [self._it(1, "2026-12-01", chain="seven"),
+                 self._it(2, "2026-12-01", chain="familymart"), self._it(3, "2026-12-02", chain="familymart"),
+                 self._it(4, "2026-11-20", chain="lawson")]
+        h = gs.render_top(items, today=self.TODAY)
+        m = re.search(r'<p class="summary"[^>]*>(.*?)</p>', h)
+        self.assertIsNotNone(m)
+        t = m.group(1)
+        self.assertIn("今週（11月30日〜）の新商品は全3件。", t)
+        self.assertLess(t.index("/chains/familymart/"), t.index("/chains/seven/"))
+        self.assertIn(">ファミリーマート</a> 2件", t)
+        self.assertNotIn("/chains/lawson/", t)
+        self.assertLess(h.index('class="summary"'), h.index('class="chainlist"'))
+
+    def test_top_summary_absent_when_no_items(self):
+        self.assertNotIn('class="summary"', gs.render_top([], today=self.TODAY))
