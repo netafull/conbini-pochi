@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "045022",
+ "name": "甘辛チキン御飯（もち麦）",
+ "category": null,
+ "price_excl_tax": 398,
+ "price_incl_tax": 429.84,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "沖縄"
+ ],
+ "region_text": "沖縄",
+ "description": "甘辛醤油ダレを絡めた唐揚げをスライスし、さらに甘辛だれをかけてもち麦入りご飯に盛り付けました。ご飯が進む味付けのミニ弁当です。",
+ "nutrition": {
+  "kcal": 415.0,
+  "protein_g": 15.5,
+  "fat_g": 11.3,
+  "carbs_g": 64.4,
+  "sugar_g": 61.1,
+  "fiber_g": 3.3,
+  "salt_g": 1.9,
+  "raw": "熱量：415kcal、たんぱく質：15.5g、脂質：11.3g、炭水化物：64.4g（糖質：61.1g、食物繊維：3.3g）、食塩相当量：1.9g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "okinawa": {
+   "region_text": "沖縄",
+   "regions": [
+    "沖縄"
+   ],
+   "price_excl_tax": 398,
+   "price_incl_tax": 429.84,
+   "url": "https://www.sej.co.jp/products/a/item/045022/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/045022/okinawa/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/045022/okinawa/"
+ ],
+ "first_seen_at": "2026-12-15T07:06:39+09:00",
+ "fetched_at": "2026-12-15T07:06:39+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

@@ -1,0 +1,51 @@
+{
+ "chain": "seven",
+ "product_id": "042979",
+ "name": "ごはん大盛　洋食ミックス弁当（ピラフ）",
+ "category": null,
+ "price_excl_tax": 798,
+ "price_incl_tax": 861.84,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "近畿"
+ ],
+ "region_text": "近畿",
+ "description": "ハンバーグ，チキンカツ，エビフライ，コロッケと洋食の定番おかずを盛り合わせた食べ応えのあるお弁当です。",
+ "nutrition": {
+  "kcal": 945.0,
+  "protein_g": 28.5,
+  "fat_g": 30.6,
+  "carbs_g": 141.2,
+  "sugar_g": 136.5,
+  "fiber_g": 4.7,
+  "salt_g": 6.8,
+  "raw": "熱量：945kcal、たんぱく質：28.5g、脂質：30.6g、炭水化物：141.2g（糖質：136.5g、食物繊維：4.7g）、食塩相当量：6.8g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦",
+  "えび"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "近畿",
+   "regions": [
+    "近畿"
+   ],
+   "price_excl_tax": 798,
+   "price_incl_tax": 861.84,
+   "url": "https://www.sej.co.jp/products/a/item/042979/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042979/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042979/kinki/"
+ ],
+ "first_seen_at": "2026-12-15T07:05:26+09:00",
+ "fetched_at": "2026-12-15T07:05:26+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

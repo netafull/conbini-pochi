@@ -1,0 +1,60 @@
+{
+ "chain": "seven",
+ "product_id": "041000",
+ "name": "豚ロース生姜焼きミニ弁当",
+ "category": null,
+ "price_excl_tax": 430,
+ "price_incl_tax": 464.4,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "青森県",
+  "岩手県",
+  "宮城県",
+  "秋田県",
+  "山形県",
+  "四国"
+ ],
+ "region_text": "青森県、岩手県、宮城県、秋田県、山形県、四国",
+ "description": "定番のおかずである豚ロース肉を使用した生姜焼きを上具に乗せたミニタイプの弁当です。",
+ "nutrition": {
+  "kcal": 397.0,
+  "protein_g": 16.0,
+  "fat_g": 6.3,
+  "carbs_g": 69.8,
+  "sugar_g": 68.5,
+  "fiber_g": 1.3,
+  "salt_g": 1.5,
+  "raw": "熱量：397kcal、たんぱく質：16.0g、脂質：6.3g、炭水化物：69.8g（糖質：68.5g、食物繊維：1.3g）、食塩相当量：1.5g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "shikoku": {
+   "region_text": "青森県、岩手県、宮城県、秋田県、山形県、四国",
+   "regions": [
+    "青森県",
+    "岩手県",
+    "宮城県",
+    "秋田県",
+    "山形県",
+    "四国"
+   ],
+   "price_excl_tax": 430,
+   "price_incl_tax": 464.4,
+   "url": "https://www.sej.co.jp/products/a/item/041000/shikoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/041000/shikoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/041000/shikoku/"
+ ],
+ "first_seen_at": "2026-12-15T07:05:50+09:00",
+ "fetched_at": "2026-12-15T07:05:50+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

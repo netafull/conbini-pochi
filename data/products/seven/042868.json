@@ -44,14 +44,29 @@
    "price_excl_tax": 598,
    "price_incl_tax": 645.84,
    "url": "https://www.sej.co.jp/products/a/item/042868/kanto/"
+  },
+  "kinki": {
+   "region_text": "栃木県、埼玉県、千葉県、東京都、神奈川県、近畿",
+   "regions": [
+    "栃木県",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "近畿"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042868/kinki/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/042868/kanto/",
  "official_urls": [
-  "https://www.sej.co.jp/products/a/item/042868/kanto/"
+  "https://www.sej.co.jp/products/a/item/042868/kanto/",
+  "https://www.sej.co.jp/products/a/item/042868/kinki/"
  ],
  "first_seen_at": "2026-12-08T07:03:57+09:00",
- "fetched_at": "2026-12-08T07:03:57+09:00",
+ "fetched_at": "2026-12-15T07:00:44+09:00",
  "source_list": "nextweek",
  "image": null
 }

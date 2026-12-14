@@ -1,0 +1,52 @@
+{
+ "chain": "seven",
+ "product_id": "045130",
+ "name": "海老天３本と野菜かき揚げの天丼",
+ "category": null,
+ "price_excl_tax": 780,
+ "price_incl_tax": 842.4,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "山梨県",
+  "長野県"
+ ],
+ "region_text": "山梨県、長野県",
+ "description": "大海老天３尾、野菜かき揚げ、竹輪の磯辺天など人気の具材を取り入れたボリューム感のある天丼です。",
+ "nutrition": {
+  "kcal": 779.0,
+  "protein_g": 13.5,
+  "fat_g": 35.9,
+  "carbs_g": 102.0,
+  "sugar_g": 98.7,
+  "fiber_g": 3.3,
+  "salt_g": 2.5,
+  "raw": "熱量：779kcal、たんぱく質：13.5g、脂質：35.9g、炭水化物：102.0g（糖質：98.7g、食物繊維：3.3g）、食塩相当量：2.5g"
+ },
+ "allergens": [
+  "卵",
+  "小麦",
+  "えび"
+ ],
+ "spec": null,
+ "variants": {
+  "koshinetsu": {
+   "region_text": "山梨県、長野県",
+   "regions": [
+    "山梨県",
+    "長野県"
+   ],
+   "price_excl_tax": 780,
+   "price_incl_tax": 842.4,
+   "url": "https://www.sej.co.jp/products/a/item/045130/koshinetsu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/045130/koshinetsu/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/045130/koshinetsu/"
+ ],
+ "first_seen_at": "2026-12-15T07:04:09+09:00",
+ "fetched_at": "2026-12-15T07:04:09+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

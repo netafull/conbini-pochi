@@ -1,0 +1,48 @@
+{
+ "chain": "seven",
+ "product_id": "042977",
+ "name": "淡路島産しらすの大葉炒めと明太子ごはん",
+ "category": null,
+ "price_excl_tax": 498,
+ "price_incl_tax": 537.84,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "近畿"
+ ],
+ "region_text": "近畿",
+ "description": "淡路島産のしらすを大葉で炒め、様々な具材と一緒に楽しめるお弁当です。",
+ "nutrition": {
+  "kcal": 291.0,
+  "protein_g": 9.2,
+  "fat_g": 2.6,
+  "carbs_g": 58.7,
+  "sugar_g": 56.5,
+  "fiber_g": 2.2,
+  "salt_g": 2.2,
+  "raw": "熱量：291kcal、たんぱく質：9.2g、脂質：2.6g、炭水化物：58.7g（糖質：56.5g、食物繊維：2.2g）、食塩相当量：2.2g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "近畿",
+   "regions": [
+    "近畿"
+   ],
+   "price_excl_tax": 498,
+   "price_incl_tax": 537.84,
+   "url": "https://www.sej.co.jp/products/a/item/042977/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042977/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042977/kinki/"
+ ],
+ "first_seen_at": "2026-12-15T07:05:32+09:00",
+ "fetched_at": "2026-12-15T07:05:32+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

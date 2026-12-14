@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "043032",
+ "name": "新潟県産新之助おむすび　本ずわい蟹といくら",
+ "category": null,
+ "price_excl_tax": 298,
+ "price_incl_tax": 321.84,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "新潟県"
+ ],
+ "region_text": "新潟県",
+ "description": "本ずわい蟹フレークと、醤油や昆布だしに漬け込んだいくらを中具にしたおむすびです。",
+ "nutrition": {
+  "kcal": 182.0,
+  "protein_g": 4.8,
+  "fat_g": 1.3,
+  "carbs_g": 38.5,
+  "sugar_g": 37.0,
+  "fiber_g": 1.5,
+  "salt_g": 1.4,
+  "raw": "熱量：182kcal、たんぱく質：4.8g、脂質：1.3g、炭水化物：38.5g（糖質：37.0g、食物繊維：1.5g）、食塩相当量：1.4g"
+ },
+ "allergens": [
+  "卵",
+  "小麦",
+  "かに"
+ ],
+ "spec": null,
+ "variants": {
+  "koshinetsu": {
+   "region_text": "新潟県",
+   "regions": [
+    "新潟県"
+   ],
+   "price_excl_tax": 298,
+   "price_incl_tax": 321.84,
+   "url": "https://www.sej.co.jp/products/a/item/043032/koshinetsu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/043032/koshinetsu/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/043032/koshinetsu/"
+ ],
+ "first_seen_at": "2026-12-15T07:03:56+09:00",
+ "fetched_at": "2026-12-15T07:03:56+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

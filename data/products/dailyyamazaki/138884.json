@@ -1,0 +1,22 @@
+{
+ "chain": "dailyyamazaki",
+ "product_id": "138884",
+ "name": "鶏五目おにぎり",
+ "category": "おにぎり",
+ "price_excl_tax": 166,
+ "price_incl_tax": 179,
+ "launch_date": "2026-12-15",
+ "launch_text": "12月15日（火）発売の新商品",
+ "regions": null,
+ "region_text": null,
+ "description": "鶏肉や野菜など5種類の具材を甘辛く炒め煮し、味飯とバランス良く合わせた具材感のあるおにぎりです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.daily-yamazaki.jp/new/",
+ "first_seen_at": "2026-12-15T07:07:22+09:00",
+ "fetched_at": "2026-12-15T07:07:22+09:00",
+ "source_list": "new",
+ "image": null
+}

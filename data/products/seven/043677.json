@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "043677",
+ "name": "チキン南蛮弁当",
+ "category": null,
+ "price_excl_tax": 678,
+ "price_incl_tax": 732.24,
+ "launch_date": "2026-12-23",
+ "launch_text": "2026年12月23日（水）以降順次発売",
+ "regions": [
+  "近畿"
+ ],
+ "region_text": "近畿",
+ "description": "酸味・甘味のバランスが良いタルタルソースと、爽やかな後味が特長の甘酢を絡めたジューシーなチキン南蛮弁当です。",
+ "nutrition": {
+  "kcal": 829.0,
+  "protein_g": 24.5,
+  "fat_g": 24.5,
+  "carbs_g": 129.6,
+  "sugar_g": 125.4,
+  "fiber_g": 4.2,
+  "salt_g": 4.9,
+  "raw": "熱量：829kcal、たんぱく質：24.5g、脂質：24.5g、炭水化物：129.6g（糖質：125.4g、食物繊維：4.2g）、食塩相当量：4.9g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "近畿",
+   "regions": [
+    "近畿"
+   ],
+   "price_excl_tax": 678,
+   "price_incl_tax": 732.24,
+   "url": "https://www.sej.co.jp/products/a/item/043677/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/043677/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/043677/kinki/"
+ ],
+ "first_seen_at": "2026-12-15T07:05:20+09:00",
+ "fetched_at": "2026-12-15T07:05:20+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

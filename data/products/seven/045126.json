@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "045126",
+ "name": "チキン南蛮＆鶏そぼろ弁当",
+ "category": null,
+ "price_excl_tax": 550,
+ "price_incl_tax": 594,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "沖縄"
+ ],
+ "region_text": "沖縄",
+ "description": "鶏のから揚げに南蛮タレとタルタルソースをかけたチキン南蛮と、優しい味わいの鶏そぼろと玉子そぼろを盛り付けたお弁当です。",
+ "nutrition": {
+  "kcal": 660.0,
+  "protein_g": 23.8,
+  "fat_g": 17.0,
+  "carbs_g": 103.6,
+  "sugar_g": 102.2,
+  "fiber_g": 1.4,
+  "salt_g": 2.6,
+  "raw": "熱量：660kcal、たんぱく質：23.8g、脂質：17.0g、炭水化物：103.6g（糖質：102.2g、食物繊維：1.4g）、食塩相当量：2.6g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "okinawa": {
+   "region_text": "沖縄",
+   "regions": [
+    "沖縄"
+   ],
+   "price_excl_tax": 550,
+   "price_incl_tax": 594,
+   "url": "https://www.sej.co.jp/products/a/item/045126/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/045126/okinawa/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/045126/okinawa/"
+ ],
+ "first_seen_at": "2026-12-15T07:06:32+09:00",
+ "fetched_at": "2026-12-15T07:06:32+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

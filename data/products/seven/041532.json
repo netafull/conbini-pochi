@@ -1,0 +1,56 @@
+{
+ "chain": "seven",
+ "product_id": "041532",
+ "name": "サラダ巻５巻",
+ "category": null,
+ "price_excl_tax": 490,
+ "price_incl_tax": 529.2,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "東北",
+  "新潟県",
+  "北陸",
+  "九州"
+ ],
+ "region_text": "東北、新潟県、北陸、九州",
+ "description": "玉子，胡瓜，ツナマヨネーズ，カニカマを巻いた巻き寿司の詰合せです。",
+ "nutrition": {
+  "kcal": 425.0,
+  "protein_g": 9.8,
+  "fat_g": 10.4,
+  "carbs_g": 74.8,
+  "sugar_g": 71.2,
+  "fiber_g": 3.6,
+  "salt_g": 3.1,
+  "raw": "熱量：425kcal、たんぱく質：9.8g、脂質：10.4g、炭水化物：74.8g（糖質：71.2g、食物繊維：3.6g）、食塩相当量：3.1g"
+ },
+ "allergens": [
+  "卵",
+  "小麦",
+  "かに"
+ ],
+ "spec": null,
+ "variants": {
+  "kyushu": {
+   "region_text": "東北、新潟県、北陸、九州",
+   "regions": [
+    "東北",
+    "新潟県",
+    "北陸",
+    "九州"
+   ],
+   "price_excl_tax": 490,
+   "price_incl_tax": 529.2,
+   "url": "https://www.sej.co.jp/products/a/item/041532/kyushu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/041532/kyushu/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/041532/kyushu/"
+ ],
+ "first_seen_at": "2026-12-15T07:06:27+09:00",
+ "fetched_at": "2026-12-15T07:06:27+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "042957",
+ "name": "洋食プレート　ハンバーグ＆ナポリタン",
+ "category": null,
+ "price_excl_tax": 598,
+ "price_incl_tax": 645.84,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "北海道"
+ ],
+ "region_text": "北海道",
+ "description": "コク深いデミグラスソースのハンバーグと香ばしい太麺のナポリタンを組み合わせたお弁当です",
+ "nutrition": {
+  "kcal": 767.0,
+  "protein_g": 27.0,
+  "fat_g": 24.8,
+  "carbs_g": 110.9,
+  "sugar_g": 107.0,
+  "fiber_g": 3.9,
+  "salt_g": 3.6,
+  "raw": "熱量：767kcal、たんぱく質：27.0g、脂質：24.8g、炭水化物：110.9g（糖質：107.0g、食物繊維：3.9g）、食塩相当量：3.6g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042957/hokkaido/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042957/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042957/hokkaido/"
+ ],
+ "first_seen_at": "2026-12-15T07:01:20+09:00",
+ "fetched_at": "2026-12-15T07:01:20+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "042519",
+ "name": "手巻おにぎり　鮭とすじこ醤油漬け",
+ "category": null,
+ "price_excl_tax": 238,
+ "price_incl_tax": 257.04,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "宮城県",
+  "山形県"
+ ],
+ "region_text": "宮城県、山形県",
+ "description": "定番の鮭とすじこを組み合わせて中具にした、パリッとした海苔を巻いて食べる手巻おにぎりです。",
+ "nutrition": {
+  "kcal": 173.0,
+  "protein_g": 4.4,
+  "fat_g": 1.5,
+  "carbs_g": 36.2,
+  "sugar_g": 34.9,
+  "fiber_g": 1.3,
+  "salt_g": 0.93,
+  "raw": "熱量：173kcal、たんぱく質：4.4g、脂質：1.5g、炭水化物：36.2g（糖質：34.9g、食物繊維：1.3g）、食塩相当量：0.93g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "tohoku": {
+   "region_text": "宮城県、山形県",
+   "regions": [
+    "宮城県",
+    "山形県"
+   ],
+   "price_excl_tax": 238,
+   "price_incl_tax": 257.04,
+   "url": "https://www.sej.co.jp/products/a/item/042519/tohoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042519/tohoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042519/tohoku/"
+ ],
+ "first_seen_at": "2026-12-15T07:01:44+09:00",
+ "fetched_at": "2026-12-15T07:01:44+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

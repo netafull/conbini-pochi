@@ -1,0 +1,55 @@
+{
+ "chain": "seven",
+ "product_id": "042992",
+ "name": "広島名物　国産牛コウネ丼",
+ "category": null,
+ "price_excl_tax": 998,
+ "price_incl_tax": 1077.84,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "鳥取県",
+  "島根県",
+  "広島県",
+  "山口県"
+ ],
+ "region_text": "鳥取県、島根県、広島県、山口県",
+ "description": "広島名物「牛コウネ」を使用したお弁当です。",
+ "nutrition": {
+  "kcal": 621.0,
+  "protein_g": 15.7,
+  "fat_g": 24.9,
+  "carbs_g": 84.0,
+  "sugar_g": 82.8,
+  "fiber_g": 1.2,
+  "salt_g": 2.0,
+  "raw": "熱量：621kcal、たんぱく質：15.7g、脂質：24.9g、炭水化物：84.0g（糖質：82.8g、食物繊維：1.2g）、食塩相当量：2g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "chugoku": {
+   "region_text": "鳥取県、島根県、広島県、山口県",
+   "regions": [
+    "鳥取県",
+    "島根県",
+    "広島県",
+    "山口県"
+   ],
+   "price_excl_tax": 998,
+   "price_incl_tax": 1077.84,
+   "url": "https://www.sej.co.jp/products/a/item/042992/chugoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042992/chugoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042992/chugoku/"
+ ],
+ "first_seen_at": "2026-12-15T07:05:44+09:00",
+ "fetched_at": "2026-12-15T07:05:44+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

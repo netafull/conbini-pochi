@@ -1,0 +1,50 @@
+{
+ "chain": "familymart",
+ "product_id": "0614207",
+ "name": "特製ダレの炙り焼牛カルビ重",
+ "category": "お弁当",
+ "price_excl_tax": 647,
+ "price_incl_tax": 698,
+ "launch_date": null,
+ "launch_text": "",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "直火で炙った香ばしい香りの牛カルビ肉に、豆板醤などを使用した醤油ベースのコクのある特製ダレをトッピングした飽きのこない仕立ての牛カルビ重です。",
+ "nutrition": {
+  "kcal": 694.0,
+  "protein_g": 16.1,
+  "fat_g": 21.9,
+  "carbs_g": 108.4,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 2.9,
+  "raw": "\n                    <table>\n                      <tbody>\n                        <tr>\n                          <td class=\"tit_nut\">熱量<br>（kcal）</td>\n                          <td class=\"tit_nut\">たんぱく質<br>（g）</td>\n                          <td class=\"tit_nut\">脂質<br>（g）</td>\n                          <td class=\"tit_nut\">炭水化物<br>（g）</td>\n                          <td class=\"tit_nut\">食塩相当量<br>（g）</td>\n                        </tr>\n                        <tr>\n                          <td class=\"con_nut\">694</td>\n                          <td class=\"con_nut\">16.1</td>\n                          <td class=\"con_nut\">21.9</td>\n                          <td class=\"con_nut\">108.4</td>\n                          <td class=\"con_nut\">2.90</td>\n                        </tr>\n                      </tbody>\n                    </table>\n                  "
+ },
+ "allergens": [
+  "小麦",
+  "卵",
+  "牛肉",
+  "ごま",
+  "大豆",
+  "りんご",
+  "ゼラチン"
+ ],
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0614207.html",
+ "first_seen_at": "2026-12-15T07:07:05+09:00",
+ "fetched_at": "2026-12-15T07:07:05+09:00",
+ "source_list": "lastweek",
+ "list_week_start": "2026-12-08",
+ "image": null
+}
