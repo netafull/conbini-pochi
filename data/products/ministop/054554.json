@@ -1,0 +1,28 @@
+{
+ "chain": "ministop",
+ "product_id": "054554",
+ "name": "炒飯&麻婆豆腐",
+ "category": "お弁当",
+ "price_excl_tax": 648,
+ "price_incl_tax": 699.84,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "東北",
+  "関東",
+  "東海",
+  "近畿",
+  "四国"
+ ],
+ "region_text": "東北、関東、東海、近畿、四国",
+ "description": "背脂を加えた濃厚な味わいの一品です。玉子や野菜、胡椒の風味をきかせたチャーハンと、山椒のピリリとした辛みとごま油の風味が香る麻婆豆腐を組み合わせました。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.ministop.co.jp/syohin/products/detail054554.html",
+ "first_seen_at": "2026-12-16T07:01:15+09:00",
+ "fetched_at": "2026-12-16T07:01:15+09:00",
+ "source_list": "recommend",
+ "image": null
+}

@@ -5664,6 +5664,18 @@
   ],
   "seven": [
    {
+    "date": "2026-12-15T13:00:00",
+    "id": 219268,
+    "link": "https://netaful.jp/seven-eleven/0219268.html",
+    "product_name": "CAFE BOX 骨付きチキンビリヤニ",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/711-biriyani-cafebox-007-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「CAFE BOX 骨付きチキンビリヤニ」4ヶ月ぶりの復活！相変わらずスパイス感が強くて旨い"
+   },
+   {
     "date": "2026-12-08T09:00:00",
     "id": 217183,
     "link": "https://netaful.jp/seven-eleven/0217183.html",
@@ -12274,7 +12286,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-15T07:07:34+09:00",
+ "fetched_at": "2026-12-16T07:01:27+09:00",
  "matches": {
   "familymart-0412018": [
    210488
@@ -12320,6 +12332,9 @@
   ],
   "lawson-1534482": [
    214837
+  ],
+  "seven-040523": [
+   219268
   ],
   "seven-040795": [
    210970

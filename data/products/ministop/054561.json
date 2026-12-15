@@ -1,0 +1,28 @@
+{
+ "chain": "ministop",
+ "product_id": "054561",
+ "name": "3種きのこのマカロニグラタン",
+ "category": "グラタン・ドリア",
+ "price_excl_tax": 450,
+ "price_incl_tax": 486,
+ "launch_date": "2026-12-15",
+ "launch_text": "2026年12月15日",
+ "regions": [
+  "東北",
+  "関東",
+  "近畿",
+  "四国",
+  "九州"
+ ],
+ "region_text": "東北、関東、近畿、四国、九州",
+ "description": "3種のきのこ(マッシュルーム、エリンギ、しめじ)を使用したホワイトソースのグラタンです。きのこの風味や食感とクリーミーなソースが相性抜群の一品に仕上げました。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.ministop.co.jp/syohin/products/detail054561.html",
+ "first_seen_at": "2026-12-16T07:00:54+09:00",
+ "fetched_at": "2026-12-16T07:00:54+09:00",
+ "source_list": "recommend",
+ "image": null
+}
