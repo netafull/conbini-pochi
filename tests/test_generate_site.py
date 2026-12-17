@@ -678,17 +678,27 @@ class TestCategoryIcon(unittest.TestCase):
         it["name"] = "鶏からあげ弁当"
         self.assertIn("/assets/icons/cat/bento.svg", gs.render_card(it))
 
-    def test_unguessable_has_no_icon(self):
+    def test_unguessable_gets_other_icon(self):
+        # 推定できない商品も空にせず「その他」を出す（2026-12-17 オーナー決定。新発売ポチと同じ）
         it = make_item("lawson", "3")
         it["name"] = "ＺＺＺ"
         html_ = gs.render_card(it)
-        self.assertNotIn("cat-icon", html_)
-        self.assertNotIn("has-icon", html_)
+        self.assertIn("/assets/icons/cat/other.svg", html_)
+        self.assertIn('alt="その他"', html_)
+        self.assertIn('class="item has-icon"', html_)
+        self.assertNotIn("・その他</div>", html_)  # 「その他」はカテゴリー名としては出さない
 
-    def test_unmapped_category_has_no_icon(self):
+    def test_unmapped_category_is_guessed_then_other(self):
         it = make_item("familymart", "4")
         it["category"] = "未知のカテゴリ"
-        self.assertNotIn("cat-icon", gs.render_card(it))
+        it["name"] = "手巻おにぎり　鮭"  # 対応表にないカテゴリーは名前で推定する
+        self.assertIn("/assets/icons/cat/onigiri.svg", gs.render_card(it))
+        it["name"] = "ＺＺＺ"
+        self.assertIn("/assets/icons/cat/other.svg", gs.render_card(it))
+
+    def test_every_product_has_icon(self):
+        for it in gs.load_all_products():
+            self.assertIn('class="cat-icon"', gs.render_card(it), it["name"])
 
     def test_category_text_still_shown_in_meta(self):
         it = make_item("familymart", "5")
@@ -809,10 +819,9 @@ class ItemPageIconTest(unittest.TestCase):
         self.assertIn("/assets/icons/cat/onigiri.svg", h)
         self.assertIn("/assets/icons/cat/onigiri.svg", gs.render_card(it))
 
-    def test_no_icon_when_undecided(self):
+    def test_other_icon_when_undecided(self):
         h = self.page(name="ほげほげ")
-        self.assertNotIn("cat-icon\" src", h)
-        self.assertNotIn('class="item-head"', h)
+        self.assertIn('<div class="item-head"><img class="cat-icon" src="/assets/icons/cat/other.svg"', h)
         self.assertIn("<h1>ほげほげ</h1>", h)
 
 

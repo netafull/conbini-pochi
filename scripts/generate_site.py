@@ -255,7 +255,8 @@ def price_html(item: dict) -> str:
 
 # カテゴリ名 -> アイコン（docs/assets/icons/cat/<slug>.svg）。新発売ポチの CATEGORY_ICONS["conbini"] と同じ対応。
 # カテゴリのないセブン・ローソン等は商品名から推定する（推定はアイコンにだけ使い、カテゴリー名としては出さない）。
-# 未登録で推定もできない商品はアイコンを出さない（「その他」にはフォールバックしない）。
+# 対応表に無いカテゴリーも商品名から推定し、それでも決まらなければ「その他」（other.svg）にする
+# （2026-12-17 オーナー決定。新発売ポチと揃え、アイコンが空のカードをなくす）。
 def _m(slug, *cats):
     return {c: slug for c in cats}
 
@@ -278,18 +279,21 @@ ICON_LABELS = {
 }
 
 
-def category_icon(item: dict) -> tuple[str, str] | None:
-    """商品のカテゴリアイコン (slug, 代替テキスト) を返す。なければ None。"""
+def category_icon(item: dict) -> tuple[str, str]:
+    """商品のカテゴリアイコン (slug, 代替テキスト) を返す。必ず何かを返す（決まらなければ「その他」）。"""
     cat = item.get("category")
     if cat:
         slug = CATEGORY_ICONS.get(cat)
-        return (slug, cat) if slug else None
+        if slug:
+            return slug, cat
     slug = guess_icon(item.get("name"), "conbini")
-    return (slug, ICON_LABELS[slug]) if slug else None
+    if slug:
+        return slug, ICON_LABELS[slug]
+    return "other", ICON_LABELS["other"]
 
 
 def item_head_icon_html(item: dict) -> str:
-    """商品ページのh1左に置くアイコン(一覧カードと同じ category_icon)。決まらなければ空。"""
+    """商品ページのh1左に置くアイコン(一覧カードと同じ category_icon)。"""
     icon = category_icon(item)
     if not icon:
         return ""
