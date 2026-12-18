@@ -1,0 +1,32 @@
+{
+ "chain": "familymart",
+ "product_id": "1130201",
+ "name": "ごま油塩だれの豚タン",
+ "category": "チルド惣菜",
+ "price_excl_tax": 276,
+ "price_incl_tax": 298,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": null,
+ "description": "豚タン、玉ねぎスライス、大根千切り、長ねぎみじん切りを使用したおつまみメニューです。別添でごま油塩ダレ付きです。※北海道地方では仕様が異なります。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sidedishes/1130201.html",
+ "first_seen_at": "2026-12-19T07:01:21+09:00",
+ "fetched_at": "2026-12-19T07:01:21+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-22",
+ "image": null
+}

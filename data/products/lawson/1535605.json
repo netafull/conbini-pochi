@@ -1,0 +1,31 @@
+{
+ "chain": "lawson",
+ "product_id": "1535605",
+ "name": "海老と野菜の天丼",
+ "category": null,
+ "price_excl_tax": null,
+ "price_incl_tax": 559,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026.12.22",
+ "regions": null,
+ "region_text": "※九州・沖縄地域のローソンではお取り扱いしておりません。",
+ "description": "海老天、小海老のかき揚げ、かぼちゃ天、れんこん天を盛り付けました。鰹・昆布の旨みがきいた甘辛醤油だれを掛け、ごはんがすすむ味わいに仕上げました。",
+ "nutrition": {
+  "kcal": 496.0,
+  "protein_g": 8.8,
+  "fat_g": 15.1,
+  "carbs_g": 83.0,
+  "sugar_g": 79.5,
+  "fiber_g": 3.5,
+  "salt_g": 3.25,
+  "raw": "\r\n\t\t<div class=\"table ac_box\">\r\n\t\t\t<h3>栄養成分<span>【1包装当たり】</span></h3>\r\n\t\t\t<div id=\"nutritionFacts_table_in\" class=\"ac_wrap\"><div class=\"ac_in\">\r\n\t\t\t\t<ul class=\"tbody\">\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>熱量</dt>\r\n\t\t\t\t\t\t<dd>496kcal</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>たんぱく質</dt>\r\n\t\t\t\t\t\t<dd>8.8g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>脂質</dt>\r\n\t\t\t\t\t\t<dd>15.1g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>炭水化物</dt>\r\n\t\t\t\t\t\t<dd>83.0g</dd>\r\n\t\t\t\t\t</dl>\r\n\t\t\t\t\t<ul>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>糖質</dt>\r\n\t\t\t\t\t\t<dd>79.5g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>食物繊維</dt>\r\n\t\t\t\t\t\t<dd>3.5g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t</ul>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>食塩相当量</dt>\r\n\t\t\t\t\t\t<dd>3.25g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t</ul>\r\n\t\t\t"
+ },
+ "allergens": [],
+ "spec": "規格（内容量）: 1食",
+ "variants": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1535605_1996.html",
+ "first_seen_at": "2026-12-19T07:02:33+09:00",
+ "fetched_at": "2026-12-19T07:02:33+09:00",
+ "source_list": "/recommend/new/list/1535583_5162.html",
+ "image": null
+}

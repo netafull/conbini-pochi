@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "0735520",
+ "name": "てんこ盛！オムライス&ハンバーグ&ミートソース",
+ "category": "お弁当",
+ "price_excl_tax": 647,
+ "price_incl_tax": 698,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日",
+ "regions": [
+  "北陸"
+ ],
+ "region_text": "北陸",
+ "description": "オムライスと、ミートソースパスタを合い盛りにしたボリュームたっぷりのお弁当です。さらに、ハンバーグをトッピングしました。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0735520.html",
+ "first_seen_at": "2026-12-19T07:00:47+09:00",
+ "fetched_at": "2026-12-19T07:00:47+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-22",
+ "image": null
+}

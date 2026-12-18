@@ -1,0 +1,31 @@
+{
+ "chain": "lawson",
+ "product_id": "1535603",
+ "name": "ゴディバ監修　ショコラ・ラテ",
+ "category": null,
+ "price_excl_tax": null,
+ "price_incl_tax": 375,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026.12.22",
+ "regions": null,
+ "region_text": null,
+ "description": "ベルギー産チョコレートの豊かな風味を楽しむ、まろやかなショコラ・ラテ。",
+ "nutrition": {
+  "kcal": 180.0,
+  "protein_g": 5.4,
+  "fat_g": 6.8,
+  "carbs_g": 24.2,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 0.21,
+  "raw": "\r\n\t\t<div class=\"table ac_box\">\r\n\t\t\t<h3>栄養成分<span>【1本(200ml)当たり】</span></h3>\r\n\t\t\t<div id=\"nutritionFacts_table_in\" class=\"ac_wrap\"><div class=\"ac_in\">\r\n\t\t\t\t<ul class=\"tbody\">\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>熱量</dt>\r\n\t\t\t\t\t\t<dd>180kcal</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>たんぱく質</dt>\r\n\t\t\t\t\t\t<dd>5.4g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>脂質</dt>\r\n\t\t\t\t\t\t<dd>6.8g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>炭水化物</dt>\r\n\t\t\t\t\t\t<dd>24.2g</dd>\r\n\t\t\t\t\t</dl>\r\n\t\t\t\t\t<ul>\r\n\t\t\t\t\t</ul>\r\n\t\t\t\t\t</li>\r\n\t\t\t\t\t<li><dl>\r\n\t\t\t\t\t\t<dt>食塩相当量</dt>\r\n\t\t\t\t\t\t<dd>0.21g</dd>\r\n\t\t\t\t\t</dl></li>\r\n\t\t\t\t</ul>\r\n\t\t\t"
+ },
+ "allergens": [],
+ "spec": "規格（内容量）: 200ml",
+ "variants": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1535603_1996.html",
+ "first_seen_at": "2026-12-19T07:02:12+09:00",
+ "fetched_at": "2026-12-19T07:02:12+09:00",
+ "source_list": "/recommend/new/list/1535583_5162.html",
+ "image": null
+}

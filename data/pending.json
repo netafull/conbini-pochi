@@ -1,20 +1,8 @@
 {
- "_health": {
-  "ministop": {
-   "days": 1,
-   "last_date": "2026-12-18"
-  }
- },
  "dailyyamazaki": {},
  "familymart": {},
  "lawson": {},
- "ministop": {
-  "list": {
-   "checked_at": "2026-12-18T07:00:51+09:00",
-   "reason": "fetch_error: HTTP Error 503: Service Unavailable",
-   "url": "https://www.ministop.co.jp/syohin/js/recommend.json"
-  }
- },
+ "ministop": {},
  "seicomart": {},
  "seven": {
   "104020": {

@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "1160031",
+ "name": "だしつゆで食べる　揚げ出し豆腐",
+ "category": "チルド惣菜",
+ "price_excl_tax": 369,
+ "price_incl_tax": 398,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日",
+ "regions": [
+  "九州"
+ ],
+ "region_text": "九州",
+ "description": "揚げ出し豆腐に大根おろし、青ネギをトッピングしました。別添のつゆをかけてお召し上がりください。※宮崎県、鹿児島県では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sidedishes/1160031.html",
+ "first_seen_at": "2026-12-19T07:01:23+09:00",
+ "fetched_at": "2026-12-19T07:01:23+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-22",
+ "image": null
+}

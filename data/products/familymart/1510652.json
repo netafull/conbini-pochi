@@ -1,0 +1,31 @@
+{
+ "chain": "familymart",
+ "product_id": "1510652",
+ "name": "スイートクリームパン（生キャラメル）4個入",
+ "category": "パン",
+ "price_excl_tax": 186,
+ "price_incl_tax": 200,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日",
+ "regions": [
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": null,
+ "description": "生キャラメルクリームを包み、ケーキ生地を表面にしぼったミニサイズのクリームパン4個入りです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/bread/1510652.html",
+ "first_seen_at": "2026-12-19T07:01:02+09:00",
+ "fetched_at": "2026-12-19T07:01:02+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-22",
+ "image": null
+}

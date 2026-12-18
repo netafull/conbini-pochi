@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "0617000",
+ "name": "銀鮭と唐揚げ　幕の内弁当",
+ "category": "お弁当",
+ "price_excl_tax": 647,
+ "price_incl_tax": 698,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日",
+ "regions": [
+  "九州"
+ ],
+ "region_text": "九州",
+ "description": "九州醤油仕立ての唐揚げ、甘めの味付けのたまご焼き、清酒を塗り焼き上げた銀鮭などを盛りつけた幕の内弁当です。※宮崎県、鹿児島県では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0617000.html",
+ "first_seen_at": "2026-12-19T07:00:43+09:00",
+ "fetched_at": "2026-12-19T07:00:43+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-22",
+ "image": null
+}

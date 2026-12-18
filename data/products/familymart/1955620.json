@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "1955620",
+ "name": "濃厚ショコラカヌレ",
+ "category": "デザート",
+ "price_excl_tax": 264,
+ "price_incl_tax": 285,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "外はカリッと、中はもっちり食感の濃厚ショコラカヌレです。濃厚ショコラ生地にチョコレートソースをトッピングしました。［ファミリーマート限定］",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/dessert/1955620.html",
+ "first_seen_at": "2026-12-19T07:01:41+09:00",
+ "fetched_at": "2026-12-19T07:01:41+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-22",
+ "image": null
+}

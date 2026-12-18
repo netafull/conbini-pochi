@@ -1,0 +1,27 @@
+{
+ "chain": "familymart",
+ "product_id": "0920391",
+ "name": "根菜チキンのサラダラップ",
+ "category": "サンドイッチ・ロールパン・バーガー",
+ "price_excl_tax": 369,
+ "price_incl_tax": 398,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日",
+ "regions": [
+  "関東",
+  "東海",
+  "関西"
+ ],
+ "region_text": "関東・東海・関西",
+ "description": "ごぼうやれんこんなどの根菜に、蒸し鶏、ごまマヨソース、レタス、紫キャベツ、ニンジン、グリーンリーフなどを合わせてトルティーヤで巻きました。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sandwich/0920391.html",
+ "first_seen_at": "2026-12-19T07:00:53+09:00",
+ "fetched_at": "2026-12-19T07:00:53+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2026-12-22",
+ "image": null
+}
