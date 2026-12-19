@@ -1,10 +1,10 @@
 {
   "version": 1,
   "site": "conbini",
-  "generated_at": "2026-12-19T07:03:08+09:00",
+  "generated_at": "2026-12-20T07:00:53+09:00",
   "period": {
-    "start": "2026-12-12",
-    "end": "2026-12-18"
+    "start": "2026-12-13",
+    "end": "2026-12-19"
   },
   "items": [
     {
@@ -17,11 +17,11 @@
     },
     {
       "rank": 3,
-      "path": "/items/lawson-1535182.html"
+      "path": "/items/familymart-0820479.html"
     },
     {
       "rank": 4,
-      "path": "/items/familymart-0820479.html"
+      "path": "/items/lawson-1535182.html"
     },
     {
       "rank": 5,
@@ -29,63 +29,63 @@
     },
     {
       "rank": 6,
-      "path": "/items/familymart-1510539.html"
-    },
-    {
-      "rank": 7,
-      "path": "/items/seven-043279.html"
-    },
-    {
-      "rank": 8,
-      "path": "/items/dailyyamazaki-138024.html"
-    },
-    {
-      "rank": 9,
       "path": "/items/familymart-0736015.html"
     },
     {
-      "rank": 10,
-      "path": "/items/familymart-0920186.html"
+      "rank": 7,
+      "path": "/items/familymart-1510539.html"
     },
     {
-      "rank": 11,
-      "path": "/items/seven-040523.html"
-    },
-    {
-      "rank": 12,
-      "path": "/items/seicomart-20261214_04.html"
-    },
-    {
-      "rank": 13,
-      "path": "/items/seven-040093.html"
-    },
-    {
-      "rank": 14,
-      "path": "/items/seven-045102.html"
-    },
-    {
-      "rank": 15,
-      "path": "/items/dailyyamazaki-137945.html"
-    },
-    {
-      "rank": 16,
-      "path": "/items/familymart-1130140.html"
-    },
-    {
-      "rank": 17,
-      "path": "/items/familymart-1520521.html"
-    },
-    {
-      "rank": 18,
+      "rank": 8,
       "path": "/items/familymart-1523263.html"
     },
     {
+      "rank": 9,
+      "path": "/items/seven-043279.html"
+    },
+    {
+      "rank": 10,
+      "path": "/items/dailyyamazaki-138024.html"
+    },
+    {
+      "rank": 11,
+      "path": "/items/seven-042361.html"
+    },
+    {
+      "rank": 12,
+      "path": "/items/familymart-0920186.html"
+    },
+    {
+      "rank": 13,
+      "path": "/items/seicomart-20261214_04.html"
+    },
+    {
+      "rank": 14,
+      "path": "/items/seven-040523.html"
+    },
+    {
+      "rank": 15,
+      "path": "/items/lawson-1534247.html"
+    },
+    {
+      "rank": 16,
+      "path": "/items/seven-045102.html"
+    },
+    {
+      "rank": 17,
+      "path": "/items/dailyyamazaki-137945.html"
+    },
+    {
+      "rank": 18,
+      "path": "/items/familymart-1130140.html"
+    },
+    {
       "rank": 19,
-      "path": "/items/familymart-2236674.html"
+      "path": "/items/familymart-1520521.html"
     },
     {
       "rank": 20,
-      "path": "/items/familymart-4722564.html"
+      "path": "/items/familymart-2236674.html"
     }
   ]
 }
