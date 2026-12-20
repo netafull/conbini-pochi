@@ -5664,6 +5664,18 @@
   ],
   "seven": [
    {
+    "date": "2026-12-20T14:30:00",
+    "id": 220006,
+    "link": "https://netaful.jp/seven-eleven/0220006.html",
+    "product_name": "クリームまみれのカスタードシュー",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/711-haitoku-pudding-004-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「クリームまみれのカスタードシュー」429円！とにかくクリームたっぷりで罪深い、ずーっとカスタードが続く背徳スイーツ"
+   },
+   {
     "date": "2026-12-18T17:30:00",
     "id": 219589,
     "link": "https://netaful.jp/seven-eleven/0219589.html",
@@ -12310,7 +12322,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-20T07:00:51+09:00",
+ "fetched_at": "2026-12-21T07:01:36+09:00",
  "matches": {
   "familymart-0412018": [
    210488

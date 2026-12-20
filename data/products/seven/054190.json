@@ -1,0 +1,52 @@
+{
+ "chain": "seven",
+ "product_id": "054190",
+ "name": "バゲットサンド　ロースハム＆レタス",
+ "category": null,
+ "price_excl_tax": 228,
+ "price_incl_tax": 246.24,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "中国",
+  "四国"
+ ],
+ "region_text": "中国、四国",
+ "description": "旨味の強いロースハムとシャキシャキレタスを組み合わせたバゲッドサンドです。コクのあるマヨネーズとからしマヨネーズの2種類を使用しています。",
+ "nutrition": {
+  "kcal": 311.0,
+  "protein_g": 9.2,
+  "fat_g": 18.4,
+  "carbs_g": 27.9,
+  "sugar_g": 26.4,
+  "fiber_g": 1.5,
+  "salt_g": 1.5,
+  "raw": "熱量：311kcal、たんぱく質：9.2g、脂質：18.4g、炭水化物：27.9g（糖質：26.4g、食物繊維：1.5g）、食塩相当量：1.5g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "shikoku": {
+   "region_text": "中国、四国",
+   "regions": [
+    "中国",
+    "四国"
+   ],
+   "price_excl_tax": 228,
+   "price_incl_tax": 246.24,
+   "url": "https://www.sej.co.jp/products/a/item/054190/shikoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/054190/shikoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/054190/shikoku/"
+ ],
+ "first_seen_at": "2026-12-21T07:00:58+09:00",
+ "fetched_at": "2026-12-21T07:00:58+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

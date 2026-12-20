@@ -1,0 +1,72 @@
+{
+ "chain": "seven",
+ "product_id": "054192",
+ "name": "バゲット　パストラミ＆クリームチーズ",
+ "category": null,
+ "price_excl_tax": 297,
+ "price_incl_tax": 320.76,
+ "launch_date": "2026-12-16",
+ "launch_text": "2026年12月16日（水）以降順次発売",
+ "regions": [
+  "宮城県",
+  "山形県",
+  "福島県",
+  "栃木県",
+  "群馬県",
+  "埼玉県",
+  "千葉県",
+  "東京都",
+  "神奈川県",
+  "東海",
+  "中国",
+  "四国"
+ ],
+ "region_text": "宮城県、山形県、福島県、栃木県、群馬県、埼玉県、千葉県、東京都、神奈川県、東海、中国、四国",
+ "description": "パストラミポークとクリームチーズを組み合わせた食べ進みの良いバゲットサンドです。",
+ "nutrition": {
+  "kcal": 289.0,
+  "protein_g": 10.4,
+  "fat_g": 14.9,
+  "carbs_g": 29.0,
+  "sugar_g": 27.6,
+  "fiber_g": 1.4,
+  "salt_g": 1.5,
+  "raw": "熱量：289kcal、たんぱく質：10.4g、脂質：14.9g、炭水化物：29.0g（糖質：27.6g、食物繊維：1.4g）、食塩相当量：1.5g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "shikoku": {
+   "region_text": "宮城県、山形県、福島県、栃木県、群馬県、埼玉県、千葉県、東京都、神奈川県、東海、中国、四国",
+   "regions": [
+    "宮城県",
+    "山形県",
+    "福島県",
+    "栃木県",
+    "群馬県",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "東海",
+    "中国",
+    "四国"
+   ],
+   "price_excl_tax": 297,
+   "price_incl_tax": 320.76,
+   "url": "https://www.sej.co.jp/products/a/item/054192/shikoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/054192/shikoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/054192/shikoku/"
+ ],
+ "first_seen_at": "2026-12-21T07:00:39+09:00",
+ "fetched_at": "2026-12-21T07:00:39+09:00",
+ "source_list": "thisweek",
+ "image": null
+}

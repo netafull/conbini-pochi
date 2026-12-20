@@ -1,0 +1,50 @@
+{
+ "chain": "seicomart",
+ "product_id": "20261221_01",
+ "name": "ジーセブン　ピノノワール　プレミアムエディション",
+ "category": null,
+ "price_excl_tax": 1480,
+ "price_incl_tax": 1628,
+ "launch_date": "2026-12-21",
+ "launch_text": "12月21日(月)",
+ "regions": [
+  "北海道",
+  "茨城県",
+  "埼玉県"
+ ],
+ "region_text": "北海道、茨城県・埼玉県",
+ "description": "フレンチオーク樽で10カ月熟成。タンニンは控えめで、厚みのある味わい。複雑なアロマを楽しめます。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": {
+  "北海道": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 1480,
+   "price_incl_tax": 1628,
+   "launch_date": "2026-12-21",
+   "launch_text": "12月21日(月)",
+   "url": "https://www.seicomart.co.jp/instore/new.html"
+  },
+  "茨城県・埼玉県": {
+   "region_text": "茨城県・埼玉県",
+   "regions": [
+    "茨城県",
+    "埼玉県"
+   ],
+   "price_excl_tax": 1480,
+   "price_incl_tax": 1628,
+   "launch_date": "2026-12-21",
+   "launch_text": "12月21日(月)",
+   "url": "https://www.seicomart.co.jp/instore/new.html"
+  }
+ },
+ "official_url": "https://www.seicomart.co.jp/instore/new.html",
+ "first_seen_at": "2026-12-21T07:01:26+09:00",
+ "fetched_at": "2026-12-21T07:01:26+09:00",
+ "source_list": "new",
+ "image": null
+}
