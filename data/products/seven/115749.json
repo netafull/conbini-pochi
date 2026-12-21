@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "115749",
+ "name": "パリパリ食感ショコラシフォン",
+ "category": null,
+ "price_excl_tax": 398,
+ "price_incl_tax": 429.84,
+ "launch_date": "2026-12-29",
+ "launch_text": "2026年12月29日（火）以降順次発売",
+ "regions": [
+  "沖縄"
+ ],
+ "region_text": "沖縄",
+ "description": "ココアシフォンケーキにチョコホイップとパリパリした食感のチョコを組み合わせたカップスイーツです。",
+ "nutrition": {
+  "kcal": 432.0,
+  "protein_g": 7.0,
+  "fat_g": 27.7,
+  "carbs_g": 39.6,
+  "sugar_g": 37.7,
+  "fiber_g": 1.9,
+  "salt_g": 0.23,
+  "raw": "熱量：432kcal、たんぱく質：7.0g、脂質：27.7g、炭水化物：39.6g（糖質：37.7g、食物繊維：1.9g）、食塩相当量：0.23g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "okinawa": {
+   "region_text": "沖縄",
+   "regions": [
+    "沖縄"
+   ],
+   "price_excl_tax": 398,
+   "price_incl_tax": 429.84,
+   "url": "https://www.sej.co.jp/products/a/item/115749/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/115749/okinawa/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/115749/okinawa/"
+ ],
+ "first_seen_at": "2026-12-22T07:06:45+09:00",
+ "fetched_at": "2026-12-22T07:06:45+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

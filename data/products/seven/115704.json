@@ -1,0 +1,70 @@
+{
+ "chain": "seven",
+ "product_id": "115704",
+ "name": "プリンケーキ",
+ "category": null,
+ "price_excl_tax": 360,
+ "price_incl_tax": 388.8,
+ "launch_date": "2026-12-30",
+ "launch_text": "2026年12月30日（水）以降順次発売",
+ "regions": [
+  "茨城県",
+  "埼玉県",
+  "千葉県",
+  "東京都",
+  "神奈川県",
+  "石川県",
+  "福井県",
+  "岐阜県",
+  "愛知県",
+  "三重県",
+  "近畿"
+ ],
+ "region_text": "茨城県、埼玉県、千葉県、東京都、神奈川県、石川県、福井県、岐阜県、愛知県、三重県、近畿",
+ "description": "プリンの上に、スポンジを乗せクリームを絞った食べ応えのあるプリンケーキです。",
+ "nutrition": {
+  "kcal": 325.0,
+  "protein_g": 6.7,
+  "fat_g": 15.9,
+  "carbs_g": 38.8,
+  "sugar_g": 38.7,
+  "fiber_g": 0.1,
+  "salt_g": 0.18,
+  "raw": "熱量：325kcal、たんぱく質：6.7g、脂質：15.9g、炭水化物：38.8g（糖質：38.7g、食物繊維：0.1g）、食塩相当量：0.18g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "茨城県、埼玉県、千葉県、東京都、神奈川県、石川県、福井県、岐阜県、愛知県、三重県、近畿",
+   "regions": [
+    "茨城県",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "石川県",
+    "福井県",
+    "岐阜県",
+    "愛知県",
+    "三重県",
+    "近畿"
+   ],
+   "price_excl_tax": 360,
+   "price_incl_tax": 388.8,
+   "url": "https://www.sej.co.jp/products/a/item/115704/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/115704/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/115704/kinki/"
+ ],
+ "first_seen_at": "2026-12-22T07:05:45+09:00",
+ "fetched_at": "2026-12-22T07:05:45+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

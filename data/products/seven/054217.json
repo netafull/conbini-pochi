@@ -1,0 +1,52 @@
+{
+ "chain": "seven",
+ "product_id": "054217",
+ "name": "スピナッチサンド",
+ "category": null,
+ "price_excl_tax": 398,
+ "price_incl_tax": 429.84,
+ "launch_date": "2027-01-04",
+ "launch_text": "2027年01月04日（月）以降順次発売",
+ "regions": [
+  "岐阜県",
+  "愛知県"
+ ],
+ "region_text": "岐阜県、愛知県",
+ "description": "歯切れ良く、食べ応えのあるフォカッチャパンを使用し、ほうれん草,ベーコン,２種きのこを和えたスピナッチをパンにサンドしました。",
+ "nutrition": {
+  "kcal": 317.0,
+  "protein_g": 12.8,
+  "fat_g": 16.5,
+  "carbs_g": 31.8,
+  "sugar_g": 26.7,
+  "fiber_g": 5.1,
+  "salt_g": 2.3,
+  "raw": "熱量：317kcal、たんぱく質：12.8g、脂質：16.5g、炭水化物：31.8g（糖質：26.7g、食物繊維：5.1g）、食塩相当量：2.3g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "tokai": {
+   "region_text": "岐阜県、愛知県",
+   "regions": [
+    "岐阜県",
+    "愛知県"
+   ],
+   "price_excl_tax": 398,
+   "price_incl_tax": 429.84,
+   "url": "https://www.sej.co.jp/products/a/item/054217/tokai/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/054217/tokai/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/054217/tokai/"
+ ],
+ "first_seen_at": "2026-12-22T07:05:39+09:00",
+ "fetched_at": "2026-12-22T07:05:39+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

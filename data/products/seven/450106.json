@@ -1,0 +1,49 @@
+{
+ "chain": "seven",
+ "product_id": "450106",
+ "name": "７プレミアム　まるで甘熟いちご",
+ "category": null,
+ "price_excl_tax": 190,
+ "price_incl_tax": 205.2,
+ "launch_date": "2026-12-29",
+ "launch_text": "2026年12月29日（火）以降順次発売",
+ "regions": [
+  "全国"
+ ],
+ "region_text": "全国",
+ "description": "冷凍した果実を食べているかのような食感と果実感が人気の「まるで」シリーズの甘熟いちご味のアイスバーです。",
+ "nutrition": {
+  "kcal": 97.0,
+  "protein_g": 0.2,
+  "fat_g": 0.3,
+  "carbs_g": 23.7,
+  "sugar_g": 23.0,
+  "fiber_g": 0.7,
+  "salt_g": 0.01,
+  "raw": "熱量：97kcal、たんぱく質：0.2g、脂質：0.3g、炭水化物：23.7g（糖質：23.0g、食物繊維：0.7g）、食塩相当量：0.01g"
+ },
+ "allergens": [
+  "卵",
+  "乳"
+ ],
+ "spec": null,
+ "variants": {
+  "okinawa": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 190,
+   "price_incl_tax": 205.2,
+   "url": "https://www.sej.co.jp/products/a/item/450106/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/450106/okinawa/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/450106/okinawa/"
+ ],
+ "first_seen_at": "2026-12-22T07:06:57+09:00",
+ "fetched_at": "2026-12-22T07:06:57+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

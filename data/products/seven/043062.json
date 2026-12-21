@@ -1,0 +1,49 @@
+{
+ "chain": "seven",
+ "product_id": "043062",
+ "name": "手巻おにぎり　豚味噌焼き　越後味噌使用",
+ "category": null,
+ "price_excl_tax": 198,
+ "price_incl_tax": 213.84,
+ "launch_date": "2026-12-29",
+ "launch_text": "2026年12月29日（火）以降順次発売",
+ "regions": [
+  "新潟県"
+ ],
+ "region_text": "新潟県",
+ "description": "「越後味噌」を使用した味噌たれと豚バラを炒め合わせ、中具に入れた手巻おにぎりです。",
+ "nutrition": {
+  "kcal": 206.0,
+  "protein_g": 4.6,
+  "fat_g": 3.6,
+  "carbs_g": 39.9,
+  "sugar_g": 37.6,
+  "fiber_g": 2.3,
+  "salt_g": 1.4,
+  "raw": "熱量：206kcal、たんぱく質：4.6g、脂質：3.6g、炭水化物：39.9g（糖質：37.6g、食物繊維：2.3g）、食塩相当量：1.4g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "koshinetsu": {
+   "region_text": "新潟県",
+   "regions": [
+    "新潟県"
+   ],
+   "price_excl_tax": 198,
+   "price_incl_tax": 213.84,
+   "url": "https://www.sej.co.jp/products/a/item/043062/koshinetsu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/043062/koshinetsu/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/043062/koshinetsu/"
+ ],
+ "first_seen_at": "2026-12-22T07:04:57+09:00",
+ "fetched_at": "2026-12-22T07:04:57+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

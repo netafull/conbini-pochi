@@ -1,0 +1,64 @@
+{
+ "chain": "seven",
+ "product_id": "054174",
+ "name": "ミニロール　たまご＆ハムチーズ",
+ "category": null,
+ "price_excl_tax": 278,
+ "price_incl_tax": 300.24,
+ "launch_date": "2026-12-30",
+ "launch_text": "2026年12月30日（水）以降順次発売",
+ "regions": [
+  "北海道",
+  "青森県",
+  "岩手県",
+  "宮城県",
+  "秋田県",
+  "甲信越",
+  "北陸",
+  "近畿"
+ ],
+ "region_text": "北海道、青森県、岩手県、宮城県、秋田県、甲信越、北陸、近畿",
+ "description": "コッペパンに定番具材のたまごとハム，クリームチーズソースなどを挟み、複数の味わいが楽しめる手軽に持ち運びしやすいボックスタイプのロールパンです。",
+ "nutrition": {
+  "kcal": 288.0,
+  "protein_g": 9.7,
+  "fat_g": 14.2,
+  "carbs_g": 31.1,
+  "sugar_g": 29.6,
+  "fiber_g": 1.5,
+  "salt_g": 1.4,
+  "raw": "熱量：288kcal、たんぱく質：9.7g、脂質：14.2g、炭水化物：31.1g（糖質：29.6g、食物繊維：1.5g）、食塩相当量：1.4g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "北海道、青森県、岩手県、宮城県、秋田県、甲信越、北陸、近畿",
+   "regions": [
+    "北海道",
+    "青森県",
+    "岩手県",
+    "宮城県",
+    "秋田県",
+    "甲信越",
+    "北陸",
+    "近畿"
+   ],
+   "price_excl_tax": 278,
+   "price_incl_tax": 300.24,
+   "url": "https://www.sej.co.jp/products/a/item/054174/hokkaido/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/054174/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/054174/hokkaido/"
+ ],
+ "first_seen_at": "2026-12-22T07:01:39+09:00",
+ "fetched_at": "2026-12-22T07:01:39+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

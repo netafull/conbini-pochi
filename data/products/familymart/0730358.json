@@ -1,0 +1,33 @@
+{
+ "chain": "familymart",
+ "product_id": "0730358",
+ "name": "増量　ごま油の香り！ジューシー肉シュウマイ弁当",
+ "category": "お弁当",
+ "price_excl_tax": 647,
+ "price_incl_tax": 698,
+ "launch_date": "2026-12-21",
+ "launch_text": "2026年12月21日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "12月22日（火）から12月28日（月）の1週間限定でご飯を20％増量しています。鶏肉・豚肉・玉ねぎ・ごま油などを使用した肉シュウマイを５個盛り付けたお弁当です。別添でからし、しょうゆ付きです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0730358.html",
+ "first_seen_at": "2026-12-22T07:07:19+09:00",
+ "fetched_at": "2026-12-22T07:07:19+09:00",
+ "source_list": "lastweek",
+ "list_week_start": "2026-12-15",
+ "image": null
+}

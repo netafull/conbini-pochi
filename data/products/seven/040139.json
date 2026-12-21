@@ -44,14 +44,27 @@
    "price_excl_tax": 598,
    "price_incl_tax": 645.84,
    "url": "https://www.sej.co.jp/products/a/item/040139/hokuriku/"
+  },
+  "tokai": {
+   "region_text": "茨城県、甲信越、北陸、静岡県",
+   "regions": [
+    "茨城県",
+    "甲信越",
+    "北陸",
+    "静岡県"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/040139/tokai/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/040139/hokuriku/",
  "official_urls": [
-  "https://www.sej.co.jp/products/a/item/040139/hokuriku/"
+  "https://www.sej.co.jp/products/a/item/040139/hokuriku/",
+  "https://www.sej.co.jp/products/a/item/040139/tokai/"
  ],
  "first_seen_at": "2026-11-03T07:04:07+09:00",
- "fetched_at": "2026-11-03T07:04:07+09:00",
+ "fetched_at": "2026-12-22T07:05:27+09:00",
  "source_list": "nextweek",
  "image": null
 }

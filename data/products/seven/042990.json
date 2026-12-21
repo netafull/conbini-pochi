@@ -1,0 +1,139 @@
+{
+ "chain": "seven",
+ "product_id": "042990",
+ "name": "浜田カレー",
+ "category": null,
+ "price_excl_tax": 598,
+ "price_incl_tax": 645.84,
+ "launch_date": "2027-01-01",
+ "launch_text": "2027年01月01日（金）以降順次発売",
+ "regions": [
+  "全国"
+ ],
+ "region_text": "全国",
+ "description": "野菜や果物，牛肉の旨みを加えたコク深いカレーです。",
+ "nutrition": {
+  "kcal": 656.0,
+  "protein_g": 12.4,
+  "fat_g": 26.3,
+  "carbs_g": 94.7,
+  "sugar_g": 90.1,
+  "fiber_g": 4.6,
+  "salt_g": 1.8,
+  "raw": "熱量：656kcal、たんぱく質：12.4g、脂質：26.3g、炭水化物：94.7g（糖質：90.1g、食物繊維：4.6g）、食塩相当量：1.8g"
+ },
+ "allergens": [
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/hokkaido/"
+  },
+  "tohoku": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/tohoku/"
+  },
+  "kanto": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/kanto/"
+  },
+  "hokuriku": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/hokuriku/"
+  },
+  "tokai": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/tokai/"
+  },
+  "kinki": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/kinki/"
+  },
+  "chugoku": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/chugoku/"
+  },
+  "shikoku": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/shikoku/"
+  },
+  "kyushu": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/kyushu/"
+  },
+  "okinawa": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042990/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042990/chugoku/",
+  "https://www.sej.co.jp/products/a/item/042990/hokkaido/",
+  "https://www.sej.co.jp/products/a/item/042990/hokuriku/",
+  "https://www.sej.co.jp/products/a/item/042990/kanto/",
+  "https://www.sej.co.jp/products/a/item/042990/kinki/",
+  "https://www.sej.co.jp/products/a/item/042990/kyushu/",
+  "https://www.sej.co.jp/products/a/item/042990/okinawa/",
+  "https://www.sej.co.jp/products/a/item/042990/shikoku/",
+  "https://www.sej.co.jp/products/a/item/042990/tohoku/",
+  "https://www.sej.co.jp/products/a/item/042990/tokai/"
+ ],
+ "first_seen_at": "2026-12-22T07:01:21+09:00",
+ "fetched_at": "2026-12-22T07:01:21+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

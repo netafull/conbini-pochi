@@ -1,0 +1,196 @@
+{
+ "chain": "seven",
+ "product_id": "042166",
+ "name": "紅しゃけおむすび",
+ "category": null,
+ "price_excl_tax": 198,
+ "price_incl_tax": 213.84,
+ "launch_date": "2026-12-29",
+ "launch_text": "2026年12月29日（火）以降順次発売",
+ "regions": [
+  "埼玉県",
+  "千葉県",
+  "東京都",
+  "神奈川県",
+  "新潟県",
+  "北陸",
+  "静岡県",
+  "近畿",
+  "島根県",
+  "広島県",
+  "山口県",
+  "九州"
+ ],
+ "region_text": "埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、静岡県、近畿、島根県、広島県、山口県、九州",
+ "description": "新年の始まりに向けた、おみくじのついたおむすびです。だし飯に旨味の強い紅鮭と風味豊かな金ごまを混ぜ合わせた食べ進みの良い味わいです。",
+ "nutrition": {
+  "kcal": 188.0,
+  "protein_g": 4.8,
+  "fat_g": 2.7,
+  "carbs_g": 36.8,
+  "sugar_g": 35.2,
+  "fiber_g": 1.6,
+  "salt_g": 1.4,
+  "raw": "熱量：188kcal、たんぱく質：4.8g、脂質：2.7g、炭水化物：36.8g（糖質：35.2g、食物繊維：1.6g）、食塩相当量：1.4g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kanto": {
+   "region_text": "埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、静岡県、近畿、島根県、広島県、山口県、九州",
+   "regions": [
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "新潟県",
+    "北陸",
+    "静岡県",
+    "近畿",
+    "島根県",
+    "広島県",
+    "山口県",
+    "九州"
+   ],
+   "price_excl_tax": 198,
+   "price_incl_tax": 213.84,
+   "url": "https://www.sej.co.jp/products/a/item/042166/kanto/"
+  },
+  "koshinetsu": {
+   "region_text": "埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、静岡県、近畿、島根県、広島県、山口県、九州",
+   "regions": [
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "新潟県",
+    "北陸",
+    "静岡県",
+    "近畿",
+    "島根県",
+    "広島県",
+    "山口県",
+    "九州"
+   ],
+   "price_excl_tax": 198,
+   "price_incl_tax": 213.84,
+   "url": "https://www.sej.co.jp/products/a/item/042166/koshinetsu/"
+  },
+  "hokuriku": {
+   "region_text": "埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、静岡県、近畿、島根県、広島県、山口県、九州",
+   "regions": [
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "新潟県",
+    "北陸",
+    "静岡県",
+    "近畿",
+    "島根県",
+    "広島県",
+    "山口県",
+    "九州"
+   ],
+   "price_excl_tax": 198,
+   "price_incl_tax": 213.84,
+   "url": "https://www.sej.co.jp/products/a/item/042166/hokuriku/"
+  },
+  "tokai": {
+   "region_text": "埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、静岡県、近畿、島根県、広島県、山口県、九州",
+   "regions": [
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "新潟県",
+    "北陸",
+    "静岡県",
+    "近畿",
+    "島根県",
+    "広島県",
+    "山口県",
+    "九州"
+   ],
+   "price_excl_tax": 198,
+   "price_incl_tax": 213.84,
+   "url": "https://www.sej.co.jp/products/a/item/042166/tokai/"
+  },
+  "kinki": {
+   "region_text": "埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、静岡県、近畿、島根県、広島県、山口県、九州",
+   "regions": [
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "新潟県",
+    "北陸",
+    "静岡県",
+    "近畿",
+    "島根県",
+    "広島県",
+    "山口県",
+    "九州"
+   ],
+   "price_excl_tax": 198,
+   "price_incl_tax": 213.84,
+   "url": "https://www.sej.co.jp/products/a/item/042166/kinki/"
+  },
+  "chugoku": {
+   "region_text": "埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、静岡県、近畿、島根県、広島県、山口県、九州",
+   "regions": [
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "新潟県",
+    "北陸",
+    "静岡県",
+    "近畿",
+    "島根県",
+    "広島県",
+    "山口県",
+    "九州"
+   ],
+   "price_excl_tax": 198,
+   "price_incl_tax": 213.84,
+   "url": "https://www.sej.co.jp/products/a/item/042166/chugoku/"
+  },
+  "kyushu": {
+   "region_text": "埼玉県、千葉県、東京都、神奈川県、新潟県、北陸、静岡県、近畿、島根県、広島県、山口県、九州",
+   "regions": [
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "新潟県",
+    "北陸",
+    "静岡県",
+    "近畿",
+    "島根県",
+    "広島県",
+    "山口県",
+    "九州"
+   ],
+   "price_excl_tax": 198,
+   "price_incl_tax": 213.84,
+   "url": "https://www.sej.co.jp/products/a/item/042166/kyushu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042166/kanto/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042166/chugoku/",
+  "https://www.sej.co.jp/products/a/item/042166/hokuriku/",
+  "https://www.sej.co.jp/products/a/item/042166/kanto/",
+  "https://www.sej.co.jp/products/a/item/042166/kinki/",
+  "https://www.sej.co.jp/products/a/item/042166/koshinetsu/",
+  "https://www.sej.co.jp/products/a/item/042166/kyushu/",
+  "https://www.sej.co.jp/products/a/item/042166/tokai/"
+ ],
+ "first_seen_at": "2026-12-22T07:04:39+09:00",
+ "fetched_at": "2026-12-22T07:04:39+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

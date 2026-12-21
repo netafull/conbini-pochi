@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "092196",
+ "name": "大盛り！コク旨背脂の豚骨醤油ラーメン",
+ "category": null,
+ "price_excl_tax": 740,
+ "price_incl_tax": 799.2,
+ "launch_date": "2026-12-30",
+ "launch_text": "2026年12月30日（水）以降順次発売",
+ "regions": [
+  "北海道"
+ ],
+ "region_text": "北海道",
+ "description": "豚骨の香りと濃厚なコクを感じられる濃いめのスープに太麺、背脂を組み合わせた、ずっしりと食べ応えのあるボリュームの大盛り豚骨醤油ラーメンです",
+ "nutrition": {
+  "kcal": 858.0,
+  "protein_g": 39.4,
+  "fat_g": 29.2,
+  "carbs_g": 113.0,
+  "sugar_g": 105.7,
+  "fiber_g": 7.3,
+  "salt_g": 13.1,
+  "raw": "熱量：858kcal、たんぱく質：39.4g、脂質：29.2g、炭水化物：113.0g（糖質：105.7g、食物繊維：7.3g）、食塩相当量：13.1g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 740,
+   "price_incl_tax": 799.2,
+   "url": "https://www.sej.co.jp/products/a/item/092196/hokkaido/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/092196/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/092196/hokkaido/"
+ ],
+ "first_seen_at": "2026-12-22T07:01:45+09:00",
+ "fetched_at": "2026-12-22T07:01:45+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

@@ -1,0 +1,64 @@
+{
+ "chain": "seven",
+ "product_id": "290285",
+ "name": "７プレミアム　食卓にそのままフォカッチャ　１個入",
+ "category": null,
+ "price_excl_tax": 128,
+ "price_incl_tax": 138.24,
+ "launch_date": "2026-12-29",
+ "launch_text": "2026年12月29日（火）以降順次発売",
+ "regions": [
+  "東北",
+  "関東",
+  "甲信越",
+  "北陸",
+  "東海",
+  "近畿",
+  "中国",
+  "四国"
+ ],
+ "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国",
+ "description": "オリーブオイルと湯種でしっとりとした食感に仕上げた生地にマーガリンチップを折り込み、程よい塩味でそのままでもおかずと一緒でもおいしく食べられるフォカッチャです。",
+ "nutrition": {
+  "kcal": 279.0,
+  "protein_g": 7.7,
+  "fat_g": 11.5,
+  "carbs_g": 37.4,
+  "sugar_g": 35.0,
+  "fiber_g": 2.4,
+  "salt_g": 1.2,
+  "raw": "熱量：279kcal、たんぱく質：7.7g、脂質：11.5g、炭水化物：37.4g（糖質：35.0g、食物繊維：2.4g）、食塩相当量：1.2g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "shikoku": {
+   "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "中国",
+    "四国"
+   ],
+   "price_excl_tax": 128,
+   "price_incl_tax": 138.24,
+   "url": "https://www.sej.co.jp/products/a/item/290285/shikoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/290285/shikoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/290285/shikoku/"
+ ],
+ "first_seen_at": "2026-12-22T07:06:21+09:00",
+ "fetched_at": "2026-12-22T07:06:21+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

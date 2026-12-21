@@ -1,0 +1,174 @@
+{
+ "chain": "seven",
+ "product_id": "290078",
+ "name": "７プレミアム　ポテトチーズパン　２個入",
+ "category": null,
+ "price_excl_tax": 158,
+ "price_incl_tax": 170.64,
+ "launch_date": "2026-12-29",
+ "launch_text": "2026年12月29日（火）以降順次発売",
+ "regions": [
+  "東北",
+  "関東",
+  "甲信越",
+  "北陸",
+  "東海",
+  "近畿",
+  "中国",
+  "四国",
+  "九州"
+ ],
+ "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+ "description": "しっとりもっちりとした生地でジャガイモフィリングを包み、チーズソースをトッピングして焼き上げた惣菜パン２個入です。",
+ "nutrition": {
+  "kcal": 150.0,
+  "protein_g": 3.2,
+  "fat_g": 6.9,
+  "carbs_g": 19.3,
+  "sugar_g": 18.4,
+  "fiber_g": 0.9,
+  "salt_g": 0.9,
+  "raw": "熱量：150kcal、たんぱく質：3.2g、脂質：6.9g、炭水化物：19.3g（糖質：18.4g、食物繊維：0.9g）、食塩相当量：0.9g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "tohoku": {
+   "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "中国",
+    "四国",
+    "九州"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/290078/tohoku/"
+  },
+  "kanto": {
+   "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "中国",
+    "四国",
+    "九州"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/290078/kanto/"
+  },
+  "hokuriku": {
+   "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "中国",
+    "四国",
+    "九州"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/290078/hokuriku/"
+  },
+  "kinki": {
+   "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "中国",
+    "四国",
+    "九州"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/290078/kinki/"
+  },
+  "chugoku": {
+   "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "中国",
+    "四国",
+    "九州"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/290078/chugoku/"
+  },
+  "shikoku": {
+   "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "中国",
+    "四国",
+    "九州"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/290078/shikoku/"
+  },
+  "kyushu": {
+   "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "中国",
+    "四国",
+    "九州"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/290078/kyushu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/290078/tohoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/290078/chugoku/",
+  "https://www.sej.co.jp/products/a/item/290078/hokuriku/",
+  "https://www.sej.co.jp/products/a/item/290078/kanto/",
+  "https://www.sej.co.jp/products/a/item/290078/kinki/",
+  "https://www.sej.co.jp/products/a/item/290078/kyushu/",
+  "https://www.sej.co.jp/products/a/item/290078/shikoku/",
+  "https://www.sej.co.jp/products/a/item/290078/tohoku/"
+ ],
+ "first_seen_at": "2026-12-22T07:02:34+09:00",
+ "fetched_at": "2026-12-22T07:02:34+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

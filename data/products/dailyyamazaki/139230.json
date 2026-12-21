@@ -1,0 +1,22 @@
+{
+ "chain": "dailyyamazaki",
+ "product_id": "139230",
+ "name": "ポテトサラダサンド",
+ "category": "サンド",
+ "price_excl_tax": 324,
+ "price_incl_tax": 349,
+ "launch_date": "2026-12-22",
+ "launch_text": "12月22日（火）発売の新商品",
+ "regions": null,
+ "region_text": null,
+ "description": "大きめにカットしたじゃがいもの食感と、甘みが感じられるポテトサラダをたっぷり挟んだ重量感あるサンドイッチです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.daily-yamazaki.jp/new/",
+ "first_seen_at": "2026-12-22T07:07:37+09:00",
+ "fetched_at": "2026-12-22T07:07:37+09:00",
+ "source_list": "new",
+ "image": null
+}
