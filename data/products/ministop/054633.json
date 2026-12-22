@@ -1,0 +1,22 @@
+{
+ "chain": "ministop",
+ "product_id": "054633",
+ "name": "グリルチキン&ジャンバラヤ",
+ "category": "おにぎり",
+ "price_excl_tax": 218,
+ "price_incl_tax": 235.44,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日",
+ "regions": null,
+ "region_text": "全国",
+ "description": "ジャンバラヤにスパイシーなグリルチキンとホットチリソースをトッピングした、食べ応えのあるおにぎりです。温めるとよりおいしくお召し上がりいただけます。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.ministop.co.jp/syohin/products/detail054633.html",
+ "first_seen_at": "2026-12-23T07:01:25+09:00",
+ "fetched_at": "2026-12-23T07:01:25+09:00",
+ "source_list": "recommend",
+ "image": null
+}

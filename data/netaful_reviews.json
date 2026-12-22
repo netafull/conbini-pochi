@@ -2,6 +2,18 @@
  "articles": {
   "familymart": [
    {
+    "date": "2026-12-22T09:30:00",
+    "id": 220191,
+    "link": "https://netaful.jp/conbini-meshi/0220191.html",
+    "product_name": "大きな生コッペパン（フィッシュフライ）",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/famima-koppe-fish-006-485x364.jpg",
+     "width": 485
+    },
+    "title": "【ファミマ】「大きな生コッペパン（フィッシュフライ）」白身魚フライ2枚ともちっとパンで食べごたえあり"
+   },
+   {
     "date": "2026-12-12T15:30:00",
     "id": 219042,
     "link": "https://netaful.jp/conbini-meshi/0219042.html",
@@ -12322,7 +12334,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-22T07:07:49+09:00",
+ "fetched_at": "2026-12-23T07:01:42+09:00",
  "matches": {
   "familymart-0412018": [
    210488
@@ -12341,6 +12353,9 @@
   ],
   "familymart-1522617": [
    209948
+  ],
+  "familymart-1523263": [
+   220191
   ],
   "familymart-1537505": [
    210317
