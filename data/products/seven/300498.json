@@ -87,16 +87,52 @@
    "price_excl_tax": 158,
    "price_incl_tax": 170.64,
    "url": "https://www.sej.co.jp/products/a/item/300498/kinki/"
+  },
+  "chugoku": {
+   "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "中国",
+    "四国",
+    "九州"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/300498/chugoku/"
+  },
+  "kyushu": {
+   "region_text": "東北、関東、甲信越、北陸、東海、近畿、中国、四国、九州",
+   "regions": [
+    "東北",
+    "関東",
+    "甲信越",
+    "北陸",
+    "東海",
+    "近畿",
+    "中国",
+    "四国",
+    "九州"
+   ],
+   "price_excl_tax": 158,
+   "price_incl_tax": 170.64,
+   "url": "https://www.sej.co.jp/products/a/item/300498/kyushu/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/300498/tohoku/",
  "official_urls": [
+  "https://www.sej.co.jp/products/a/item/300498/chugoku/",
   "https://www.sej.co.jp/products/a/item/300498/hokuriku/",
   "https://www.sej.co.jp/products/a/item/300498/kinki/",
+  "https://www.sej.co.jp/products/a/item/300498/kyushu/",
   "https://www.sej.co.jp/products/a/item/300498/tohoku/"
  ],
  "first_seen_at": "2026-12-22T07:02:53+09:00",
- "fetched_at": "2026-12-22T07:02:53+09:00",
+ "fetched_at": "2026-12-24T07:00:50+09:00",
  "source_list": "nextweek",
  "image": null
 }

@@ -5676,6 +5676,18 @@
   ],
   "seven": [
    {
+    "date": "2026-12-23T12:40:00",
+    "id": 220328,
+    "link": "https://netaful.jp/seven-eleven/0220328.html",
+    "product_name": "7プレミアム オニオングラタン味ヌードル",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/711-onigura-cup-004-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「7プレミアム オニオングラタン味ヌードル」181円！どろっと濃厚を想像したらやさしいオニオンスープに麺だった"
+   },
+   {
     "date": "2026-12-20T14:30:00",
     "id": 220006,
     "link": "https://netaful.jp/seven-eleven/0220006.html",
@@ -12334,7 +12346,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-23T07:01:42+09:00",
+ "fetched_at": "2026-12-24T07:02:16+09:00",
  "matches": {
   "familymart-0412018": [
    210488

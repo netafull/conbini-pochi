@@ -117,6 +117,15 @@
    "price_excl_tax": 598,
    "price_incl_tax": 645.84,
    "url": "https://www.sej.co.jp/products/a/item/042990/okinawa/"
+  },
+  "koshinetsu": {
+   "region_text": "全国",
+   "regions": [
+    "全国"
+   ],
+   "price_excl_tax": 598,
+   "price_incl_tax": 645.84,
+   "url": "https://www.sej.co.jp/products/a/item/042990/koshinetsu/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/042990/hokkaido/",
@@ -126,6 +135,7 @@
   "https://www.sej.co.jp/products/a/item/042990/hokuriku/",
   "https://www.sej.co.jp/products/a/item/042990/kanto/",
   "https://www.sej.co.jp/products/a/item/042990/kinki/",
+  "https://www.sej.co.jp/products/a/item/042990/koshinetsu/",
   "https://www.sej.co.jp/products/a/item/042990/kyushu/",
   "https://www.sej.co.jp/products/a/item/042990/okinawa/",
   "https://www.sej.co.jp/products/a/item/042990/shikoku/",
@@ -133,7 +143,7 @@
   "https://www.sej.co.jp/products/a/item/042990/tokai/"
  ],
  "first_seen_at": "2026-12-22T07:01:21+09:00",
- "fetched_at": "2026-12-22T07:01:21+09:00",
+ "fetched_at": "2026-12-24T07:00:32+09:00",
  "source_list": "nextweek",
  "image": null
 }

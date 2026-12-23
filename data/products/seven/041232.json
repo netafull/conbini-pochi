@@ -1,0 +1,52 @@
+{
+ "chain": "seven",
+ "product_id": "041232",
+ "name": "鶏唐揚げマヨネーズ巻５巻",
+ "category": null,
+ "price_excl_tax": 490,
+ "price_incl_tax": 529.2,
+ "launch_date": "2026-12-22",
+ "launch_text": "2026年12月22日（火）以降順次発売",
+ "regions": [
+  "東北",
+  "九州"
+ ],
+ "region_text": "東北、九州",
+ "description": "食べ応えのある鶏唐揚げをコクのあるマヨネーズで味付けした、巻き寿司の詰合せです。",
+ "nutrition": {
+  "kcal": 603.0,
+  "protein_g": 12.5,
+  "fat_g": 24.6,
+  "carbs_g": 84.7,
+  "sugar_g": 81.1,
+  "fiber_g": 3.6,
+  "salt_g": 4.7,
+  "raw": "熱量：603kcal、たんぱく質：12.5g、脂質：24.6g、炭水化物：84.7g（糖質：81.1g、食物繊維：3.6g）、食塩相当量：4.7g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kyushu": {
+   "region_text": "東北、九州",
+   "regions": [
+    "東北",
+    "九州"
+   ],
+   "price_excl_tax": 490,
+   "price_incl_tax": 529.2,
+   "url": "https://www.sej.co.jp/products/a/item/041232/kyushu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/041232/kyushu/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/041232/kyushu/"
+ ],
+ "first_seen_at": "2026-12-24T07:00:26+09:00",
+ "fetched_at": "2026-12-24T07:00:26+09:00",
+ "source_list": "thisweek",
+ "image": null
+}
