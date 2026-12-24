@@ -14,26 +14,26 @@
   },
   "112568": {
    "kinki": {
-    "checked_at": "2026-12-24T07:01:14+09:00",
+    "checked_at": "2026-12-25T07:00:45+09:00",
     "reason": "blacklist_or_empty",
     "url": "/products/a/item/112568/kinki/"
    },
    "tohoku": {
-    "checked_at": "2026-12-24T07:01:09+09:00",
+    "checked_at": "2026-12-25T07:00:38+09:00",
     "reason": "blacklist_or_empty",
     "url": "/products/a/item/112568/tohoku/"
    }
   },
   "450243": {
    "okinawa": {
-    "checked_at": "2026-12-24T07:01:44+09:00",
+    "checked_at": "2026-12-25T07:01:14+09:00",
     "reason": "blacklist_or_empty",
     "url": "/products/a/item/450243/okinawa/"
    }
   },
   "480082": {
    "okinawa": {
-    "checked_at": "2026-12-24T07:01:39+09:00",
+    "checked_at": "2026-12-25T07:01:08+09:00",
     "reason": "blacklist_or_empty",
     "url": "/products/a/item/480082/okinawa/"
    }

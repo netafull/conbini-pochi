@@ -1,0 +1,72 @@
+{
+ "chain": "seven",
+ "product_id": "303262",
+ "name": "もちっとリングシュガードーナツ３個入り",
+ "category": null,
+ "price_excl_tax": 268,
+ "price_incl_tax": 289.44,
+ "launch_date": "2026-12-29",
+ "launch_text": "2026年12月29日（火）以降順次発売",
+ "regions": [
+  "福島県",
+  "群馬県",
+  "埼玉県",
+  "千葉県",
+  "東京都",
+  "神奈川県",
+  "北陸",
+  "岐阜県",
+  "愛知県",
+  "三重県",
+  "中国",
+  "四国"
+ ],
+ "region_text": "福島県、群馬県、埼玉県、千葉県、東京都、神奈川県、北陸、岐阜県、愛知県、三重県、中国、四国",
+ "description": "もちっとした食感のドーナツの３個入りです。シュガーをまぶしたシンプルな仕立てです。",
+ "nutrition": {
+  "kcal": 265.0,
+  "protein_g": 1.4,
+  "fat_g": 18.6,
+  "carbs_g": 23.2,
+  "sugar_g": 22.8,
+  "fiber_g": 0.4,
+  "salt_g": 0.51,
+  "raw": "熱量：265kcal、たんぱく質：1.4g、脂質：18.6g、炭水化物：23.2g（糖質：22.8g、食物繊維：0.4g）、食塩相当量：0.51g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "chugoku": {
+   "region_text": "福島県、群馬県、埼玉県、千葉県、東京都、神奈川県、北陸、岐阜県、愛知県、三重県、中国、四国",
+   "regions": [
+    "福島県",
+    "群馬県",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "北陸",
+    "岐阜県",
+    "愛知県",
+    "三重県",
+    "中国",
+    "四国"
+   ],
+   "price_excl_tax": 268,
+   "price_incl_tax": 289.44,
+   "url": "https://www.sej.co.jp/products/a/item/303262/chugoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/303262/chugoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/303262/chugoku/"
+ ],
+ "first_seen_at": "2026-12-25T07:01:02+09:00",
+ "fetched_at": "2026-12-25T07:01:02+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

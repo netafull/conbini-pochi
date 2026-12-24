@@ -76,15 +76,35 @@
    "price_excl_tax": 360,
    "price_incl_tax": 388.8,
    "url": "https://www.sej.co.jp/products/a/item/115704/hokuriku/"
+  },
+  "kanto": {
+   "region_text": "茨城県、埼玉県、千葉県、東京都、神奈川県、石川県、福井県、岐阜県、愛知県、三重県、近畿",
+   "regions": [
+    "茨城県",
+    "埼玉県",
+    "千葉県",
+    "東京都",
+    "神奈川県",
+    "石川県",
+    "福井県",
+    "岐阜県",
+    "愛知県",
+    "三重県",
+    "近畿"
+   ],
+   "price_excl_tax": 360,
+   "price_incl_tax": 388.8,
+   "url": "https://www.sej.co.jp/products/a/item/115704/kanto/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/115704/kinki/",
  "official_urls": [
   "https://www.sej.co.jp/products/a/item/115704/hokuriku/",
+  "https://www.sej.co.jp/products/a/item/115704/kanto/",
   "https://www.sej.co.jp/products/a/item/115704/kinki/"
  ],
  "first_seen_at": "2026-12-22T07:05:45+09:00",
- "fetched_at": "2026-12-24T07:01:20+09:00",
+ "fetched_at": "2026-12-25T07:00:50+09:00",
  "source_list": "nextweek",
  "image": null
 }
