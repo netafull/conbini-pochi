@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://conbini.netaful.jp/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://conbini.netaful.jp/weeks/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://conbini.netaful.jp/chains/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://conbini.netaful.jp/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/weeks/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/chains/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://conbini.netaful.jp/ranking/</loc></url>
 <url><loc>https://conbini.netaful.jp/chains/seven/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://conbini.netaful.jp/chains/familymart/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://conbini.netaful.jp/chains/lawson/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://conbini.netaful.jp/chains/familymart/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/chains/lawson/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://conbini.netaful.jp/chains/dailyyamazaki/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://conbini.netaful.jp/chains/ministop/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://conbini.netaful.jp/chains/seicomart/</loc><lastmod>2026-12-21</lastmod></url>
@@ -26,8 +26,8 @@
 <url><loc>https://conbini.netaful.jp/weeks/2026-11-30/</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://conbini.netaful.jp/weeks/2026-12-07/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://conbini.netaful.jp/weeks/2026-12-14/</loc><lastmod>2026-12-22</lastmod></url>
-<url><loc>https://conbini.netaful.jp/weeks/2026-12-21/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://conbini.netaful.jp/weeks/2026-12-28/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://conbini.netaful.jp/weeks/2026-12-21/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/weeks/2026-12-28/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://conbini.netaful.jp/weeks/2027-01-04/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seven-040043.html</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/seven-040061.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -1332,6 +1332,7 @@
 <url><loc>https://conbini.netaful.jp/items/familymart-4722564.html</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/familymart-4722748.html</loc><lastmod>2026-11-07</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/familymart-4722922.html</loc><lastmod>2026-09-25</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/familymart-4724650.html</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/familymart-4725763.html</loc><lastmod>2026-10-10</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/familymart-4726692.html</loc><lastmod>2026-10-24</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/familymart-4726852.html</loc><lastmod>2026-10-03</lastmod></url>
@@ -1961,6 +1962,18 @@
 <url><loc>https://conbini.netaful.jp/items/lawson-1535604.html</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/lawson-1535605.html</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/lawson-1535606.html</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535894.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535895.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535896.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535897.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535898.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535899.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535900.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535901.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535902.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535903.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535904.html</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://conbini.netaful.jp/items/lawson-1535905.html</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/dailyyamazaki-125891.html</loc><lastmod>2026-10-16</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/dailyyamazaki-125933.html</loc><lastmod>2026-10-16</lastmod></url>
 <url><loc>https://conbini.netaful.jp/items/dailyyamazaki-125948.html</loc><lastmod>2026-10-16</lastmod></url>
