@@ -5676,6 +5676,18 @@
   ],
   "seven": [
    {
+    "date": "2026-12-26T14:30:00",
+    "id": 220648,
+    "link": "https://netaful.jp/seven-eleven/0220648.html",
+    "product_name": "7プレミアム 仙台辛味噌ラーメン",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/711-sendai-karamiso-ramen-004-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「7プレミアム 仙台辛味噌ラーメン」濃厚でピリ辛なスープがもっちり麺に絡んで辛旨ぞ！"
+   },
+   {
     "date": "2026-12-23T12:40:00",
     "id": 220328,
     "link": "https://netaful.jp/seven-eleven/0220328.html",
@@ -12346,7 +12358,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-26T07:02:02+09:00",
+ "fetched_at": "2026-12-27T07:01:25+09:00",
  "matches": {
   "familymart-0412018": [
    210488
