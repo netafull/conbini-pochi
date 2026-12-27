@@ -5676,6 +5676,18 @@
   ],
   "seven": [
    {
+    "date": "2026-12-27T12:30:00",
+    "id": 220727,
+    "link": "https://netaful.jp/seven-eleven/0220727.html",
+    "product_name": "7Pレーズン蒸しパン",
+    "thumb": {
+     "height": 364,
+     "url": "https://netaful.jp/wp-content/uploads/2026/12/711-mushipan-005-485x364.jpg",
+     "width": 485
+    },
+    "title": "【セブン】「7Pレーズン蒸しパン」袋止めシールが付くほど大きくて一度で食べきれなかった"
+   },
+   {
     "date": "2026-12-26T14:30:00",
     "id": 220648,
     "link": "https://netaful.jp/seven-eleven/0220648.html",
@@ -12358,7 +12370,7 @@
   ]
  },
  "errors": [],
- "fetched_at": "2026-12-27T07:01:25+09:00",
+ "fetched_at": "2026-12-28T07:01:59+09:00",
  "matches": {
   "familymart-0412018": [
    210488

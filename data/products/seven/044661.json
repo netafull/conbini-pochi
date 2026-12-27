@@ -57,14 +57,35 @@
    "price_excl_tax": 620,
    "price_incl_tax": 669.6,
    "url": "https://www.sej.co.jp/products/a/item/044661/shikoku/"
+  },
+  "kinki": {
+   "region_text": "関東、新潟県、北陸、岐阜県、愛知県、三重県、近畿、鳥取県、島根県、岡山県、広島県、四国",
+   "regions": [
+    "関東",
+    "新潟県",
+    "北陸",
+    "岐阜県",
+    "愛知県",
+    "三重県",
+    "近畿",
+    "鳥取県",
+    "島根県",
+    "岡山県",
+    "広島県",
+    "四国"
+   ],
+   "price_excl_tax": 620,
+   "price_incl_tax": 669.6,
+   "url": "https://www.sej.co.jp/products/a/item/044661/kinki/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/044661/shikoku/",
  "official_urls": [
+  "https://www.sej.co.jp/products/a/item/044661/kinki/",
   "https://www.sej.co.jp/products/a/item/044661/shikoku/"
  ],
  "first_seen_at": "2026-09-25T20:42:12+09:00",
- "fetched_at": "2026-09-25T20:42:12+09:00",
+ "fetched_at": "2026-12-28T07:00:33+09:00",
  "source_list": "thisweek",
  "image": null
 }
