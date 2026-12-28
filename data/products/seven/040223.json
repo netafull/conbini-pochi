@@ -1,0 +1,49 @@
+{
+ "chain": "seven",
+ "product_id": "040223",
+ "name": "炙り焼き鯖のだし飯弁当",
+ "category": null,
+ "price_excl_tax": 450,
+ "price_incl_tax": 486,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年01月05日（火）以降順次発売",
+ "regions": [
+  "近畿"
+ ],
+ "region_text": "近畿",
+ "description": "だし飯に高菜と明太子をのせ、焼き鯖と煮物が入ったお弁当です。",
+ "nutrition": {
+  "kcal": 353.0,
+  "protein_g": 10.5,
+  "fat_g": 5.9,
+  "carbs_g": 65.0,
+  "sugar_g": 63.9,
+  "fiber_g": 1.1,
+  "salt_g": 2.4,
+  "raw": "熱量：353kcal、たんぱく質：10.5g、脂質：5.9g、炭水化物：65.0g（糖質：63.9g、食物繊維：1.1g）、食塩相当量：2.4g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "近畿",
+   "regions": [
+    "近畿"
+   ],
+   "price_excl_tax": 450,
+   "price_incl_tax": 486,
+   "url": "https://www.sej.co.jp/products/a/item/040223/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/040223/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/040223/kinki/"
+ ],
+ "first_seen_at": "2026-12-29T07:05:45+09:00",
+ "fetched_at": "2026-12-29T07:05:45+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

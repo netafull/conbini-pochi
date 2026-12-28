@@ -1,0 +1,55 @@
+{
+ "chain": "seven",
+ "product_id": "042976",
+ "name": "真あじ一夜干し御飯（もち麦）",
+ "category": null,
+ "price_excl_tax": 430,
+ "price_incl_tax": 464.4,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年01月05日（火）以降順次発売",
+ "regions": [
+  "茨城県",
+  "栃木県",
+  "群馬県",
+  "埼玉県"
+ ],
+ "region_text": "茨城県、栃木県、群馬県、埼玉県",
+ "description": "旨味のある真あじ一夜干しのほぐし身を盛付けた御飯です。",
+ "nutrition": {
+  "kcal": 273.0,
+  "protein_g": 12.5,
+  "fat_g": 2.6,
+  "carbs_g": 52.3,
+  "sugar_g": 47.7,
+  "fiber_g": 4.6,
+  "salt_g": 2.4,
+  "raw": "熱量：273kcal、たんぱく質：12.5g、脂質：2.6g、炭水化物：52.3g（糖質：47.7g、食物繊維：4.6g）、食塩相当量：2.4g"
+ },
+ "allergens": [
+  "卵",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kanto": {
+   "region_text": "茨城県、栃木県、群馬県、埼玉県",
+   "regions": [
+    "茨城県",
+    "栃木県",
+    "群馬県",
+    "埼玉県"
+   ],
+   "price_excl_tax": 430,
+   "price_incl_tax": 464.4,
+   "url": "https://www.sej.co.jp/products/a/item/042976/kanto/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/042976/kanto/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/042976/kanto/"
+ ],
+ "first_seen_at": "2026-12-29T07:04:33+09:00",
+ "fetched_at": "2026-12-29T07:04:33+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

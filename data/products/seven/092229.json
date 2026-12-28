@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "092229",
+ "name": "焦がしチーズのカルボナーラ",
+ "category": null,
+ "price_excl_tax": 580,
+ "price_incl_tax": 626.4,
+ "launch_date": "2027-01-06",
+ "launch_text": "2027年01月06日（水）以降順次発売",
+ "regions": [
+  "沖縄"
+ ],
+ "region_text": "沖縄",
+ "description": "卵やチーズのコクが感じられるカルボナーラです。",
+ "nutrition": {
+  "kcal": 747.0,
+  "protein_g": 25.7,
+  "fat_g": 39.0,
+  "carbs_g": 75.3,
+  "sugar_g": 71.5,
+  "fiber_g": 3.8,
+  "salt_g": 4.6,
+  "raw": "熱量：747kcal、たんぱく質：25.7g、脂質：39.0g、炭水化物：75.3g（糖質：71.5g、食物繊維：3.8g）、食塩相当量：4.6g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "okinawa": {
+   "region_text": "沖縄",
+   "regions": [
+    "沖縄"
+   ],
+   "price_excl_tax": 580,
+   "price_incl_tax": 626.4,
+   "url": "https://www.sej.co.jp/products/a/item/092229/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/092229/okinawa/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/092229/okinawa/"
+ ],
+ "first_seen_at": "2026-12-29T07:07:09+09:00",
+ "fetched_at": "2026-12-29T07:07:09+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

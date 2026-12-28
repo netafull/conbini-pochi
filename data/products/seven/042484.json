@@ -84,16 +84,33 @@
    "price_excl_tax": 205,
    "price_incl_tax": 221.4,
    "url": "https://www.sej.co.jp/products/a/item/042484/kinki/"
+  },
+  "koshinetsu": {
+   "region_text": "関東、長野県、岐阜県、愛知県、三重県、島根県、広島県、山口県",
+   "regions": [
+    "関東",
+    "長野県",
+    "岐阜県",
+    "愛知県",
+    "三重県",
+    "島根県",
+    "広島県",
+    "山口県"
+   ],
+   "price_excl_tax": 205,
+   "price_incl_tax": 221.4,
+   "url": "https://www.sej.co.jp/products/a/item/042484/koshinetsu/"
   }
  },
  "official_url": "https://www.sej.co.jp/products/a/item/042484/hokuriku/",
  "official_urls": [
   "https://www.sej.co.jp/products/a/item/042484/hokuriku/",
   "https://www.sej.co.jp/products/a/item/042484/kinki/",
+  "https://www.sej.co.jp/products/a/item/042484/koshinetsu/",
   "https://www.sej.co.jp/products/a/item/042484/tokai/"
  ],
  "first_seen_at": "2026-09-25T20:40:18+09:00",
- "fetched_at": "2026-09-25T20:40:18+09:00",
+ "fetched_at": "2026-12-29T07:04:44+09:00",
  "source_list": "thisweek",
  "image": null
 }

@@ -1,0 +1,91 @@
+{
+ "chain": "seven",
+ "product_id": "043138",
+ "name": "新潟県産コシヒカリおむすび　生たらこ",
+ "category": null,
+ "price_excl_tax": 248,
+ "price_incl_tax": 267.84,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年01月05日（火）以降順次発売",
+ "regions": [
+  "関東",
+  "山梨県",
+  "北陸",
+  "東海"
+ ],
+ "region_text": "関東、山梨県、北陸、東海",
+ "description": "旨みの強い熟成生たらこを中具にしたおむすびです。",
+ "nutrition": {
+  "kcal": 175.0,
+  "protein_g": 4.8,
+  "fat_g": 0.8,
+  "carbs_g": 37.8,
+  "sugar_g": 36.3,
+  "fiber_g": 1.5,
+  "salt_g": 1.6,
+  "raw": "熱量：175kcal、たんぱく質：4.8g、脂質：0.8g、炭水化物：37.8g（糖質：36.3g、食物繊維：1.5g）、食塩相当量：1.6g"
+ },
+ "allergens": [],
+ "spec": null,
+ "variants": {
+  "kanto": {
+   "region_text": "関東、山梨県、北陸、東海",
+   "regions": [
+    "関東",
+    "山梨県",
+    "北陸",
+    "東海"
+   ],
+   "price_excl_tax": 248,
+   "price_incl_tax": 267.84,
+   "url": "https://www.sej.co.jp/products/a/item/043138/kanto/"
+  },
+  "koshinetsu": {
+   "region_text": "関東、山梨県、北陸、東海",
+   "regions": [
+    "関東",
+    "山梨県",
+    "北陸",
+    "東海"
+   ],
+   "price_excl_tax": 248,
+   "price_incl_tax": 267.84,
+   "url": "https://www.sej.co.jp/products/a/item/043138/koshinetsu/"
+  },
+  "hokuriku": {
+   "region_text": "関東、山梨県、北陸、東海",
+   "regions": [
+    "関東",
+    "山梨県",
+    "北陸",
+    "東海"
+   ],
+   "price_excl_tax": 248,
+   "price_incl_tax": 267.84,
+   "url": "https://www.sej.co.jp/products/a/item/043138/hokuriku/"
+  },
+  "tokai": {
+   "region_text": "関東、山梨県、北陸、東海",
+   "regions": [
+    "関東",
+    "山梨県",
+    "北陸",
+    "東海"
+   ],
+   "price_excl_tax": 248,
+   "price_incl_tax": 267.84,
+   "url": "https://www.sej.co.jp/products/a/item/043138/tokai/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/043138/kanto/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/043138/hokuriku/",
+  "https://www.sej.co.jp/products/a/item/043138/kanto/",
+  "https://www.sej.co.jp/products/a/item/043138/koshinetsu/",
+  "https://www.sej.co.jp/products/a/item/043138/tokai/"
+ ],
+ "first_seen_at": "2026-12-29T07:04:26+09:00",
+ "fetched_at": "2026-12-29T07:04:26+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

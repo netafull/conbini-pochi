@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "043217",
+ "name": "海老天と舞茸かき揚げの天丼",
+ "category": null,
+ "price_excl_tax": 648,
+ "price_incl_tax": 699.84,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年01月05日（火）以降順次発売",
+ "regions": [
+  "北海道"
+ ],
+ "region_text": "北海道",
+ "description": "海老天２本と舞茸のかき揚げ、さつま芋天、ちくわ磯辺揚げの４種の天ぷらを盛り付けた天丼です。",
+ "nutrition": {
+  "kcal": 769.0,
+  "protein_g": 10.7,
+  "fat_g": 34.0,
+  "carbs_g": 106.3,
+  "sugar_g": 103.7,
+  "fiber_g": 2.6,
+  "salt_g": 2.5,
+  "raw": "熱量：769kcal、たんぱく質：10.7g、脂質：34.0g、炭水化物：106.3g（糖質：103.7g、食物繊維：2.6g）、食塩相当量：2.5g"
+ },
+ "allergens": [
+  "卵",
+  "小麦",
+  "えび"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 648,
+   "price_incl_tax": 699.84,
+   "url": "https://www.sej.co.jp/products/a/item/043217/hokkaido/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/043217/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/043217/hokkaido/"
+ ],
+ "first_seen_at": "2026-12-29T07:01:58+09:00",
+ "fetched_at": "2026-12-29T07:01:58+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

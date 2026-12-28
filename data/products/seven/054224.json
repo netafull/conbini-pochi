@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "054224",
+ "name": "チョコホイップサンド",
+ "category": null,
+ "price_excl_tax": 350,
+ "price_incl_tax": 378,
+ "launch_date": "2027-01-06",
+ "launch_text": "2027年01月06日（水）以降順次発売",
+ "regions": [
+  "北海道"
+ ],
+ "region_text": "北海道",
+ "description": "チョコソースを塗ったパンに風味豊かなチョコホイップとカリカリ食感のチョコチップを挟んだ、濃厚な味が楽しめるスイーツサンドです",
+ "nutrition": {
+  "kcal": 436.0,
+  "protein_g": 7.5,
+  "fat_g": 24.2,
+  "carbs_g": 48.4,
+  "sugar_g": 45.8,
+  "fiber_g": 2.6,
+  "salt_g": 0.6,
+  "raw": "熱量：436kcal、たんぱく質：7.5g、脂質：24.2g、炭水化物：48.4g（糖質：45.8g、食物繊維：2.6g）、食塩相当量：0.6g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "hokkaido": {
+   "region_text": "北海道",
+   "regions": [
+    "北海道"
+   ],
+   "price_excl_tax": 350,
+   "price_incl_tax": 378,
+   "url": "https://www.sej.co.jp/products/a/item/054224/hokkaido/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/054224/hokkaido/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/054224/hokkaido/"
+ ],
+ "first_seen_at": "2026-12-29T07:02:38+09:00",
+ "fetched_at": "2026-12-29T07:02:38+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

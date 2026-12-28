@@ -1,0 +1,46 @@
+{
+ "chain": "seven",
+ "product_id": "043163",
+ "name": "新潟県産新之助おむすび　生たらこ",
+ "category": null,
+ "price_excl_tax": 248,
+ "price_incl_tax": 267.84,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年01月05日（火）以降順次発売",
+ "regions": [
+  "新潟県"
+ ],
+ "region_text": "新潟県",
+ "description": "旨みの強い熟成生たらこを中具にしたおむすびです。",
+ "nutrition": {
+  "kcal": 175.0,
+  "protein_g": 4.8,
+  "fat_g": 0.8,
+  "carbs_g": 37.8,
+  "sugar_g": 36.3,
+  "fiber_g": 1.5,
+  "salt_g": 1.6,
+  "raw": "熱量：175kcal、たんぱく質：4.8g、脂質：0.8g、炭水化物：37.8g（糖質：36.3g、食物繊維：1.5g）、食塩相当量：1.6g"
+ },
+ "allergens": [],
+ "spec": null,
+ "variants": {
+  "koshinetsu": {
+   "region_text": "新潟県",
+   "regions": [
+    "新潟県"
+   ],
+   "price_excl_tax": 248,
+   "price_incl_tax": 267.84,
+   "url": "https://www.sej.co.jp/products/a/item/043163/koshinetsu/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/043163/koshinetsu/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/043163/koshinetsu/"
+ ],
+ "first_seen_at": "2026-12-29T07:04:52+09:00",
+ "fetched_at": "2026-12-29T07:04:52+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

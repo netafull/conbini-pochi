@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "040232",
+ "name": "コク旨デミチーズのささみカツ弁当",
+ "category": null,
+ "price_excl_tax": 678,
+ "price_incl_tax": 732.24,
+ "launch_date": "2027-01-06",
+ "launch_text": "2027年01月06日（水）以降順次発売",
+ "regions": [
+  "近畿"
+ ],
+ "region_text": "近畿",
+ "description": "食べ応えのあるささみチーズカツをデミグラスソースとチーズソースで楽しめるお弁当です。",
+ "nutrition": {
+  "kcal": 723.0,
+  "protein_g": 23.8,
+  "fat_g": 26.3,
+  "carbs_g": 99.0,
+  "sugar_g": 96.5,
+  "fiber_g": 2.5,
+  "salt_g": 3.1,
+  "raw": "熱量：723kcal、たんぱく質：23.8g、脂質：26.3g、炭水化物：99.0g（糖質：96.5g、食物繊維：2.5g）、食塩相当量：3.1g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "近畿",
+   "regions": [
+    "近畿"
+   ],
+   "price_excl_tax": 678,
+   "price_incl_tax": 732.24,
+   "url": "https://www.sej.co.jp/products/a/item/040232/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/040232/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/040232/kinki/"
+ ],
+ "first_seen_at": "2026-12-29T07:05:39+09:00",
+ "fetched_at": "2026-12-29T07:05:39+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

@@ -1,0 +1,50 @@
+{
+ "chain": "seven",
+ "product_id": "043258",
+ "name": "ＣＡＦＥ　ＢＯＸ　チキンオーバーライス",
+ "category": null,
+ "price_excl_tax": 640,
+ "price_incl_tax": 691.2,
+ "launch_date": "2027-01-06",
+ "launch_text": "2027年01月06日（水）以降順次発売",
+ "regions": [
+  "沖縄"
+ ],
+ "region_text": "沖縄",
+ "description": "スパイスで味付けしたチキンをターメリックライスにのせた、食べ応えのあるチキンオーバーライスです。",
+ "nutrition": {
+  "kcal": 483.0,
+  "protein_g": 24.8,
+  "fat_g": 10.9,
+  "carbs_g": 72.3,
+  "sugar_g": 70.7,
+  "fiber_g": 1.6,
+  "salt_g": 2.3,
+  "raw": "熱量：483kcal、たんぱく質：24.8g、脂質：10.9g、炭水化物：72.3g（糖質：70.7g、食物繊維：1.6g）、食塩相当量：2.3g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "okinawa": {
+   "region_text": "沖縄",
+   "regions": [
+    "沖縄"
+   ],
+   "price_excl_tax": 640,
+   "price_incl_tax": 691.2,
+   "url": "https://www.sej.co.jp/products/a/item/043258/okinawa/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/043258/okinawa/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/043258/okinawa/"
+ ],
+ "first_seen_at": "2026-12-29T07:06:50+09:00",
+ "fetched_at": "2026-12-29T07:06:50+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

@@ -1,0 +1,58 @@
+{
+ "chain": "seven",
+ "product_id": "054225",
+ "name": "野菜ミックスサンド",
+ "category": null,
+ "price_excl_tax": 368,
+ "price_incl_tax": 397.44,
+ "launch_date": "2027-01-06",
+ "launch_text": "2027年01月06日（水）以降順次発売",
+ "regions": [
+  "鳥取県",
+  "島根県",
+  "岡山県",
+  "広島県",
+  "四国"
+ ],
+ "region_text": "鳥取県、島根県、岡山県、広島県、四国",
+ "description": "幅広い客層に好まれるトマトやレタスなどの野菜と、相性の良いたまごサラダやハムと組み合わせた満足感のあるミックスサンドです。",
+ "nutrition": {
+  "kcal": 292.0,
+  "protein_g": 7.5,
+  "fat_g": 15.2,
+  "carbs_g": 32.2,
+  "sugar_g": 30.5,
+  "fiber_g": 1.7,
+  "salt_g": 1.2,
+  "raw": "熱量：292kcal、たんぱく質：7.5g、脂質：15.2g、炭水化物：32.2g（糖質：30.5g、食物繊維：1.7g）、食塩相当量：1.2g"
+ },
+ "allergens": [
+  "卵",
+  "乳",
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "shikoku": {
+   "region_text": "鳥取県、島根県、岡山県、広島県、四国",
+   "regions": [
+    "鳥取県",
+    "島根県",
+    "岡山県",
+    "広島県",
+    "四国"
+   ],
+   "price_excl_tax": 368,
+   "price_incl_tax": 397.44,
+   "url": "https://www.sej.co.jp/products/a/item/054225/shikoku/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/054225/shikoku/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/054225/shikoku/"
+ ],
+ "first_seen_at": "2026-12-29T07:06:26+09:00",
+ "fetched_at": "2026-12-29T07:06:26+09:00",
+ "source_list": "nextweek",
+ "image": null
+}

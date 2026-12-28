@@ -1,0 +1,48 @@
+{
+ "chain": "seven",
+ "product_id": "040220",
+ "name": "おおきなおむすび　高菜ご飯と明太子",
+ "category": null,
+ "price_excl_tax": 248,
+ "price_incl_tax": 267.84,
+ "launch_date": "2027-01-06",
+ "launch_text": "2027年01月06日（水）以降順次発売",
+ "regions": [
+  "近畿"
+ ],
+ "region_text": "近畿",
+ "description": "出汁の旨味が効いた高菜をご飯に混ぜ込み、辛子明太子を中具に盛り付けたボリューム感のあるおむすびです。",
+ "nutrition": {
+  "kcal": 255.0,
+  "protein_g": 5.7,
+  "fat_g": 1.9,
+  "carbs_g": 55.1,
+  "sugar_g": 52.3,
+  "fiber_g": 2.8,
+  "salt_g": 3.1,
+  "raw": "熱量：255kcal、たんぱく質：5.7g、脂質：1.9g、炭水化物：55.1g（糖質：52.3g、食物繊維：2.8g）、食塩相当量：3.1g"
+ },
+ "allergens": [
+  "小麦"
+ ],
+ "spec": null,
+ "variants": {
+  "kinki": {
+   "region_text": "近畿",
+   "regions": [
+    "近畿"
+   ],
+   "price_excl_tax": 248,
+   "price_incl_tax": 267.84,
+   "url": "https://www.sej.co.jp/products/a/item/040220/kinki/"
+  }
+ },
+ "official_url": "https://www.sej.co.jp/products/a/item/040220/kinki/",
+ "official_urls": [
+  "https://www.sej.co.jp/products/a/item/040220/kinki/"
+ ],
+ "first_seen_at": "2026-12-29T07:05:27+09:00",
+ "fetched_at": "2026-12-29T07:05:27+09:00",
+ "source_list": "nextweek",
+ "image": null
+}
