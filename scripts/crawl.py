@@ -18,12 +18,14 @@ import json
 import re
 import sys
 import time
+import urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import parsers  # noqa: E402
+import regular  # noqa: E402
 from fetch import BlockedError, fetch  # noqa: E402
 from jsonio import read_json, write_json_atomic  # noqa: E402
 
@@ -88,8 +90,8 @@ class Throttle:
     def __init__(self):
         self.last: dict[str, float] = {}
 
-    def wait(self, chain: str) -> None:
-        interval = INTERVALS.get(chain, 3)
+    def wait(self, chain: str, min_interval: float = 0) -> None:
+        interval = max(INTERVALS.get(chain, 3), min_interval)
         last = self.last.get(chain)
         if last is not None:
             elapsed = time.monotonic() - last
@@ -104,6 +106,18 @@ THROTTLE = Throttle()
 def get(chain: str, url: str) -> str:
     THROTTLE.wait(chain)
     return fetch(url, UA)
+
+
+def get_regular(chain: str, url: str) -> str:
+    """定番(カテゴリ別の商品一覧)用の取得。新商品より長い間隔(regular_request_interval_seconds)をあけ、
+    やり直しはしない(失敗したら翌日)。429 もブロックとして扱い、その場でやめる(迂回しない)。"""
+    THROTTLE.wait(chain, float(CONFIG.get("regular_request_interval_seconds", 8)))
+    try:
+        return fetch(url, UA, retries=0)
+    except urllib.error.HTTPError as e:
+        if e.code == 429:
+            raise BlockedError(f"HTTP 429: {url}") from e
+        raise
 
 
 # ---------------------------------------------------------------------------
@@ -778,6 +792,8 @@ def collect_problems(stats: dict[str, dict]) -> dict[str, list[str]]:
         "blocked": [c for c, s in stats.items() if s.get("blocked")],
         "list_failed": [c for c, s in stats.items() if s.get("list_failed")],
         "errors": [c for c, s in stats.items() if s.get("error")],
+        # 定番(カテゴリ別一覧)の取得・解析の失敗。新商品の記録には影響しないが、続くと定番の追跡が止まる
+        "regular_failed": [c for c, s in stats.items() if s.get("regular_failed")],
     }
 
 
@@ -825,6 +841,10 @@ def save_run_summary(stats: dict[str, dict], streaks: dict[str, int] | None = No
     write_json_atomic(RUN_SUMMARY, summary, ensure_ascii=False)
 
 
+def name_has_regular(chain: str) -> bool:
+    return chain in regular.enabled_chains()
+
+
 def main() -> int:
     pending = load_pending()
     stats: dict[str, dict] = {}
@@ -850,6 +870,13 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             print(f"[error] {fn.__name__} で例外: {e}", file=sys.stderr)
             stats.setdefault(name, {})["error"] = f"{type(e).__name__}: {e}"
+        # 定番(ローソン・ファミマ。scripts/regular.py)。新商品の巡回の後に、例外境界を分けて行う
+        if name in regular.enabled_chains() and not stats.get(name, {}).get("error"):
+            try:
+                regular.crawl_regular(name, pending, stats, get_regular)
+            except Exception as e:  # noqa: BLE001
+                print(f"[error] 定番の巡回({name})で例外: {e}", file=sys.stderr)
+                stats.setdefault(name, {}).setdefault("regular_failed", f"{type(e).__name__}: {e}")
 
     streaks = update_health(pending, stats, datetime.datetime.now(JST).date())
     save_pending(pending)
@@ -865,6 +892,10 @@ def main() -> int:
             f"/ ブロック={'あり' if s.get('blocked') else 'なし'}{excluded_text}"
             + (f" / 一覧失敗={s['list_failed']}" if s.get("list_failed") else "")
             + (f" / 例外={s['error']}" if s.get("error") else "")
+            + (f" / 定番: 一覧{s.get('regular_requests', 0)}件・新規{s.get('regular_created', 0)}件"
+               f"・確認{s.get('regular_seen', 0)}件・翌回{s.get('regular_deferred', 0)}件"
+               f"・終了{s.get('regular_ended', 0)}件" if name_has_regular(chain) else "")
+            + (f" / 定番失敗={s['regular_failed']}" if s.get("regular_failed") else "")
         )
     return 0
 
