@@ -1,0 +1,35 @@
+{
+ "chain": "familymart",
+ "product_id": "0414227",
+ "kind": "定番",
+ "category": "おむすび",
+ "category_slug": "omusubi",
+ "list_url": "https://www.family.co.jp/goods/omusubi.html",
+ "name": "手巻　チーズおかか",
+ "section": null,
+ "price_text": "184円（税込198円）",
+ "price_excl_tax": 184,
+ "price_incl_tax": 198,
+ "kcal": null,
+ "kcal_text": null,
+ "notes": [],
+ "regions": [
+  "北海道"
+ ],
+ "region_text": "北海道",
+ "region_prefix": "北海道",
+ "area_cap": "北海道限定",
+ "official_url": "https://www.family.co.jp/goods/omusubi/0414227.html",
+ "first_seen_at": "2026-12-30T07:00:51+09:00",
+ "last_seen_at": "2026-12-30",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 184,
+   "price_incl_tax": 198
+  }
+ ],
+ "image": null
+}

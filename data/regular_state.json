@@ -1,0 +1,114 @@
+{
+ "familymart": {
+  "cats": {
+   "bread": {
+    "count": 114,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "deli": {
+    "count": 40,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "noodle": {
+    "count": 63,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "obento": {
+    "count": 45,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "omusubi": {
+    "count": 60,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "pasta": {
+    "count": 22,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "sandwich": {
+    "count": 53,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "sushi": {
+    "count": 25,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   }
+  },
+  "next": 8
+ },
+ "lawson": {
+  "cats": {
+   "bakery": {
+    "count": 88,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "bento": {
+    "count": 7,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "chilledbento": {
+    "count": 15,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "gratin": {
+    "count": 7,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "noodle": {
+    "count": 17,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "pasta": {
+    "count": 12,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "rice": {
+    "count": 32,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "sandwich": {
+    "count": 31,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   },
+   "sushi": {
+    "count": 11,
+    "ok_dates": [
+     "2026-12-30"
+    ]
+   }
+  },
+  "next": 9
+ }
+}

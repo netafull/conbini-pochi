@@ -1,0 +1,33 @@
+{
+ "chain": "lawson",
+ "product_id": "1532762",
+ "kind": "定番",
+ "category": "おにぎり",
+ "category_slug": "rice",
+ "list_url": "https://www.lawson.co.jp/recommend/original/rice/",
+ "name": "手巻おにぎり　北海道産日高昆布",
+ "section": "スタンダード",
+ "price_text": "184円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 184,
+ "kcal": 173.0,
+ "kcal_text": "1包装当たり173kcal",
+ "notes": [],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1532762_1996.html",
+ "first_seen_at": "2026-12-30T07:02:14+09:00",
+ "last_seen_at": "2026-12-30",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": null,
+   "price_incl_tax": 184
+  }
+ ],
+ "image": null
+}

@@ -1,0 +1,36 @@
+{
+ "chain": "lawson",
+ "product_id": "1527620",
+ "kind": "定番",
+ "category": "おにぎり",
+ "category_slug": "rice",
+ "list_url": "https://www.lawson.co.jp/recommend/original/rice/",
+ "name": "たっぷり食物繊維が摂れる　梅しそごはんおにぎり(国産もち麦入り)",
+ "section": "スタンダード",
+ "price_text": "192円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 192,
+ "kcal": 170.0,
+ "kcal_text": "1包装当たり170kcal",
+ "notes": [
+  "※北海道・沖縄地域のローソンではお取り扱いしておりません。",
+  "※熱量表示は関東地域のものを掲載しております。"
+ ],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1527620_1996.html",
+ "first_seen_at": "2026-12-30T07:02:14+09:00",
+ "last_seen_at": "2026-12-30",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": null,
+   "price_incl_tax": 192
+  }
+ ],
+ "image": null
+}

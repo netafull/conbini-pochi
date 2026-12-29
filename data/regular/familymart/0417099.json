@@ -1,0 +1,35 @@
+{
+ "chain": "familymart",
+ "product_id": "0417099",
+ "kind": "定番",
+ "category": "おむすび",
+ "category_slug": "omusubi",
+ "list_url": "https://www.family.co.jp/goods/omusubi.html",
+ "name": "直巻　塩さば",
+ "section": null,
+ "price_text": "174円（税込187円）",
+ "price_excl_tax": 174,
+ "price_incl_tax": 187,
+ "kcal": null,
+ "kcal_text": null,
+ "notes": [],
+ "regions": [
+  "九州"
+ ],
+ "region_text": "九州",
+ "region_prefix": "九州",
+ "area_cap": "九州限定",
+ "official_url": "https://www.family.co.jp/goods/omusubi/0417099.html",
+ "first_seen_at": "2026-12-30T07:00:51+09:00",
+ "last_seen_at": "2026-12-30",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-30",
+   "price_excl_tax": 174,
+   "price_incl_tax": 187
+  }
+ ],
+ "image": null
+}
