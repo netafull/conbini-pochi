@@ -71,7 +71,7 @@ def load_run_summary() -> dict:
     """直前の crawl.py 実行の結果(data/run_summary.json)を読み、新旧どちらの形式でも
     {"new", "blocked", "list_failed", "errors", "streaks", "detail_failed"} に揃えて返す。
     古い形式は {社: 新規件数} だけの平たい辞書。"""
-    empty = {"new": {}, "blocked": [], "list_failed": [], "errors": [],
+    empty = {"new": {}, "blocked": [], "list_failed": [], "errors": [], "regular_failed": [],
              "streaks": {}, "detail_failed": {}}
     try:
         data = json.loads(RUN_SUMMARY.read_text(encoding="utf-8"))
@@ -86,6 +86,7 @@ def load_run_summary() -> dict:
                 "blocked": list(data.get("blocked") or []),
                 "list_failed": list(data.get("list_failed") or []),
                 "errors": list(data.get("errors") or []),
+                "regular_failed": list(data.get("regular_failed") or []),
                 "streaks": {k: int(v) for k, v in (data.get("streaks") or {}).items()},
                 "detail_failed": {k: int(v) for k, v in (data.get("detail_failed") or {}).items()},
             }
@@ -100,14 +101,14 @@ def count_new_this_run() -> dict[str, int]:
 
 
 PROBLEM_LABELS = (("blocked", "ブロックされた"), ("list_failed", "一覧の取得に失敗"),
-                  ("errors", "例外で停止"))
+                  ("errors", "例外で停止"), ("regular_failed", "定番の一覧の取得に失敗"))
 
 
 def problem_lines(summary: dict, names: dict[str, str]) -> tuple[list[str], list[str]]:
     """問題のあった社の(表示名リスト, 本文の行リスト)。同じ社に複数の種別があれば1行にまとめる。"""
     kinds: dict[str, list[str]] = {}
     for key, label in PROBLEM_LABELS:
-        for chain in summary[key]:
+        for chain in summary.get(key) or []:
             kinds.setdefault(chain, []).append(label)
     shown, lines = [], []
     for chain, labels in kinds.items():
