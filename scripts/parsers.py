@@ -849,3 +849,125 @@ def parse_seicomart_list(html: str, today: datetime.date) -> list[dict]:
             }
         )
     return items
+
+
+# ---------------------------------------------------------------------------
+# 定番商品(カテゴリ別の商品一覧。2026-12-29から)
+# ---------------------------------------------------------------------------
+# 新商品の一覧とは別に、公式の「カテゴリ別の商品一覧」から、今載っている商品を事実だけ
+# (名前・価格・カロリー・注記)読む。説明文・画像は読まない。詳細ページは取らない。
+
+KCAL_RE = re.compile(r"([\d,]+(?:\.\d+)?)\s*kcal", re.I)
+
+
+def _kcal(text: str) -> float | None:
+    m = KCAL_RE.search(text or "")
+    if not m:
+        return None
+    return _to_float(m.group(1).replace(",", ""))
+
+
+def parse_lawson_category(html: str) -> list[dict] | None:
+    """ローソンのオリジナル商品のカテゴリ一覧(/recommend/original/{カテゴリ}/)。
+
+    カードは `<li><a href="/recommend/original/detail/1536005_1996.html"> … <p class="ttl">名前</p>
+    <p>1包装当たり196kcal</p><p class="price"><span>354</span><span>円(税込)</span></p>
+    [<div class="smalltxt"><ul><li>※注記</li></ul></div>]</a></li>`。
+    小見出し(プレミアム・スタンダード等)は `<h3 class="sec-…">`。
+    商品一覧の枠(`<article … class="productList`)が無ければ None(作り変え。取得失敗として扱う)。
+    """
+    art = re.search(r'<article[^>]*class="productList[^"]*"[^>]*>', html)
+    if not art:
+        return None
+    end = html.find("</article>", art.end())
+    body = html[art.end(): end if end != -1 else len(html)]
+    heads = [(m.start(), _unescape(_strip_tags(m.group(1))))
+             for m in re.finditer(r'<h3 class="sec-[^"]*">(.*?)</h3>', body, re.S)]
+    # カードは2つの形がある。名前・価格が <a> の中にある形(おにぎり等)と、<p class="img"> の
+    # <a> は画像だけで、名前・価格がその後ろに並ぶ形(お惣菜・アイス・ナチュラルローソン菓子)。
+    # どちらも、次のカードの商品リンクまでを1枚とみなす
+    starts = [m.start() for m in re.finditer(r'<a href="/recommend/original/detail/[^"]+"', body)]
+    items: list[dict] = []
+    for i, pos in enumerate(starts):
+        stop = starts[i + 1] if i + 1 < len(starts) else len(body)
+        card = body[pos:stop]
+        url_m = re.match(r'<a href="(/recommend/original/detail/(\d+)_\d+\.html)"', card)
+        ttl_m = re.search(r'class="ttl">(.*?)</p>', card, re.S)
+        if not (url_m and ttl_m):
+            continue
+        price_m = re.search(r'class="price">(.*?)</p>', card, re.S)
+        plain = [_unescape(_strip_tags(p)) for p in re.findall(r"<p>(.*?)</p>", card, re.S)]
+        kcal_text = next((p for p in plain if KCAL_RE.search(p)), "")
+        small_m = re.search(r'class="smalltxt"[^>]*>(.*?)</div>', card, re.S)
+        notes = [_unescape(_strip_tags(n)) for n in
+                 re.findall(r"<li>(.*?)</li>", small_m.group(1) if small_m else "", re.S)]
+        section = ""
+        for hpos, name in heads:
+            if hpos < pos:
+                section = name
+        price_text = re.sub(r"\s+", "", _unescape(_strip_tags(price_m.group(1)))) if price_m else ""
+        if price_text.startswith("デリバリー"):
+            # 揚げ物のページにあるデリバリー専用のセット(「デリバリー価格1,528円(税込)」)。店頭の商品ではない
+            continue
+        items.append({
+            "product_id": url_m.group(2),
+            "name": _unescape(_strip_tags(ttl_m.group(1))),
+            "price_text": price_text,
+            "kcal": _kcal(kcal_text),
+            "kcal_text": kcal_text,
+            "notes": [n for n in notes if n],
+            "section": section,
+            "detail_url": url_m.group(1),
+        })
+    return items
+
+
+FAMIMA_AREA_SLUGS = {
+    "hokkaido": "北海道", "tohoku": "東北", "kanto": "関東", "tokai": "東海", "hokuriku": "北陸",
+    "kansai": "関西", "chugoku_shikoku": "中国・四国", "kyushu": "九州", "okinawa": "沖縄",
+}
+
+
+def parse_familymart_category(html: str) -> list[dict] | None:
+    """ファミリーマートのカテゴリ別一覧(/goods/{カテゴリ}.html。1ページに全件、ページ送りなし)。
+
+    カードは `<div class="ly-mod-infoset3 …">` で、hidden の metaData(JSON。tags・salesArea)、
+    `ly-mod-infoset3-name`(名前。「【北陸】」のような地域の接頭辞つきのことがある)、
+    `ly-mod-infoset3-price`(「184円（税込198円）」)、`ly-mod-infoset3-notes`(「発売地域：…」)。
+    一覧の枠(`js-goods-inner`)が無ければ None(作り変え)。
+    """
+    if "js-goods-inner" not in html:
+        return None
+    starts = [m.start() for m in re.finditer(r'<div class="ly-mod-infoset3[ "]', html)]
+    items: list[dict] = []
+    for i, pos in enumerate(starts):
+        stop = starts[i + 1] if i + 1 < len(starts) else len(html)
+        block = html[pos:stop]
+        url_m = re.search(r'<a href="(https://www\.family\.co\.jp/goods/[a-z0-9_]+/(\d{7})\.html)"', block)
+        name_m = re.search(r'ly-mod-infoset3-name">(.*?)</p>', block, re.S)
+        if not (url_m and name_m):
+            continue
+        price_m = re.search(r'ly-mod-infoset3-price">(.*?)</p>', block, re.S)
+        notes_m = re.search(r'ly-mod-infoset3-notes">(.*?)</p>', block, re.S)
+        cap_m = re.search(r'ly-mod-infoset3-cap">(.*?)</span>', block, re.S)
+        meta_m = re.search(r'name="metaData" value="([^"]*)"', block)
+        areas: list[str] = []
+        if meta_m:
+            meta = html_lib.unescape(meta_m.group(1))
+            sa = re.search(r'"salesArea"\s*:\s*\[(.*?)\]', meta)
+            if sa:
+                areas = [FAMIMA_AREA_SLUGS.get(s, s) for s in re.findall(r'"([^"]+)"', sa.group(1))]
+        raw_name = _unescape(_strip_tags(name_m.group(1)))
+        name, region_prefix = split_famima_name(raw_name)
+        notes = re.sub(r"\s+", "", _unescape(_strip_tags(notes_m.group(1)))) if notes_m else ""
+        items.append({
+            "product_id": url_m.group(2),
+            "name": name,
+            "region_prefix": region_prefix,
+            "price_text": re.sub(r"\s+", "", _unescape(_strip_tags(price_m.group(1)))) if price_m else "",
+            "area_text": re.sub(r"^発売地域[：:]", "", notes),
+            "regions": areas,
+            "cap": _unescape(_strip_tags(cap_m.group(1))) if cap_m else "",
+            "detail_url": url_m.group(1),
+        })
+    return items
