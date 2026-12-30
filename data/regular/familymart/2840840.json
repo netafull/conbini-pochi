@@ -1,0 +1,40 @@
+{
+ "chain": "familymart",
+ "product_id": "2840840",
+ "kind": "定番",
+ "category": "サラダ",
+ "category_slug": "salad",
+ "list_url": "https://www.family.co.jp/goods/salad.html",
+ "name": "オニオンミックス",
+ "section": null,
+ "price_text": "160円（税込172円）",
+ "price_excl_tax": 160,
+ "price_incl_tax": 172,
+ "kcal": null,
+ "kcal_text": null,
+ "notes": [],
+ "regions": [
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国"
+ ],
+ "region_text": "東北、関東、東海、北陸、関西、中国・四国",
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.family.co.jp/goods/salad/2840840.html",
+ "first_seen_at": "2026-12-31T07:00:51+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 160,
+   "price_incl_tax": 172
+  }
+ ],
+ "image": null
+}

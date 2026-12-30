@@ -1,0 +1,41 @@
+{
+ "chain": "familymart",
+ "product_id": "2842370",
+ "kind": "定番",
+ "category": "サラダ",
+ "category_slug": "salad",
+ "list_url": "https://www.family.co.jp/goods/salad.html",
+ "name": "千切りキャベツ",
+ "section": null,
+ "price_text": "118円（税込127円）",
+ "price_excl_tax": 118,
+ "price_incl_tax": 127,
+ "kcal": null,
+ "kcal_text": null,
+ "notes": [],
+ "regions": [
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": "東北、関東、東海、北陸、関西、中国・四国、九州",
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.family.co.jp/goods/salad/2842370.html",
+ "first_seen_at": "2026-12-31T07:00:51+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 118,
+   "price_incl_tax": 127
+  }
+ ],
+ "image": null
+}

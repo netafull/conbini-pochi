@@ -1,0 +1,35 @@
+{
+ "chain": "familymart",
+ "product_id": "1227031",
+ "kind": "定番",
+ "category": "サラダ",
+ "category_slug": "salad",
+ "list_url": "https://www.family.co.jp/goods/salad.html",
+ "name": "唐揚げタルタルパスタサラダ",
+ "section": null,
+ "price_text": "369円（税込398円）",
+ "price_excl_tax": 369,
+ "price_incl_tax": 398,
+ "kcal": null,
+ "kcal_text": null,
+ "notes": [],
+ "regions": [
+  "九州"
+ ],
+ "region_text": "九州",
+ "region_prefix": "九州",
+ "area_cap": "九州限定",
+ "official_url": "https://www.family.co.jp/goods/salad/1227031.html",
+ "first_seen_at": "2026-12-31T07:00:51+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 369,
+   "price_incl_tax": 398
+  }
+ ],
+ "image": null
+}

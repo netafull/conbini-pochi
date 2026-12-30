@@ -1,0 +1,33 @@
+{
+ "chain": "lawson",
+ "product_id": "1528741",
+ "kind": "定番",
+ "category": "サラダ",
+ "category_slug": "salad",
+ "list_url": "https://www.lawson.co.jp/recommend/original/salad/",
+ "name": "シーチキン®＆コーンサラダ",
+ "section": "スタンダード",
+ "price_text": "297円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 297,
+ "kcal": 68.0,
+ "kcal_text": "1包装当たり68kcal",
+ "notes": [],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1528741_1996.html",
+ "first_seen_at": "2026-12-31T07:02:14+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": null,
+   "price_incl_tax": 297
+  }
+ ],
+ "image": null
+}

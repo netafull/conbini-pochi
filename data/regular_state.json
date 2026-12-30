@@ -1,16 +1,46 @@
 {
  "familymart": {
   "cats": {
+   "baked_sweets": {
+    "count": 22,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
    "bread": {
     "count": 114,
     "ok_dates": [
      "2026-12-30"
     ]
    },
+   "chukaman": {
+    "count": 5,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
    "deli": {
     "count": 40,
     "ok_dates": [
      "2026-12-30"
+    ]
+   },
+   "dessert": {
+    "count": 38,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
+   "friedfoods": {
+    "count": 20,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
+   "ice": {
+    "count": 42,
+    "ok_dates": [
+     "2026-12-31"
     ]
    },
    "noodle": {
@@ -25,6 +55,12 @@
      "2026-12-30"
     ]
    },
+   "oden": {
+    "count": 12,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
    "omusubi": {
     "count": 60,
     "ok_dates": [
@@ -37,10 +73,22 @@
      "2026-12-30"
     ]
    },
+   "salad": {
+    "count": 38,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
    "sandwich": {
     "count": 53,
     "ok_dates": [
      "2026-12-30"
+    ]
+   },
+   "sidedishes": {
+    "count": 150,
+    "ok_dates": [
+     "2026-12-31"
     ]
    },
    "sushi": {
@@ -50,7 +98,7 @@
     ]
    }
   },
-  "next": 8
+  "next": 16
  },
  "lawson": {
   "cats": {
@@ -72,16 +120,58 @@
      "2026-12-30"
     ]
    },
+   "chukaman": {
+    "count": 11,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
+   "coffee": {
+    "count": 40,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
+   "dessert": {
+    "count": 43,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
+   "fry": {
+    "count": 35,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
    "gratin": {
     "count": 7,
     "ok_dates": [
      "2026-12-30"
     ]
    },
+   "konamono": {
+    "count": 4,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
+   "machikadochubo": {
+    "count": 16,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
    "noodle": {
     "count": 17,
     "ok_dates": [
      "2026-12-30"
+    ]
+   },
+   "oden": {
+    "count": 15,
+    "ok_dates": [
+     "2026-12-31"
     ]
    },
    "pasta": {
@@ -96,10 +186,22 @@
      "2026-12-30"
     ]
    },
+   "salad": {
+    "count": 29,
+    "ok_dates": [
+     "2026-12-31"
+    ]
+   },
    "sandwich": {
     "count": 31,
     "ok_dates": [
      "2026-12-30"
+    ]
+   },
+   "soup": {
+    "count": 9,
+    "ok_dates": [
+     "2026-12-31"
     ]
    },
    "sushi": {
@@ -109,6 +211,6 @@
     ]
    }
   },
-  "next": 9
+  "next": 18
  }
 }

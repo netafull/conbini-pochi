@@ -1,0 +1,36 @@
+{
+ "chain": "lawson",
+ "product_id": "1534616",
+ "kind": "定番",
+ "category": "スープ",
+ "category_slug": "soup",
+ "list_url": "https://www.lawson.co.jp/recommend/original/soup/",
+ "name": "焼おにぎりだし茶漬け　カリカリ梅",
+ "section": "スタンダード",
+ "price_text": "397円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 397,
+ "kcal": 230.0,
+ "kcal_text": "1包装当たり230kcal",
+ "notes": [
+  "※関東・近畿・中四国地域のローソンのみのお取り扱いとなります。",
+  "※ナチュラルローソンではお取り扱いしておりません。"
+ ],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1534616_1996.html",
+ "first_seen_at": "2026-12-31T07:02:14+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": null,
+   "price_incl_tax": 397
+  }
+ ],
+ "image": null
+}

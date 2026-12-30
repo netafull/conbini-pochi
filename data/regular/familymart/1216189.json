@@ -1,0 +1,35 @@
+{
+ "chain": "familymart",
+ "product_id": "1216189",
+ "kind": "定番",
+ "category": "サラダ",
+ "category_slug": "salad",
+ "list_url": "https://www.family.co.jp/goods/salad.html",
+ "name": "たんぱく質が摂れる！豚ロースの冷しゃぶサラダ",
+ "section": null,
+ "price_text": "462円（税込498円）",
+ "price_excl_tax": 462,
+ "price_incl_tax": 498,
+ "kcal": null,
+ "kcal_text": null,
+ "notes": [],
+ "regions": [
+  "関西"
+ ],
+ "region_text": "関西",
+ "region_prefix": "関西",
+ "area_cap": "関西限定",
+ "official_url": "https://www.family.co.jp/goods/salad/1216189.html",
+ "first_seen_at": "2026-12-31T07:00:51+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 462,
+   "price_incl_tax": 498
+  }
+ ],
+ "image": null
+}

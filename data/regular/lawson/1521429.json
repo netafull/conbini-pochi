@@ -1,0 +1,35 @@
+{
+ "chain": "lawson",
+ "product_id": "1521429",
+ "kind": "定番",
+ "category": "サラダ",
+ "category_slug": "salad",
+ "list_url": "https://www.lawson.co.jp/recommend/original/salad/",
+ "name": "海老といかの明太子サラダ",
+ "section": "スタンダード",
+ "price_text": "346円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 346,
+ "kcal": 191.0,
+ "kcal_text": "1包装当たり191kcal",
+ "notes": [
+  "※沖縄地域のローソンではお取り扱いしておりません。"
+ ],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1521429_1996.html",
+ "first_seen_at": "2026-12-31T07:02:14+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": null,
+   "price_incl_tax": 346
+  }
+ ],
+ "image": null
+}

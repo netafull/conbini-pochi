@@ -1,0 +1,35 @@
+{
+ "chain": "lawson",
+ "product_id": "1535858",
+ "kind": "定番",
+ "category": "お好み焼・たこ焼・他",
+ "category_slug": "konamono",
+ "list_url": "https://www.lawson.co.jp/recommend/original/konamono/",
+ "name": "1/2日分の野菜が摂れる　豚肉と玉子のキャベツ包み焼",
+ "section": "その他",
+ "price_text": "484円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 484,
+ "kcal": 263.0,
+ "kcal_text": "1食当たり263kcal",
+ "notes": [
+  "※北海道・中部・沖縄地域のローソンではお取り扱いしておりません。"
+ ],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1535858_1996.html",
+ "first_seen_at": "2026-12-31T07:02:14+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": null,
+   "price_incl_tax": 484
+  }
+ ],
+ "image": null
+}

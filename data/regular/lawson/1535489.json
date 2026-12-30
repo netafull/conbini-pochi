@@ -1,0 +1,35 @@
+{
+ "chain": "lawson",
+ "product_id": "1535489",
+ "kind": "定番",
+ "category": "お好み焼・たこ焼・他",
+ "category_slug": "konamono",
+ "list_url": "https://www.lawson.co.jp/recommend/original/konamono/",
+ "name": "屋台風お好み焼(イカ入り)＆焼そば",
+ "section": "その他",
+ "price_text": "559円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 559,
+ "kcal": 469.0,
+ "kcal_text": "1食当たり469kcal",
+ "notes": [
+  "※北海道・中部・中四国(一部)・沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。"
+ ],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1535489_1996.html",
+ "first_seen_at": "2026-12-31T07:02:14+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": null,
+   "price_incl_tax": 559
+  }
+ ],
+ "image": null
+}

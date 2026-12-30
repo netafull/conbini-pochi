@@ -1,0 +1,36 @@
+{
+ "chain": "familymart",
+ "product_id": "1215144",
+ "kind": "定番",
+ "category": "サラダ",
+ "category_slug": "salad",
+ "list_url": "https://www.family.co.jp/goods/salad.html",
+ "name": "たんぱく質が摂れる！豚ロース肉の豚しゃぶサラダ",
+ "section": null,
+ "price_text": "462円（税込498円）",
+ "price_excl_tax": 462,
+ "price_incl_tax": 498,
+ "kcal": null,
+ "kcal_text": null,
+ "notes": [],
+ "regions": [
+  "東海",
+  "北陸"
+ ],
+ "region_text": "東海、北陸",
+ "region_prefix": "東海・北陸",
+ "area_cap": null,
+ "official_url": "https://www.family.co.jp/goods/salad/1215144.html",
+ "first_seen_at": "2026-12-31T07:00:51+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 462,
+   "price_incl_tax": 498
+  }
+ ],
+ "image": null
+}

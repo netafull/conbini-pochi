@@ -1,0 +1,35 @@
+{
+ "chain": "lawson",
+ "product_id": "1529007",
+ "kind": "定番",
+ "category": "お好み焼・たこ焼・他",
+ "category_slug": "konamono",
+ "list_url": "https://www.lawson.co.jp/recommend/original/konamono/",
+ "name": "おだしのきいた　たこ焼(8個入り)",
+ "section": "その他",
+ "price_text": "470円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 470,
+ "kcal": 382.0,
+ "kcal_text": "1包装当たり382kcal",
+ "notes": [
+  "※北海道・近畿・沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。"
+ ],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1529007_1996.html",
+ "first_seen_at": "2026-12-31T07:02:14+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": null,
+   "price_incl_tax": 470
+  }
+ ],
+ "image": null
+}

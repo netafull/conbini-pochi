@@ -1,0 +1,35 @@
+{
+ "chain": "familymart",
+ "product_id": "1250107",
+ "kind": "定番",
+ "category": "サラダ",
+ "category_slug": "salad",
+ "list_url": "https://www.family.co.jp/goods/salad.html",
+ "name": "藻塩仕立ての旨塩ドレッシング",
+ "section": null,
+ "price_text": "33円（税込35円）",
+ "price_excl_tax": 33,
+ "price_incl_tax": 35,
+ "kcal": null,
+ "kcal_text": null,
+ "notes": [],
+ "regions": [
+  "関東"
+ ],
+ "region_text": "関東",
+ "region_prefix": "関東",
+ "area_cap": "関東限定",
+ "official_url": "https://www.family.co.jp/goods/salad/1250107.html",
+ "first_seen_at": "2026-12-31T07:00:51+09:00",
+ "last_seen_at": "2026-12-31",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2026-12-31",
+   "price_excl_tax": 33,
+   "price_incl_tax": 35
+  }
+ ],
+ "image": null
+}
