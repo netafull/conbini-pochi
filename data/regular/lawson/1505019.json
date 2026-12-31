@@ -1,0 +1,33 @@
+{
+ "chain": "lawson",
+ "product_id": "1505019",
+ "kind": "定番",
+ "category": "チルド飲料",
+ "category_slug": "chilled",
+ "list_url": "https://www.lawson.co.jp/recommend/original/chilled/index.html",
+ "name": "のむヨーグルト　生乳たっぷり",
+ "section": "スタンダード",
+ "price_text": "168円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 168,
+ "kcal": 154.0,
+ "kcal_text": "1本(180g)当たり154kcal",
+ "notes": [],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1505019_1996.html",
+ "first_seen_at": "2027-01-01T07:02:14+09:00",
+ "last_seen_at": "2027-01-01",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2027-01-01",
+   "price_excl_tax": null,
+   "price_incl_tax": 168
+  }
+ ],
+ "image": null
+}

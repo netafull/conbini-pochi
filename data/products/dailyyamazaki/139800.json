@@ -1,0 +1,40 @@
+{
+ "chain": "dailyyamazaki",
+ "product_id": "139800",
+ "name": "ナポリタンスパゲティ",
+ "category": "麺",
+ "price_excl_tax": 462,
+ "price_incl_tax": 498,
+ "launch_date": "2027-01-01",
+ "launch_text": "1月度(1月1日(金)発売)のデイリーホット新商品",
+ "regions": null,
+ "region_text": null,
+ "description": "太麺パスタを使用した甘味・酸味が特徴のナポリタンスパゲティです。　※ウインナーはエビやカニ、小麦、卵、乳成分を含む原料を使用した設備で生産しています。",
+ "nutrition": {
+  "kcal": 496.0,
+  "protein_g": null,
+  "fat_g": null,
+  "carbs_g": null,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": null,
+  "raw": "熱量：496kcal"
+ },
+ "allergens": [
+  "卵",
+  "小麦",
+  "乳成分",
+  "大豆",
+  "豚肉",
+  "鶏肉",
+  "牛肉",
+  "りんご"
+ ],
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.daily-yamazaki.jp/new/",
+ "first_seen_at": "2027-01-01T07:03:27+09:00",
+ "fetched_at": "2027-01-01T07:03:27+09:00",
+ "source_list": "new",
+ "image": null
+}

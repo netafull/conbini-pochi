@@ -1,0 +1,33 @@
+{
+ "chain": "lawson",
+ "product_id": "1496095",
+ "kind": "定番",
+ "category": "チルド飲料",
+ "category_slug": "chilled",
+ "list_url": "https://www.lawson.co.jp/recommend/original/chilled/index.html",
+ "name": "のむヨーグルト　アロエ",
+ "section": "スタンダード",
+ "price_text": "179円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 179,
+ "kcal": 128.0,
+ "kcal_text": "1本(190g)当たり128kcal",
+ "notes": [],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1496095_1996.html",
+ "first_seen_at": "2027-01-01T07:02:14+09:00",
+ "last_seen_at": "2027-01-01",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2027-01-01",
+   "price_excl_tax": null,
+   "price_incl_tax": 179
+  }
+ ],
+ "image": null
+}

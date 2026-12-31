@@ -1,0 +1,35 @@
+{
+ "chain": "lawson",
+ "product_id": "1494716",
+ "kind": "定番",
+ "category": "焼菓子",
+ "category_slug": "gateau",
+ "list_url": "https://www.lawson.co.jp/recommend/original/gateau/index.html",
+ "name": "しっとり五三焼カステラ",
+ "section": "スタンダード",
+ "price_text": "401円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 401,
+ "kcal": 122.0,
+ "kcal_text": "1切れ当たり122kcal",
+ "notes": [
+  "※ナチュラルローソンではお取り扱いしておりません。"
+ ],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1494716_1996.html",
+ "first_seen_at": "2027-01-01T07:02:14+09:00",
+ "last_seen_at": "2027-01-01",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2027-01-01",
+   "price_excl_tax": null,
+   "price_incl_tax": 401
+  }
+ ],
+ "image": null
+}

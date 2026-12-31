@@ -1,6 +1,12 @@
 {
  "familymart": {
   "cats": {
+   "alcohol": {
+    "count": 90,
+    "ok_dates": [
+     "2027-01-01"
+    ]
+   },
    "baked_sweets": {
     "count": 22,
     "ok_dates": [
@@ -11,6 +17,18 @@
     "count": 114,
     "ok_dates": [
      "2026-12-30"
+    ]
+   },
+   "cafe": {
+    "count": 34,
+    "ok_dates": [
+     "2027-01-01"
+    ]
+   },
+   "chilleddaily": {
+    "count": 77,
+    "ok_dates": [
+     "2027-01-01"
     ]
    },
    "chukaman": {
@@ -31,10 +49,22 @@
      "2026-12-31"
     ]
    },
+   "drink": {
+    "count": 85,
+    "ok_dates": [
+     "2027-01-01"
+    ]
+   },
    "friedfoods": {
     "count": 20,
     "ok_dates": [
      "2026-12-31"
+    ]
+   },
+   "frozen_foods": {
+    "count": 108,
+    "ok_dates": [
+     "2027-01-01"
     ]
    },
    "ice": {
@@ -64,13 +94,20 @@
    "omusubi": {
     "count": 60,
     "ok_dates": [
-     "2026-12-30"
+     "2026-12-30",
+     "2027-01-01"
     ]
    },
    "pasta": {
     "count": 22,
     "ok_dates": [
      "2026-12-30"
+    ]
+   },
+   "processed_foods": {
+    "count": 164,
+    "ok_dates": [
+     "2027-01-01"
     ]
    },
    "salad": {
@@ -91,6 +128,12 @@
      "2026-12-31"
     ]
    },
+   "snack": {
+    "count": 202,
+    "ok_dates": [
+     "2027-01-01"
+    ]
+   },
    "sushi": {
     "count": 25,
     "ok_dates": [
@@ -98,7 +141,7 @@
     ]
    }
   },
-  "next": 16
+  "next": 1
  },
  "lawson": {
   "cats": {
@@ -112,6 +155,12 @@
     "count": 7,
     "ok_dates": [
      "2026-12-30"
+    ]
+   },
+   "chilled": {
+    "count": 40,
+    "ok_dates": [
+     "2027-01-01"
     ]
    },
    "chilledbento": {
@@ -144,16 +193,34 @@
      "2026-12-31"
     ]
    },
+   "gateau": {
+    "count": 19,
+    "ok_dates": [
+     "2027-01-01"
+    ]
+   },
    "gratin": {
     "count": 7,
     "ok_dates": [
      "2026-12-30"
     ]
    },
+   "kenkosnack": {
+    "count": 32,
+    "ok_dates": [
+     "2027-01-01"
+    ]
+   },
    "konamono": {
     "count": 4,
     "ok_dates": [
      "2026-12-31"
+    ]
+   },
+   "liquor": {
+    "count": 11,
+    "ok_dates": [
+     "2027-01-01"
     ]
    },
    "machikadochubo": {
@@ -183,7 +250,8 @@
    "rice": {
     "count": 32,
     "ok_dates": [
-     "2026-12-30"
+     "2026-12-30",
+     "2027-01-01"
     ]
    },
    "salad": {
@@ -198,6 +266,24 @@
      "2026-12-30"
     ]
    },
+   "select": {
+    "count": 76,
+    "ok_dates": [
+     "2027-01-01"
+    ]
+   },
+   "select_icecreem": {
+    "count": 7,
+    "ok_dates": [
+     "2027-01-01"
+    ]
+   },
+   "select_osozai": {
+    "count": 90,
+    "ok_dates": [
+     "2027-01-01"
+    ]
+   },
    "soup": {
     "count": 9,
     "ok_dates": [
@@ -207,10 +293,11 @@
    "sushi": {
     "count": 11,
     "ok_dates": [
-     "2026-12-30"
+     "2026-12-30",
+     "2027-01-01"
     ]
    }
   },
-  "next": 18
+  "next": 2
  }
 }
