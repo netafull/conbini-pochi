@@ -1,0 +1,32 @@
+{
+ "chain": "familymart",
+ "product_id": "1130263",
+ "name": "鶏肉と根菜の甘酢和え",
+ "category": "チルド惣菜",
+ "price_excl_tax": 313,
+ "price_incl_tax": 338,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年1月5日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": null,
+ "description": "醤油、みりん、複数のお酢などを使用した特製の甘酢ダレを和えたお惣菜です。具材はから揚げ、玉ねぎ、れんこん、人参です。※宮崎県、鹿児島県では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sidedishes/1130263.html",
+ "first_seen_at": "2027-01-02T07:03:43+09:00",
+ "fetched_at": "2027-01-02T07:03:43+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2027-01-05",
+ "image": null
+}

@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "0617024",
+ "name": "大きなつくね&豚焼肉弁当",
+ "category": "お弁当",
+ "price_excl_tax": 554,
+ "price_incl_tax": 598,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年1月5日",
+ "regions": [
+  "中国・四国"
+ ],
+ "region_text": "中国・四国",
+ "description": "ガーリック醤油ダレを絡めたつくねと塩ダレの豚焼肉を盛りつけたお弁当です。※山口県の一部では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0617024.html",
+ "first_seen_at": "2027-01-02T07:02:55+09:00",
+ "fetched_at": "2027-01-02T07:02:55+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2027-01-05",
+ "image": null
+}

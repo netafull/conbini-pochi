@@ -1,0 +1,31 @@
+{
+ "chain": "familymart",
+ "product_id": "1161168",
+ "name": "クリーミーコロッケ&ささみフライ",
+ "category": "チルド惣菜",
+ "price_excl_tax": 369,
+ "price_incl_tax": 398,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年1月5日",
+ "regions": [
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": null,
+ "description": "ソースをかけたクリーミーコロッケ、タルタルソースをかけたささみフライ、ナポリタンスパゲッティを盛り付けた惣菜です。※宮崎県、鹿児島県では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sidedishes/1161168.html",
+ "first_seen_at": "2027-01-02T07:03:47+09:00",
+ "fetched_at": "2027-01-02T07:03:47+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2027-01-05",
+ "image": null
+}

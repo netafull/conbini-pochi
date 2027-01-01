@@ -1,0 +1,29 @@
+{
+ "chain": "familymart",
+ "product_id": "0411004",
+ "name": "もち麦　梅ひじき（しそ風味）",
+ "category": "おむすび",
+ "price_excl_tax": 156,
+ "price_incl_tax": 168,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年1月5日",
+ "regions": [
+  "東北",
+  "関東",
+  "関西",
+  "中国・四国",
+  "九州"
+ ],
+ "region_text": null,
+ "description": "もち麦入りご飯に、しそひじきと、カリカリ梅を混ぜ込んだおむすびです。しそひじきのさわやかな風味とカリカリ梅の食感が味わえる仕立てです。※静岡県の一部では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/omusubi/0411004.html",
+ "first_seen_at": "2027-01-02T07:02:44+09:00",
+ "fetched_at": "2027-01-02T07:02:44+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2027-01-05",
+ "image": null
+}

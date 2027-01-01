@@ -1,0 +1,35 @@
+{
+ "chain": "lawson",
+ "product_id": "1535301",
+ "kind": "定番",
+ "category": "チルド弁当",
+ "category_slug": "chilledbento",
+ "list_url": "https://www.lawson.co.jp/recommend/original/chilledbento/",
+ "name": "ボルドー産赤ワイン仕立てのデミソースハンバーグ弁当",
+ "section": "スタンダード",
+ "price_text": "754円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 754,
+ "kcal": 680.0,
+ "kcal_text": "1包装当たり680kcal",
+ "notes": [
+  "※沖縄地域のローソン、ナチュラルローソンではお取り扱いしておりません。"
+ ],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1535301_1996.html",
+ "first_seen_at": "2027-01-02T07:05:27+09:00",
+ "last_seen_at": "2027-01-02",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2027-01-02",
+   "price_excl_tax": null,
+   "price_incl_tax": 754
+  }
+ ],
+ "image": null
+}

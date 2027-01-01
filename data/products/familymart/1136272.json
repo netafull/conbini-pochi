@@ -1,0 +1,26 @@
+{
+ "chain": "familymart",
+ "product_id": "1136272",
+ "name": "たまごのコクを味わうポテマカサラダ",
+ "category": "チルド惣菜",
+ "price_excl_tax": 239,
+ "price_incl_tax": 258,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年1月5日",
+ "regions": [
+  "関西",
+  "中国・四国"
+ ],
+ "region_text": "関西、中国・四国",
+ "description": "たまごサラダを加えたポテマカサラダに、ゆでたまごクラッシュ、パセリを乗せたたまごのコクを味わえる一品です。※和歌山県の一部、山口県の一部では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sidedishes/1136272.html",
+ "first_seen_at": "2027-01-02T07:03:50+09:00",
+ "fetched_at": "2027-01-02T07:03:50+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2027-01-05",
+ "image": null
+}

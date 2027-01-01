@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "0617116",
+ "name": "かき醤油仕立てのから揚げ弁当",
+ "category": "お弁当",
+ "price_excl_tax": 602,
+ "price_incl_tax": 650,
+ "launch_date": null,
+ "launch_text": "",
+ "regions": [
+  "中国・四国"
+ ],
+ "region_text": "中国・四国",
+ "description": "かき醤油仕立てのから揚げを、マヨネーズとスパイスで食べるから揚げ弁当です。※山口県の一部では取り扱いがございません。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0617116.html",
+ "first_seen_at": "2027-01-02T07:04:04+09:00",
+ "fetched_at": "2027-01-02T07:04:04+09:00",
+ "source_list": "lastweek",
+ "list_week_start": "2026-12-22",
+ "image": null
+}

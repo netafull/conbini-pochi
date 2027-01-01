@@ -1,0 +1,48 @@
+{
+ "chain": "familymart",
+ "product_id": "0730051",
+ "name": "炙り焼チキンと青菜ごはん（麦入り）",
+ "category": "お弁当",
+ "price_excl_tax": 647,
+ "price_incl_tax": 698,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年1月5日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "醤油もろみ入りのタレやしょうがなどで漬け込み、香ばしく炙り焼にした優しい味わいのチキンがメインのお弁当です。",
+ "nutrition": {
+  "kcal": 511.0,
+  "protein_g": 25.3,
+  "fat_g": 10.8,
+  "carbs_g": 80.3,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 2.7,
+  "raw": "\n                    <table>\n                      <tbody>\n                        <tr>\n                          <td class=\"tit_nut\">熱量<br>（kcal）</td>\n                          <td class=\"tit_nut\">たんぱく質<br>（g）</td>\n                          <td class=\"tit_nut\">脂質<br>（g）</td>\n                          <td class=\"tit_nut\">炭水化物<br>（g）</td>\n                          <td class=\"tit_nut\">食塩相当量<br>（g）</td>\n                        </tr>\n                        <tr>\n                          <td class=\"con_nut\">511</td>\n                          <td class=\"con_nut\">25.3</td>\n                          <td class=\"con_nut\">10.8</td>\n                          <td class=\"con_nut\">80.3</td>\n                          <td class=\"con_nut\">2.7</td>\n                        </tr>\n                      </tbody>\n                    </table>\n                  "
+ },
+ "allergens": [
+  "小麦",
+  "卵",
+  "ごま",
+  "大豆",
+  "鶏肉"
+ ],
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/obento/0730051.html",
+ "first_seen_at": "2027-01-02T07:02:52+09:00",
+ "fetched_at": "2027-01-02T07:02:52+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2027-01-05",
+ "image": null
+}

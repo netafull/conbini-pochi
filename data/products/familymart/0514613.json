@@ -1,0 +1,47 @@
+{
+ "chain": "familymart",
+ "product_id": "0514613",
+ "name": "から揚げ巻（マヨネーズ付）",
+ "category": "お寿司",
+ "price_excl_tax": 510,
+ "price_incl_tax": 550,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年1月5日",
+ "regions": [
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "ボリューム感のあるから揚巻の5巻セットです。甘辛いてりやきタレと相性の良いマヨネーズを組み合わせました。※宮崎県、鹿児島県では取り扱いがございません。",
+ "nutrition": {
+  "kcal": 460.0,
+  "protein_g": 10.2,
+  "fat_g": 10.6,
+  "carbs_g": 81.6,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 3.4,
+  "raw": "\n                    <table>\n                      <tbody>\n                        <tr>\n                          <td class=\"tit_nut\">熱量<br>（kcal）</td>\n                          <td class=\"tit_nut\">たんぱく質<br>（g）</td>\n                          <td class=\"tit_nut\">脂質<br>（g）</td>\n                          <td class=\"tit_nut\">炭水化物<br>（g）</td>\n                          <td class=\"tit_nut\">食塩相当量<br>（g）</td>\n                        </tr>\n                        <tr>\n                          <td class=\"con_nut\">460</td>\n                          <td class=\"con_nut\">10.2</td>\n                          <td class=\"con_nut\">10.6</td>\n                          <td class=\"con_nut\">81.6</td>\n                          <td class=\"con_nut\">3.4</td>\n                        </tr>\n                      </tbody>\n                    </table>\n                  "
+ },
+ "allergens": [
+  "小麦",
+  "卵",
+  "乳成分",
+  "大豆",
+  "鶏肉"
+ ],
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/sushi/0514613.html",
+ "first_seen_at": "2027-01-02T07:03:07+09:00",
+ "fetched_at": "2027-01-02T07:03:07+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2027-01-05",
+ "image": null
+}

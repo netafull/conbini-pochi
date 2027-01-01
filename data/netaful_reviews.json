@@ -12369,8 +12369,13 @@
    }
   ]
  },
- "errors": [],
- "fetched_at": "2027-01-01T07:03:39+09:00",
+ "errors": [
+  "seven tag=911 page=1: JSON解析失敗 Expecting value [13770バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
+  "familymart tag=910 page=1: JSON解析失敗 Expecting value [13770バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
+  "lawson tag=921 page=1: JSON解析失敗 Expecting value [13876バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)",
+  "ministop tag=1064 page=1: JSON解析失敗 Expecting value [13877バイト, text/html, title: 'One moment, please...', ヘッダー: server=cloudflare, cf-cache-status=DYNAMIC, 先頭: '<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,init']: line 1 column 1 (char 0)"
+ ],
+ "fetched_at": "2027-01-02T07:08:46+09:00",
  "matches": {
   "familymart-0412018": [
    210488

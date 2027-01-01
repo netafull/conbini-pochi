@@ -1,0 +1,35 @@
+{
+ "chain": "lawson",
+ "product_id": "1531935",
+ "kind": "定番",
+ "category": "サンドイッチ・ロールパン",
+ "category_slug": "sandwich",
+ "list_url": "https://www.lawson.co.jp/recommend/original/sandwich/",
+ "name": "ハムたまごBOX",
+ "section": "スタンダード",
+ "price_text": "397円(税込)",
+ "price_excl_tax": null,
+ "price_incl_tax": 397,
+ "kcal": 244.0,
+ "kcal_text": "1包装当たり244kcal",
+ "notes": [
+  "※札幌・中部・沖縄地域のローソンではお取り扱いしておりません。"
+ ],
+ "regions": null,
+ "region_text": null,
+ "region_prefix": null,
+ "area_cap": null,
+ "official_url": "https://www.lawson.co.jp/recommend/original/detail/1531935_1996.html",
+ "first_seen_at": "2027-01-02T07:05:27+09:00",
+ "last_seen_at": "2027-01-02",
+ "status": "on_sale",
+ "ended_observed_at": null,
+ "price_history": [
+  {
+   "date": "2027-01-02",
+   "price_excl_tax": null,
+   "price_incl_tax": 397
+  }
+ ],
+ "image": null
+}

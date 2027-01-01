@@ -1,0 +1,49 @@
+{
+ "chain": "familymart",
+ "product_id": "0251891",
+ "name": "シュウマイ串",
+ "category": "ホットスナック・惣菜",
+ "price_excl_tax": 184,
+ "price_incl_tax": 198,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年1月5日",
+ "regions": [
+  "北海道",
+  "東北",
+  "関東",
+  "東海",
+  "北陸",
+  "関西",
+  "中国・四国",
+  "九州",
+  "沖縄"
+ ],
+ "region_text": null,
+ "description": "大粒シュウマイ3粒を串にした食べごたえのある一本です。肉の旨みとごま油の香ばしさが楽しめる、満足感たっぷりのシュウマイ串です。電子レンジで温めると、さらにおいしくお召し上がりいただけます。［数量限定］",
+ "nutrition": {
+  "kcal": 208.0,
+  "protein_g": 10.1,
+  "fat_g": 13.2,
+  "carbs_g": 12.2,
+  "sugar_g": null,
+  "fiber_g": null,
+  "salt_g": 1.7,
+  "raw": "\n                    <table>\n                      <tbody>\n                        <tr>\n                          <td class=\"tit_nut\">熱量<br>（kcal）</td>\n                          <td class=\"tit_nut\">たんぱく質<br>（g）</td>\n                          <td class=\"tit_nut\">脂質<br>（g）</td>\n                          <td class=\"tit_nut\">炭水化物<br>（g）</td>\n                          <td class=\"tit_nut\">食塩相当量<br>（g）</td>\n                        </tr>\n                        <tr>\n                          <td class=\"con_nut\">208.0</td>\n                          <td class=\"con_nut\">10.1</td>\n                          <td class=\"con_nut\">13.2</td>\n                          <td class=\"con_nut\">12.2</td>\n                          <td class=\"con_nut\">1.7</td>\n                        </tr>\n                      </tbody>\n                    </table>\n                  "
+ },
+ "allergens": [
+  "小麦",
+  "乳成分",
+  "ごま",
+  "大豆",
+  "鶏肉",
+  "豚肉"
+ ],
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/friedfoods/0251891.html",
+ "first_seen_at": "2027-01-02T07:04:01+09:00",
+ "fetched_at": "2027-01-02T07:04:01+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2027-01-05",
+ "image": null
+}

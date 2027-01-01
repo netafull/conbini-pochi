@@ -1,0 +1,25 @@
+{
+ "chain": "familymart",
+ "product_id": "0822725",
+ "name": "スパゲッティ　マルゲリータ",
+ "category": "パスタ",
+ "price_excl_tax": 554,
+ "price_incl_tax": 598,
+ "launch_date": "2027-01-05",
+ "launch_text": "2027年1月5日",
+ "regions": [
+  "関東"
+ ],
+ "region_text": "東京都の一部・神奈川県の一部",
+ "description": "生鮮バジルのジェノベーゼソース、ゴーダチーズ、パルミジャーノレッジャーノを合わせたパスタです。にんにくのきいたトマトのソースはスープパスタのようにたっぷりと使用しています。※東京都（港区、渋谷区、新宿区、千代田区、中央区、品川区、文京区、豊島区、目黒区） 、神奈川県（横浜市西区、中区、神奈川区、川崎市川崎区）での取り扱いです。",
+ "nutrition": null,
+ "allergens": null,
+ "spec": null,
+ "variants": null,
+ "official_url": "https://www.family.co.jp/goods/pasta/0822725.html",
+ "first_seen_at": "2027-01-02T07:03:34+09:00",
+ "fetched_at": "2027-01-02T07:03:34+09:00",
+ "source_list": "nextweek",
+ "list_week_start": "2027-01-05",
+ "image": null
+}
