@@ -107,3 +107,25 @@ class TestIndexAndSitemap(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestSevenVariants(unittest.TestCase):
+    def test_variants_table_and_card_date(self):
+        r = reg("010101", chain="seven", category="手巻おにぎり", kcal=None, kcal_text=None,
+                region_text="北海道／関東",
+                variants=[
+                    {"name": "鮭おにぎり", "price_text": "150円（税込162円）", "price_excl_tax": 150,
+                     "price_incl_tax": 162, "regions": ["北海道"], "region_text": "北海道",
+                     "official_url": "https://www.sej.co.jp/products/a/item/010101/"},
+                    {"name": "鮭おにぎり", "price_text": "160円（税込172.80円）", "price_excl_tax": 160,
+                     "price_incl_tax": 172.8, "regions": ["関東"], "region_text": "関東",
+                     "official_url": "https://www.sej.co.jp/products/a/item/010101/"},
+                ])
+        html = gs.render_regular_item_page(r)
+        self.assertIn("<h2>地域別の価格</h2>", html)
+        self.assertIn("北海道", html)
+        self.assertIn("関東", html)
+        self.assertIn("一覧で最後に確認", html)
+        self.assertIn("2026年12月31日", html)
+        card = gs.render_regular_card(r)
+        self.assertIn("2026年12月31日に一覧で確認", card)

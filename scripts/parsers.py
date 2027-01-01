@@ -971,3 +971,55 @@ def parse_familymart_category(html: str) -> list[dict] | None:
             "detail_url": url_m.group(1),
         })
     return items
+
+
+def parse_seven_category(html: str) -> list[dict] | None:
+    """セブンイレブンのサブカテゴリ別ラインナップ(/products/a/cat/{コード}/1/l100/)。
+
+    試運転(2027-01-01から)。全国向け一覧に地域違いのカードが混ざって並ぶ。
+    同じ商品コードが複数回出たら1件にまとめ、地域ごとの価格・販売地域・詳細URLを
+    variants に残す(同じ名前でもコードが違えば別商品として別々に返す)。
+    一覧の枠(「N件中 A-B件表示」)が無ければ None(作り変え)。
+    表示が全件でない(100件超で2ページ目が要る)場合も None を返す。
+    1日1サブカテゴリ・1リクエストの試運転では、ページ送りをしてまで取らないため。
+    詳細ページは取らない。説明文・画像は読まない。カロリーは一覧に無い。
+    """
+    m = re.search(r"([\d,]+)件中\s*([\d,]+)-([\d,]+)件表示", html)
+    if not m:
+        return None
+    total, _start, end = (int(g.replace(",", "")) for g in m.groups())
+    if end < total:
+        return None
+    items: list[dict] = []
+    by_code: dict[str, dict] = {}
+    for card in parse_seven_list(html):
+        region_text = re.sub(r"^販売地域[：:]\s*", "", card.get("region_text") or "")
+        regions = [r for r in re.split(r"[・,、]", region_text) if r] if region_text else []
+        variant = {
+            "name": card["name"],
+            "price_text": re.sub(r"\s+", "", card.get("price_text") or ""),
+            "region_text": region_text,
+            "regions": regions,
+            "detail_url": card["detail_url"],
+        }
+        item = by_code.get(card["product_id"])
+        if item is None:
+            item = {
+                "product_id": card["product_id"],
+                "name": card["name"],
+                "price_text": variant["price_text"],
+                "regions": list(regions),
+                "area_text": region_text,
+                "detail_url": card["detail_url"],
+                "variants": [variant],
+            }
+            by_code[card["product_id"]] = item
+            items.append(item)
+        else:
+            item["variants"].append(variant)
+            for r in regions:
+                if r not in item["regions"]:
+                    item["regions"].append(r)
+            texts = [v["region_text"] for v in item["variants"] if v["region_text"]]
+            item["area_text"] = "／".join(dict.fromkeys(texts))
+    return items

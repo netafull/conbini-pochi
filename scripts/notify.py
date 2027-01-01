@@ -72,7 +72,7 @@ def load_run_summary() -> dict:
     {"new", "blocked", "list_failed", "errors", "streaks", "detail_failed"} に揃えて返す。
     古い形式は {社: 新規件数} だけの平たい辞書。"""
     empty = {"new": {}, "blocked": [], "list_failed": [], "errors": [], "regular_failed": [],
-             "streaks": {}, "detail_failed": {}}
+             "regular_suspended": [], "streaks": {}, "detail_failed": {}}
     try:
         data = json.loads(RUN_SUMMARY.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
@@ -87,6 +87,7 @@ def load_run_summary() -> dict:
                 "list_failed": list(data.get("list_failed") or []),
                 "errors": list(data.get("errors") or []),
                 "regular_failed": list(data.get("regular_failed") or []),
+                "regular_suspended": list(data.get("regular_suspended") or []),
                 "streaks": {k: int(v) for k, v in (data.get("streaks") or {}).items()},
                 "detail_failed": {k: int(v) for k, v in (data.get("detail_failed") or {}).items()},
             }
@@ -101,7 +102,8 @@ def count_new_this_run() -> dict[str, int]:
 
 
 PROBLEM_LABELS = (("blocked", "ブロックされた"), ("list_failed", "一覧の取得に失敗"),
-                  ("errors", "例外で停止"), ("regular_failed", "定番の一覧の取得に失敗"))
+                  ("errors", "例外で停止"), ("regular_failed", "定番の一覧の取得に失敗"),
+                  ("regular_suspended", "定番が自動停止中(再開は確認後)"))
 
 
 def problem_lines(summary: dict, names: dict[str, str]) -> tuple[list[str], list[str]]:

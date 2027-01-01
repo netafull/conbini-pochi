@@ -56,12 +56,27 @@
     "ファミマオンライン"
   ],
   "record_regular": true,
-  "regular_chains": ["lawson", "familymart"],
+  "regular_chains": ["seven", "lawson", "familymart"],
   "regular_max_new_per_run": 20,
-  "regular_pages_per_run": {"lawson": 9, "familymart": 8},
+  "regular_pages_per_run": {"seven": 1, "lawson": 9, "familymart": 8},
   "regular_request_interval_seconds": 8,
   "regular_end_max_per_run": 30,
+  "regular_max_new_per_run_by_chain": {"seven": 100},
+  "regular_skip_weekdays": {"seven": [1]},
+  "regular_suspend_on_block": ["seven"],
+  "regular_skip_on_new_product_failure": ["seven"],
+  "regular_no_ended": ["seven"],
   "regular_categories": {
+    "seven": [
+      {"slug": "cat_010010010000000", "path": "/products/a/cat/010010010000000/1/l100/", "label": "手巻おにぎり"},
+      {"slug": "cat_010010020000000", "path": "/products/a/cat/010010020000000/1/l100/", "label": "直巻おにぎり"},
+      {"slug": "cat_010010030000000", "path": "/products/a/cat/010010030000000/1/l100/", "label": "その他のおむすび"},
+      {"slug": "cat_010030010000000", "path": "/products/a/cat/010030010000000/1/l100/", "label": "手巻寿司"},
+      {"slug": "cat_010030020000000", "path": "/products/a/cat/010030020000000/1/l100/", "label": "いなり寿司"},
+      {"slug": "cat_010030030000000", "path": "/products/a/cat/010030030000000/1/l100/", "label": "その他のお寿司"},
+      {"slug": "cat_010020010000000", "path": "/products/a/cat/010020010000000/1/l100/", "label": "お弁当"},
+      {"slug": "cat_010020020000000", "path": "/products/a/cat/010020020000000/1/l100/", "label": "チルド弁当"}
+    ],
     "lawson": [
       {"slug": "rice", "path": "/recommend/original/rice/", "label": "おにぎり"},
       {"slug": "sushi", "path": "/recommend/original/sushi/", "label": "お寿司"},

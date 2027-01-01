@@ -794,6 +794,8 @@ def collect_problems(stats: dict[str, dict]) -> dict[str, list[str]]:
         "errors": [c for c, s in stats.items() if s.get("error")],
         # 定番(カテゴリ別一覧)の取得・解析の失敗。新商品の記録には影響しないが、続くと定番の追跡が止まる
         "regular_failed": [c for c, s in stats.items() if s.get("regular_failed")],
+        # 定番がブロックで自動停止中(セブン試運転)。再開はマサト確認後なので、止まっている間は知らせる
+        "regular_suspended": [c for c, s in stats.items() if s.get("regular_suspended")],
     }
 
 
@@ -870,7 +872,7 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             print(f"[error] {fn.__name__} で例外: {e}", file=sys.stderr)
             stats.setdefault(name, {})["error"] = f"{type(e).__name__}: {e}"
-        # 定番(ローソン・ファミマ。scripts/regular.py)。新商品の巡回の後に、例外境界を分けて行う
+        # 定番(ローソン・ファミマ・セブン試運転。scripts/regular.py)。新商品の巡回の後に、例外境界を分けて行う
         if name in regular.enabled_chains() and not stats.get(name, {}).get("error"):
             try:
                 regular.crawl_regular(name, pending, stats, get_regular)
@@ -896,6 +898,8 @@ def main() -> int:
                f"・確認{s.get('regular_seen', 0)}件・翌回{s.get('regular_deferred', 0)}件"
                f"・終了{s.get('regular_ended', 0)}件" if name_has_regular(chain) else "")
             + (f" / 定番失敗={s['regular_failed']}" if s.get("regular_failed") else "")
+            + (f" / 定番自動停止中={s['regular_suspended']}" if s.get("regular_suspended") else "")
+            + (f" / 定番休み={s['regular_skipped']}" if s.get("regular_skipped") else "")
         )
     return 0
 
