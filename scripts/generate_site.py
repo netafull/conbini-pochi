@@ -1681,7 +1681,7 @@ border-radius:4px;padding:2px 8px;background:var(--{esc(item['chain'])})">{esc(c
 
 
 # ---------------------------------------------------------------------------
-# 定番商品(2026-12-29から。ローソン・ファミリーマート。記録は scripts/regular.py)
+# 定番商品(2026-12-29から。ローソン・ファミリーマート。セブンイレブンは2027-01-01から試運転。記録は scripts/regular.py)
 # ---------------------------------------------------------------------------
 # 新商品のアーカイブとは別の種類。トップ・週別アーカイブ・ランキングには出さず、チェーン別ページの末尾の
 # 「定番商品（N品）」と、商品ページ・検索・サイトマップに出す(カフェポチ・回転寿司ポチ・ファミレスポチの定番と同じ形)。
@@ -1710,6 +1710,8 @@ def render_regular_card(rec: dict) -> str:
     meta = ["定番"]
     if regular_area(rec):
         meta.append(regular_area(rec))
+    if rec.get("last_seen_at"):
+        meta.append(f"{jp_date(rec['last_seen_at'])}に一覧で確認")
     if is_regular_ended(rec) and rec.get("ended_observed_at"):
         meta.append(f"{rec['ended_observed_at']}に一覧から消えた")
     return f"""<a class="item has-icon" href="/{esc(item_url(rec))}" data-kcal="{kcal if kcal is not None else ''}"
@@ -1783,6 +1785,15 @@ def render_regular_item_page(rec: dict) -> str:
         fact_rows.append(("一覧で最後に確認", jp_date(rec["last_seen_at"])))
     trs = "".join(f"<tr><th>{esc(k)}</th><td>{esc(v)}</td></tr>" for k, v in fact_rows)
     facts_html = f"<table class='facts'>{trs}</table>"
+    variants = rec.get("variants") or []
+    if len(variants) > 1:
+        vrows = ""
+        for v in variants:
+            vurl = safe_http_url(v.get("official_url"))
+            link = f' <a href="{esc(vurl)}" target="_blank" rel="noopener">公式ページ</a>' if vurl else ""
+            vrows += (f"<tr><th>{esc(v.get('region_text') or '販売地域不明')}</th>"
+                      f"<td>{esc(price_html(v))}{link}</td></tr>")
+        facts_html += f"<h2>地域別の価格</h2><table class='facts'>{vrows}</table>"
 
     hist = [h for h in rec.get("price_history") or [] if h.get("price_incl_tax") is not None or h.get("price_excl_tax") is not None]
     history_html = ""

@@ -264,3 +264,102 @@ class TestCrawlSummary(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def seven_page(cards):
+    """(pid, 名前, 税抜価格, 地域) のカードを並べたセブンのラインナップをまねたHTML。"""
+    lis = "".join(
+        f'<div class="list_inner -item-code-{pid}"><figure><a href="/products/a/item/{pid}/">'
+        f'<img src="x.jpg"></a></figure><div class="item_ttl"><p><a href="/products/a/item/{pid}/">{name}</a></p></div>'
+        f'<div class="item_price"><p>{price}円（税込{price * 108 // 100}円）</p></div>'
+        f'<div class="item_launch"><p></p></div>'
+        f'<div class="item_region"><p>販売地域：{region}</p></div></div></div></div>'
+        for pid, name, price, region in cards)
+    return f"<html><body><p>{len(cards)}件中 1-{len(cards)}件表示</p>{lis}</body></html>"
+
+
+class TestSevenTrial(RegularTestBase):
+    """セブン試運転: 火曜休み・1日1サブカテゴリ・自動停止・地域variants・終了判定なし。"""
+
+    def setUp(self):
+        super().setUp()
+        regular.CONFIG.update({
+            "regular_chains": ["seven"], "regular_pages_per_run": {"seven": 1},
+            "regular_categories": {"seven": CATS},
+            "regular_max_new_per_run_by_chain": {"seven": 100},
+            "regular_skip_weekdays": {"seven": [1]},
+            "regular_suspend_on_block": ["seven"],
+            "regular_skip_on_new_product_failure": ["seven"],
+            "regular_no_ended": ["seven"],
+        })
+        pages = {"/a/": seven_page([("010101", "鮭", 150, "北海道"),
+                                    ("010101", "鮭", 160, "関東")]),
+                 "/b/": seven_page([("010102", "昆布", 140, "全国")]),
+                 "/c/": seven_page([])}
+
+        class SevenSite:
+            def __init__(self):
+                self.pages = pages
+                self.fetched = []
+
+            def __call__(self, chain, url):
+                path = url.replace("https://www.sej.co.jp", "")
+                self.fetched.append(path)
+                v = self.pages[path]
+                if isinstance(v, Exception):
+                    raise v
+                return v
+
+        self.site = SevenSite()
+
+    def run_seven(self, day, **stats_kw):
+        stats = {"seven": {"new_products": 0, **stats_kw}}
+        regular.crawl_regular("seven", {}, stats, self.site, today=day)
+        return stats["seven"]
+
+    def test_one_per_day_and_variants(self):
+        # 2027-01-01 は金曜日
+        st = self.run_seven("2027-01-01")
+        self.assertEqual(self.site.fetched, ["/a/"])
+        self.assertEqual(st["regular_created"], 1)
+        r = regular.load_regular("seven", "010101")
+        self.assertEqual(len(r["variants"]), 2)
+        self.assertEqual(r["variants"][1]["region_text"], "関東")
+        self.assertEqual(r["variants"][1]["price_excl_tax"], 160)
+        self.assertEqual(r["variants"][0]["official_url"], "https://www.sej.co.jp/products/a/item/010101/")
+        self.assertEqual(r["last_seen_at"], "2027-01-01")
+        self.assertNotIn("description", r)
+        self.assertIsNone(r["kcal"])
+
+    def test_tuesday_skipped(self):
+        # 2027-01-05 は火曜日
+        st = self.run_seven("2027-01-05")
+        self.assertEqual(self.site.fetched, [])
+        self.assertEqual(st["regular_skipped"], "weekday")
+
+    def test_new_product_list_failed_skipped(self):
+        st = self.run_seven("2027-01-01", list_failed="empty_list")
+        self.assertEqual(self.site.fetched, [])
+        self.assertEqual(st["regular_skipped"], "new_product_list_failed")
+
+    def test_block_suspends_until_cleared(self):
+        self.site.pages["/a/"] = BlockedError("HTTP 403")
+        st = self.run_seven("2027-01-01")
+        self.assertTrue(st["regular_suspended"])
+        self.assertEqual(self.state()["seven"]["suspended"]["date"], "2027-01-01")
+        # 翌日以降も取りに行かない(再開は確認後に suspended を消してから)
+        self.site.pages["/a/"] = seven_page([("010101", "鮭", 150, "全国")])
+        self.site.fetched.clear()
+        st = self.run_seven("2027-01-02")
+        self.assertEqual(self.site.fetched, [])
+        self.assertTrue(st["regular_suspended"])
+        problems = crawl.collect_problems({"seven": st})
+        self.assertEqual(problems["regular_suspended"], ["seven"])
+
+    def test_no_ended_during_trial(self):
+        self.run_seven("2027-01-01")
+        self.site.pages["/a/"] = seven_page([])
+        for day in ("2027-01-02", "2027-01-03", "2027-01-04", "2027-01-06",
+                    "2027-01-07", "2027-01-08", "2027-01-09", "2027-01-10"):
+            self.run_seven(day)
+        self.assertEqual(regular.load_regular("seven", "010101")["status"], "on_sale")

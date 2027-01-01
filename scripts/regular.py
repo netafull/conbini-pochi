@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""定番商品の記録(2026-12-29から。ローソン・ファミリーマート)。
+"""定番商品の記録(2026-12-29から。ローソン・ファミリーマート。セブンイレブンは2027-01-01から試運転)。
 
 新商品のアーカイブ(data/products/)とは別に、公式の「カテゴリ別の商品一覧」に今載っている商品を、
 事実だけ(名前・価格・カロリー・販売地域・注記)で data/regular/{chain}/{product_id}.json に記録する。
@@ -23,6 +23,13 @@
   1回で終了になる件数が regular_end_max_per_run を超えたら、判定の崩れを疑ってその回は終了にしない。
   終了した定番がまた一覧に出たら販売中に戻し、relaunched_at に日付を残す。
 - **record_regular を false にすると**、新しい定番は作らない(記録済みの追跡は続く。記録が1件も無ければ取りにも行かない)。
+- **セブンイレブン(試運転)**: 確認済みの8サブカテゴリだけを、火曜日を避けて1日1サブカテゴリ取る
+  (regular_skip_weekdays)。新商品の巡回でブロック・一覧失敗があった日は休む
+  (regular_skip_on_new_product_failure)。定番の取得で403・429・チャレンジが出たら
+  regular_state.json に suspended を残して自動停止し、再開は suspended を消す操作
+  (マサト確認後)までしない(regular_suspend_on_block)。同じ商品コードの地域違いは
+  variants に残す。対象カテゴリが一部だけの間は終了判定をしない(regular_no_ended)。
+  作る上限は1サブカテゴリ分まで広げる(regular_max_new_per_run_by_chain)。
 """
 
 from __future__ import annotations
@@ -50,6 +57,7 @@ KIND = "定番"
 PARSERS = {
     "lawson": parsers.parse_lawson_category,
     "familymart": parsers.parse_familymart_category,
+    "seven": parsers.parse_seven_category,
 }
 LOW_RATIO = 0.5        # 前回の件数のこの割合を下回ったら急減とみなす
 LOW_MIN_PREV = 4       # 前回がこの件数未満のカテゴリは急減を見ない(小さいカテゴリの自然な増減)
@@ -115,6 +123,23 @@ def to_entry(chain: str, item: dict, cat: dict) -> dict:
     url = item.get("detail_url") or ""
     if url.startswith("/"):
         url = base_url(chain) + url
+    variants = None
+    if item.get("variants"):
+        variants = []
+        for v in item["variants"]:
+            vexcl, vincl = parsers.parse_price_pair(v.get("price_text") or "")
+            vurl = v.get("detail_url") or ""
+            if vurl.startswith("/"):
+                vurl = base_url(chain) + vurl
+            variants.append({
+                "name": v.get("name"),
+                "price_text": v.get("price_text") or None,
+                "price_excl_tax": vexcl,
+                "price_incl_tax": vincl,
+                "regions": list(v.get("regions") or []) or None,
+                "region_text": v.get("region_text") or None,
+                "official_url": vurl or None,
+            })
     return {
         "pid": item["product_id"],
         "name": item["name"],
@@ -132,19 +157,22 @@ def to_entry(chain: str, item: dict, cat: dict) -> dict:
         "region_prefix": item.get("region_prefix") or None,
         "area_cap": item.get("cap") or None,
         "official_url": url or None,
+        "variants": variants,
         "list_url": base_url(chain) + cat["path"],
     }
 
 
 # 一覧の項目から記録に写すフィールド(変わったら記録を更新する。価格は price_history も残す)
 COPY_FIELDS = ("name", "section", "price_text", "price_excl_tax", "price_incl_tax", "kcal", "kcal_text",
-               "notes", "regions", "region_text", "region_prefix", "area_cap", "official_url")
+               "notes", "regions", "region_text", "region_prefix", "area_cap", "official_url", "variants")
 
 
 def build_record(chain: str, e: dict, now: str, today: str) -> dict:
     rec = {"chain": chain, "product_id": e["pid"], "kind": KIND,
            "category": e["category"], "category_slug": e["category_slug"], "list_url": e["list_url"]}
     for k in COPY_FIELDS:
+        if k == "variants" and e.get(k) is None:
+            continue  # 地域variantsの無い社(ローソン・ファミマ)の記録は今までどおり
         rec[k] = e[k]
     rec.update({
         "first_seen_at": now,
@@ -166,6 +194,8 @@ def update_record(rec: dict, e: dict, today: str) -> None:
         rec.setdefault("relaunched_at", []).append(today)
     price_changed = (rec.get("price_incl_tax"), rec.get("price_excl_tax")) != (e["price_incl_tax"], e["price_excl_tax"])
     for k in COPY_FIELDS:
+        if k == "variants" and e.get(k) is None:
+            continue
         rec[k] = e[k]
     if price_changed and (e["price_incl_tax"] is not None or e["price_excl_tax"] is not None):
         hist = rec.setdefault("price_history", [])
@@ -200,6 +230,7 @@ def fetch_categories(chain: str, getter, cs: dict, today: str, st: dict) -> dict
         except BlockedError as ex:
             st["blocked"] = True
             st["regular_blocked"] = True
+            st["regular_blocked_reason"] = str(ex)
             print(f"[blocked] {chain} 定番の一覧 {slug}: {ex}(この社の定番の取得をやめる)", file=sys.stderr)
             break
         except Exception as ex:  # noqa: BLE001
@@ -241,7 +272,11 @@ def fetch_categories(chain: str, getter, cs: dict, today: str, st: dict) -> dict
 
 
 def record_seen(chain: str, seen: dict[str, dict], pending: dict, now: str, today: str, st: dict) -> None:
-    cap = max(0, int(CONFIG.get("regular_max_new_per_run", 20)) - int(st.get("new_products") or 0))
+    cap_by_chain = (CONFIG.get("regular_max_new_per_run_by_chain") or {}).get(chain)
+    if cap_by_chain is not None:
+        cap = max(0, int(cap_by_chain))
+    else:
+        cap = max(0, int(CONFIG.get("regular_max_new_per_run", 20)) - int(st.get("new_products") or 0))
     made = 0
     chain_pending = pending.get(chain) or {}
     for pid, e in seen.items():
@@ -301,19 +336,39 @@ def crawl_regular(chain: str, pending: dict, stats: dict, getter, today: str | N
     if chain not in enabled_chains() or not categories(chain):
         return
     st = stats.setdefault(chain, {})
-    if st.get("blocked"):
-        return  # 新商品の巡回でブロックされた社には行かない
-    if not record_enabled() and not load_chain_regulars(chain):
-        return
     now_dt = datetime.datetime.now(JST)
     today = today or now_dt.date().isoformat()
     now = now or (now_dt.isoformat(timespec="seconds") if today == now_dt.date().isoformat()
                   else f"{today}T07:00:00+09:00")
     state = load_state()
     cs = state.setdefault(chain, {})
+    if cs.get("suspended"):
+        # ブロックで自動停止中。再開はマサト確認後に regular_state.json の suspended を消してから
+        st["regular_suspended"] = cs["suspended"]
+        print(f"[info] {chain} 定番は自動停止中({cs['suspended']})。再開は確認後", file=sys.stderr)
+        return
+    if st.get("blocked"):
+        return  # 新商品の巡回でブロックされた社には行かない
+    if chain in (CONFIG.get("regular_skip_on_new_product_failure") or []) and st.get("list_failed"):
+        st["regular_skipped"] = "new_product_list_failed"
+        print(f"[info] {chain} 新商品の一覧取得に失敗した日は定番を休む", file=sys.stderr)
+        return
+    skip_weekdays = (CONFIG.get("regular_skip_weekdays") or {}).get(chain) or []
+    if datetime.date.fromisoformat(today).weekday() in [int(d) for d in skip_weekdays]:
+        st["regular_skipped"] = "weekday"
+        print(f"[info] {chain} 定番はこの曜日は休む({today})", file=sys.stderr)
+        return
+    if not record_enabled() and not load_chain_regulars(chain):
+        return
     seen = fetch_categories(chain, getter, cs, today, st)
     if st.get("regular_blocked"):
+        if chain in (CONFIG.get("regular_suspend_on_block") or []):
+            cs["suspended"] = {"date": today, "reason": st.get("regular_blocked_reason") or "blocked"}
+            save_state(state)
+            st["regular_suspended"] = cs["suspended"]
+            print(f"[WARNING] {chain} 定番を自動停止した。再開はマサト確認後", file=sys.stderr)
         return  # ブロックされた回は何も記録しない(続きの位置も進めない)
     record_seen(chain, seen, pending, now, today, st)
-    apply_ended(chain, cs, today, st)
+    if chain not in (CONFIG.get("regular_no_ended") or []):
+        apply_ended(chain, cs, today, st)
     save_state(state)

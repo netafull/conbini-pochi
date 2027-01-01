@@ -102,3 +102,35 @@ class TestFamilymartCategory(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def seven_card(code, name, price, region):
+    return (f'<div class="list_inner -item-code-{code}"><figure><a href="/products/a/item/{code}/">'
+            f'<img src="x.jpg"></a></figure><div class="item_ttl"><p><a href="/products/a/item/{code}/">'
+            f'{name}</a></p></div><div class="item_price"><p>{price}</p></div>'
+            f'<div class="item_launch"><p></p></div>'
+            f'<div class="item_region"><p>販売地域：{region}</p></div></div></div></div>')
+
+
+SEVEN_HTML = ("<html><body><p>3件中 1-3件表示</p>"
+              + seven_card("010101", "手巻おにぎり　鮭", "150円（税込162円）", "北海道")
+              + seven_card("010101", "手巻おにぎり　鮭", "160円（税込172.80円）", "関東")
+              + seven_card("010102", "手巻おにぎり　鮭", "150円（税込162円）", "九州")
+              + "</body></html>")
+
+
+class TestSevenCategory(unittest.TestCase):
+    def test_same_code_grouped_same_name_separate(self):
+        items = parsers.parse_seven_category(SEVEN_HTML)
+        self.assertEqual([i["product_id"] for i in items], ["010101", "010102"])
+        a = items[0]
+        self.assertEqual(len(a["variants"]), 2)
+        self.assertEqual([v["region_text"] for v in a["variants"]], ["北海道", "関東"])
+        self.assertEqual(a["variants"][1]["price_text"], "160円（税込172.80円）")
+        self.assertEqual(a["regions"], ["北海道", "関東"])
+        self.assertEqual(a["detail_url"], "/products/a/item/010101/")
+        self.assertEqual(len(items[1]["variants"]), 1)
+
+    def test_no_frame_and_incomplete_are_none(self):
+        self.assertIsNone(parsers.parse_seven_category("<html><body>メンテナンス中</body></html>"))
+        self.assertIsNone(parsers.parse_seven_category("<p>121件中 1-100件表示</p>"))
